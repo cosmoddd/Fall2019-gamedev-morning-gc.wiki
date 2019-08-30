@@ -1,13 +1,12 @@
 ![](https://i.imgur.com/aKIilZd.jpg)
 ## Monday - Wednesday -  370 Jay St.  10AM-12:45PM Room 409
+[Course Syllabus](https://docs.google.com/document/d/1EDaGc4oAS3_4ipRYcDf9_M8S0mtqayOR96cL9xZb1Cc/edit?usp=sharing)<br>
 Class Slack: [https://gamedevfall19-02-gc.slack.com/](https://gamedevfall19-02-gc.slack.com/)
 
  - we will use this to communicate instead of e-mail
 - click the "signup" link at the bottom of the page, use your @nyu.edu email address
 - use your preferred first name / last name
 - highly recommended to get the Windows / OSX desktop app: https://slack.com/downloads/
-***
-**[How To Upload Your Game To Itch.io via WebGL](https://docs.google.com/document/d/1EDaGc4oAS3_4ipRYcDf9_M8S0mtqayOR96cL9xZb1Cc/edit?usp=sharing)**
 ***
  ### HOW TO MAKE YOUR DEVLOG PAGE
 - click the green "New Page" button in the upper-right
