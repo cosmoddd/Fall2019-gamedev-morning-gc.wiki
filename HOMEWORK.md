@@ -1,5 +1,5 @@
 # WEEK 1 HOMEWORK, due Sunday September 8th, 7pm
-### PREP: download and install [Blender3D 2.8](https://builder.blender.org/download/) and, if you don't have a Code Editor, [Visual Studio Code](https://code.visualstudio.com/) before Tuesday... 
+### PREP: download and install [Blender3D 2.8](https://builder.blender.org/download/) and, if you don't have a Code Editor, [Visual Studio Code](https://code.visualstudio.com/) before Monday... 
 ### [HANDOUT: complete "intro to code: variables"](https://drive.google.com/open?id=11TCX_GAqiGSna1Ofx4G8PjbLQ6QUDkbx) 
 - we will go over this next week in-class, but it is NOT for a grade... it is to review code + gauge your comfort level with code
 - you can do this with a classmate, but make sure you understand each other's answers, don't just copy responses
