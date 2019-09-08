@@ -11,3 +11,6 @@ When I am developing my own game, I figured that I am more thrilled while develo
 I also enjoy putting the sources I’ve got and realize them, but this process involves a lot of coding, which I found tedious and confusing. So to be honest, this is not the more thrilling part to me.
 Legals, producers, publishers, may not be super thrilling or mainly involved the development of a game, but they are super essential. For most of the time, they get to decide if the game that the whole team put effort to are going to make the maximum amount of money.
 The other roles that are coherently about game developing, are fatal on making the game itself engaging. Among those, the directors mainly put effort on thinking and directing the whole big picture, and the rest are responsible to realize those thoughts. They are easy and hard on their different way.
+
+HW1: Building a static scene of NYC
+https://lynntrassh.itch.io/hw1-apartment-view
