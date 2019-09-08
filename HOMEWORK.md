@@ -31,3 +31,5 @@ Isaac - "Apartment" https://isaacwirth.itch.io/apartment-model
 Ronojoy - "Sheridian Square" https://ronojoymitra.itch.io/sheridiansq
 
 Drew - "Canal Street" https://drewcaines.itch.io/nyc-scene-intermediate-game-dev
+
+Michael - "Around the Corner" https://mtang8264.itch.io/assignment-1
