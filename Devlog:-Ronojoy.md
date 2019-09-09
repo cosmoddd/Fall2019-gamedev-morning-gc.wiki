@@ -11,3 +11,5 @@ The role of monetization designer was new to me and I always thought system desi
 _Depends on the game._
 
 The article highlights how complex and difficult developing a game truly is. It’s a peek behind the curtains, to the cogs in the wheel of game development.
+
+
