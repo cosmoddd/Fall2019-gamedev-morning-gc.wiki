@@ -7,4 +7,8 @@ _Monetezation Designer is only a dark formula if you want it to be.  There are m
 
 <br>
 
-I feel that monetization design is just a fancy way of saying "How can we take all of our players money", and I personally have fallen victim to their schemes in the past (curse you loot boxes). Legal stuff just sounds boring, screw laws (actually don't do that I don't want to be sued but at the same time laws are just annoying and finicky when it comes to games). I find all the positions important to the success of a game, just there are definitely some of them that I am not as big of a fan of compared to others. 
+I feel that monetization design is just a fancy way of saying "How can we take all of our players money", and I personally have fallen victim to their schemes in the past (curse you loot boxes). Legal stuff just sounds boring, screw laws (actually don't do that I don't want to be sued but at the same time laws are just annoying and finicky when it comes to games). 
+
+_Depends on the law.  The key here is that laws are also meant to protect **you**, and also to protect people in power from giving in to their own worst impulses._
+
+I find all the positions important to the success of a game, just there are definitely some of them that I am not as big of a fan of compared to others. 
