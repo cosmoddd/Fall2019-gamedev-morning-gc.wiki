@@ -4,7 +4,7 @@ Devlog #1: 'The Door Problem' -‘The Door Problem’ is a simple but insightful
 
 There were quite a few roles that seem to be doing almost the same thing, for example the Community Manager and PR, or x and y. 
 
-_Community management deals with community.   PR deals more with the press.  Very different skill sets._
+_Community management deals with community.   PR deals more with the press.  Very different skill sets.  And believe it or not, they also involve creative thinking when done effectively._
 
 The role of monetization designer was new to me and I always thought system design and combat design was done by the same person. 
 
