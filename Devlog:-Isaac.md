@@ -3,7 +3,7 @@ The roles that interest me the most in the game industry are probably concept ar
 
 <br>
 
-_Monetezation Designer is only a dark formula if you want it to be.  There are many ways to monetize your game that don't involve something as clinical as monetezation._
+_Monetezation Designer is only a dark formula if you want it to be.  There are many ways to monetize your game that don't involve something as clinical as monetization._
 
 <br>
 
