@@ -9,9 +9,13 @@ Which role(s) was surprising, boring, easy, hard, cheap, expensive, superfluous,
 The “door” phrase to me is more like the interactions that compose a game. To make sure those “doors” are necessary, fun, and easy to be understood, a whole team need to take roles and make them functional.
 When I am developing my own game, I figured that I am more thrilled while developing ideas of core mechanism. The process of thinking “Hey we need a door” and trying to rationalize it and make it cohesive in the game, gets me going. I also enjoy doing the concept art, making sprites that are perfect in the game.
 I also enjoy putting the sources I’ve got and realize them, but this process involves a lot of coding, which I found tedious and confusing. So to be honest, this is not the more thrilling part to me.
+
 _The coding, while tedious and dry, can be satisfying if used to help illustrate your more creative whims._
+
 Legals, producers, publishers, may not be super thrilling or mainly involved the development of a game, but they are super essential. For most of the time, they get to decide if the game that the whole team put effort to are going to make the maximum amount of money.
 The other roles that are coherently about game developing, are fatal on making the game itself engaging. Among those, the directors mainly put effort on thinking and directing the whole big picture, and the rest are responsible to realize those thoughts. They are easy and hard on their different way.
+
 _Indeed._
+
 HW1: Building a static scene of NYC
 https://lynntrassh.itch.io/hw1-apartment-view
