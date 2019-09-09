@@ -46,3 +46,5 @@ Zitta - "A Static Scene" https://zittacheng.itch.io/a-static-scene
 Lynn - https://lynntrassh.itch.io/hw1-apartment-view
 
 Taylor - [ "Dorm?" https://shywolfghost.itch.io/3d-environment-experiment](https://shywolfghost.itch.io/3d-environment-experiment)
+
+ZMAN - [**_ProPrimitives_**](https://slime103.itch.io/proprimitives)
