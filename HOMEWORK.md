@@ -42,3 +42,5 @@ Raveena - "Cake and Para's Apartment" https://rp2971.itch.io/3d-model-assignment
                                       https://rp2971.itch.io/agony (full version)
 
 Zitta - "A Static Scene" https://zittacheng.itch.io/a-static-scene
+
+Lynn - https://lynntrassh.itch.io/hw1-apartment-view
