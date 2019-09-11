@@ -1,6 +1,6 @@
 ***
 # WEEK 2 homework, due Sunday September 15th, 7pm
-
+# [LAB: Treasure Hunt](https://github.com/cosmoddd/Fall2019-gamedev-morning-gc/wiki/LAB:-Treasure-Hunt)
 
 ## devlog: watch [“3D Graphics: Crash Course CS #27”](https://youtube.com/watch?v=TEAtmCYYKZA)
 write 100+ words total, answering the following:
