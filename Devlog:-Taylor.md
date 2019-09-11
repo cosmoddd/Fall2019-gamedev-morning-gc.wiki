@@ -25,3 +25,9 @@ Maybe it's introversion, or maybe its maybelline.
 
 
 **The Dev Work Assignment** [My build of a place](https://shywolfghost.itch.io/3d-environment-experiment)Sorry it's a Mac build at the current moment.
+
+
+
+
+
+## Due 9/16/19:["3D Graphics: Crash Course Computer Science #27"](https://www.youtube.com/watch?v=TEAtmCYYKZA) Response:
