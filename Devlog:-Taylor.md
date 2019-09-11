@@ -31,3 +31,16 @@ Maybe it's introversion, or maybe its maybelline.
 
 
 ## Due 9/16/19:["3D Graphics: Crash Course Computer Science #27"](https://www.youtube.com/watch?v=TEAtmCYYKZA) Response:
+
+**Why do we rely on triangles instead of quads (squares) in 3D graphics?**
+POLYGONS (like the review site that covers games and pop culture)Are just planes AKA 3 dots in space, which is much simpler for a computer to Grasp. it's also the smallest option. Also squares have 4 points and a right triangle is literally 3points that make up half the Square. Why bother with the fourth point, it's one extra.
+
+**What’s the difference between Painter’s Algorithm vs Z-Buffer?**
+Painter's Algorithm: Start by rendering the object furthest from the camera in the scene. The rendering continues UNTIL the closest object in the foreground is rendered. (Aka Filled Via Scanline)
+Z-Buffer: Same output as before, different algorithm NO POLYGON SORTING. fancier scan line
+
+**Look at a physical surface near you. What is it? If it were in a video game, what is its surface normal in Vector3? Why?**
+PURPLE BUNNY!!!Crap I keep forgetting what a normal is.I'm going to go with for the most part yes, but as a bunny, they have a head, and the inside of that won't  be filled in due to algorithms.
+**Pick a part of the video where you thought either "wow that makes so much sense" or "wtf is that, why would you do that?"**
+"were living in a 3d world and I'm a 3d girl" with the 2d animation. WE REALLY AREN'T. cause smell is in the 4th dimension supposedly like that joke wasn't needed, and the 2d animation kind of counters that.
+Also Why do we need to know that 3d projection is just the illusion of 3d. so basically and 3d graphic we make is just 2d and a half?? Why would we call it 3d? SO When we are making 3d objects on a computer, we are just making their shadows? That's still not actually 3d.
