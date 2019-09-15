@@ -18,7 +18,7 @@ The physical surface near me is my floor. If my floor was in a video game, I thi
 
 I did not know that the computational rounding errors of polygons resulted in the flickering effect (Z-fighting) in 3D games, I myself have noticed this effect in multiple fps games so to understand why that happens makes sense. 
 
-
+--------------------------------------------------------------------------------------------------------------------------
 
 soggy bread.  _It happens._
 
