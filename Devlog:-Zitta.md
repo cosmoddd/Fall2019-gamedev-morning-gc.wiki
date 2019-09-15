@@ -1,7 +1,8 @@
 # Devlog2
-
 - 3 it's the minimal (and only) amount of points needed to decide a definite surface.
-- 
+- Painter's algorithm renders each surface from back to front, while Z-Buffer renders each pixel according to the surface it is on that have the lowest stored Z value.
+- the surface of my keyboard (that surface I pressed) is facing upward, which should have surface normal (0,1,0)
+- I don't think the video explained texture mapping thoroughly. The process in the video can be done to individual surface, but the process can't be simply repeated for each surface if the texture is continuous. Or, maybe the texture image has already been processed and divided into small chunks to fit each surface of the mesh in advance. But then, how about those really wired meshed that cannot be flattened perfectly?
 
 # Devlog1
 Well, that’s one reason I don’t like the industry very much. I cannot “own” the door I contribute to no matter which role I am. I might be an environment artist modeling the door and then seeing it ruined by an animator with a different vision; or a programmer coding a door that I do not like, or when I personally do not think that doors should exist at all. I’m just not that motivated when I’m working on someone else’s idea or project. If that’s the case, maybe I can only be a programmer, as I think programmers only need to focus on the mechanical stuff like structure and system, but don’t need to put their souls into something that doesn’t belong to themselves.
