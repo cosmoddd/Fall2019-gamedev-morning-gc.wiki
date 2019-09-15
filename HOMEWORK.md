@@ -36,7 +36,7 @@ Alex: "Chicken Adventure" https://enomototakaya.itch.io/the-adventure-of-a-chick
 
 Lynn: https://lynntrassh.itch.io/hw2-mini-treasure-hunt
 
-Isaac: isaacwirth.itch.io/weirdworld
+Isaac: https://isaacwirth.itch.io/weirdworld
 
 
 ***
