@@ -30,6 +30,8 @@ Luke: "Treasure Hunt" https://replex49.itch.io/treasurehunt
 
 Michael: "Danger Face's Return" https://mtang8264.itch.io/danger-faces-return
 
+Taylor: Just so there is something turned in https://shywolfghost.itch.io/testingwebgl
+
 ***
 # WEEK 1 HOMEWORK, due Sunday September 8th, 7pm
 ### PREP: download and install [Blender3D 2.8](https://builder.blender.org/download/) and, if you don't have a Code Editor, [Visual Studio Code](https://code.visualstudio.com/) before Monday... 
