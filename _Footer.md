@@ -1,1 +1,0 @@
-Siena Sockel: Assignment 1: https://ses880.itch.io/assignment1
