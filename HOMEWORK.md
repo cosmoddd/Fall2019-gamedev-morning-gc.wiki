@@ -36,6 +36,8 @@ Alex: "Chicken Adventure" https://enomototakaya.itch.io/the-adventure-of-a-chick
 
 Lynn: https://lynntrassh.itch.io/hw2-mini-treasure-hunt
 
+Isaac: isaacwirth.itch.io/weirdworld
+
 
 ***
 # WEEK 1 HOMEWORK, due Sunday September 8th, 7pm
