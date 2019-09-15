@@ -76,3 +76,5 @@ Lynn - https://lynntrassh.itch.io/hw1-apartment-view
 Taylor - [ "Dorm?" https://shywolfghost.itch.io/3d-environment-experiment](https://shywolfghost.itch.io/3d-environment-experiment)
 
 ZMAN - [**_ProPrimitives_**](https://slime103.itch.io/proprimitives)
+
+Siena Sockel: Assignment 1: https://ses880.itch.io/assignment1
