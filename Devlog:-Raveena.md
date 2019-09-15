@@ -1,4 +1,28 @@
+soggy bread x2.
+
+**Devlog #2**
+
+**Why do we rely on triangles instead of quads (squares) in 3D graphics?**
+
+We rely on triangles instead of quads due to "simplicity". This is because given three points in space, you can always draw a plane through it, however this principal doesn't apply to 2 points, 4 points, etc. 
+
+**What’s the difference between Painter’s Algorithm vs Z-Buffer?**
+
+The difference between Painter's Algorithm vs. Z-Buffer is that Painter's Algorithm re configures polygons first by distance and then from farthest to nearest whereas Z-Buffer does not sort polygons first. Z-Buffer method does this by "maintaining a Z-buffer" and then goes through the first polygon, but doesn't color the polygon like Painter's Algorithm but rather checks the distance between the polygon and then records the lower of the two values. It continues to do this for each polygon, and if a polygon overlaps it accounts for that overlapping. 
+
+**Look at a physical surface near you. What is it? If it were in a video game, what is its surface normal in Vector 3? Why?**
+
+The physical surface near me is my floor. If my floor was in a video game, I think its surface normal would be Vector3(0,1,0); because my floor is a horizontal surface.
+
+**Pick a part of the video where you thought either "wow that makes so much sense" or "wtf is that, why would you do that?"**
+
+I did not know that the computational rounding errors of polygons resulted in the flickering effect (Z-fighting) in 3D games, I myself have noticed this effect in multiple fps games so to understand why that happens makes sense. 
+
+
+
 soggy bread.  _It happens._
+
+**Devlog #1**
 
 **Which industry role(s) sound the best and/or worst to you?**
 
