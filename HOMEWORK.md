@@ -25,6 +25,7 @@ write 100+ words total, answering the following:
 ***
 
 Zitta: "Simply Treasure Hunt" https://zittacheng.itch.io/simply-treasure-hunt
+Luke: "Treasure Hunt" https://replex49.itch.io/treasurehunt
 
 ***
 # WEEK 1 HOMEWORK, due Sunday September 8th, 7pm
