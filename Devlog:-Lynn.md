@@ -1,6 +1,17 @@
 Lynntrassh at ur service
+## DEVLOG 02:
+- because its the simplest way to define a dot and place, and most importantly, space. By giving them exact position, we the modeler can know exactly what we are doing.
 
-DEVLOG 01: read "the door problem" and write 100+ words on your devlog page and answer these questions:
+- Painter's algorithm detect the very back surface, and render it one by one to the front one. While Z-Buffer is the method when computer calculate on every values between 2 polygons, and choose the lowest Z value (front and back) to render first. (I assume//not quite understand this part of the video.
+
+- In front of me is my table. Since its facing up top, its normal should be 0,1,0 in a vedio game.
+
+- the video talks briefly about mapping the coordinates of pixels of a image to the coordinate of the model, so that the model can have its texture. thats very eye opening to me, cause it sounds tedious and requires a lot of people and time. I am very interested on becoming an technical artist, I wonder is there a way for programmers to generate massive amount of models and have the textures be there with them through codes.
+
+
+
+
+## DEVLOG 01: read "the door problem" and write 100+ words on your devlog page and answer these questions:
 
 
 Which industry role(s) sound the best and/or worst to you?
