@@ -14,11 +14,10 @@ The Monetization Designer role was news to me, I had thought monetization was ha
 _Depends on the game, genre and platform.  Pubs play a role, but some games have monetization ingrained in their DNA._
 
 ## Devlog 02
-Why do we rely on triangles instead of quads (squares) in 3D graphics?
-We use triangles instead of quads for “simplicity’s sake”. With three points in space, we can always draw a plane through it without complications. 
-What’s the difference between Painter’s Algorithm vs Z-Buffer?
-Painter’s Algorithm sorts the polygons it will fill first by distance, then it fills each one in order from farthest to nearest. Z-Buffer doesn’t sort the polygons first. Instead, what it does is go through every pixel and compares between its distance and infinity, then it will assign the lower of the two values that are being compared to be colored. In this case, it won’t draw unnecessary pixels which would be drawn over by a closer polygon.
-Look at a physical surface near you. What is it? If it were in a video game, what is its surface normal in Vector3? Why?
-The physical surface is the top of my desk. Its surface normal in Vector 3 would be Vector3.up since it is a flat horizontal desk surface.
-Pick a part of the video where you thought either "wow that makes so much sense" or "wtf is that, why would you do that?"
-I've never really thought about how texture mapping worked, but when they explained it I was like yeah that makes sense. However, what I wonder about now is how does the texture mapping scale with lower and higher pixel density.
+1. We use triangles instead of quads for “simplicity’s sake”. With three points in space, we can always draw a plane through it without complications. 
+
+2. Painter’s Algorithm sorts the polygons it will fill first by distance, then it fills each one in order from farthest to nearest. Z-Buffer doesn’t sort the polygons first. Instead, what it does is go through every pixel and compares between its distance and infinity, then it will assign the lower of the two values that are being compared to be colored. In this case, it won’t draw unnecessary pixels which would be drawn over by a closer polygon.
+
+3. The physical surface is the top of my desk. Its surface normal in Vector 3 would be Vector3.up since it is a flat horizontal desk surface.
+
+4. I've never really thought about how texture mapping worked, but when they explained it I was like yeah that makes sense. However, what I wonder about now is how does the texture mapping scale with lower and higher pixel density.
