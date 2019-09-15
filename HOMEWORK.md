@@ -24,6 +24,7 @@ write 100+ words total, answering the following:
 **paste links to your WebGL player on itch.io below -v
 ***
 
+Zitta: "Simply Treasure Hunt" https://zittacheng.itch.io/simply-treasure-hunt
 
 ***
 # WEEK 1 HOMEWORK, due Sunday September 8th, 7pm
