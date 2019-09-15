@@ -30,7 +30,12 @@ Luke: "Treasure Hunt" https://replex49.itch.io/treasurehunt
 
 Michael: "Danger Face's Return" https://mtang8264.itch.io/danger-faces-return
 
-Taylor: Just so there is something turned in https://shywolfghost.itch.io/testingwebgl
+Taylor: Just so there is something turned in (But the more updated one) https://shywolfghost.itch.io/real-treasure-hunt-i-hope
+
+Alex: "Chicken Adventure" https://enomototakaya.itch.io/the-adventure-of-a-chick
+
+Lynn: https://lynntrassh.itch.io/hw2-mini-treasure-hunt
+
 
 ***
 # WEEK 1 HOMEWORK, due Sunday September 8th, 7pm
