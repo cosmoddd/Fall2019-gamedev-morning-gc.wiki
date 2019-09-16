@@ -42,6 +42,8 @@ Ronojoy: https://ronojoymitra.itch.io/a-90s-theme-fever-dream
 
 Zman - [BlendyBoi3](https://slime103.itch.io/blendyboi3)
 
+Justin : https://vnotgames.itch.io/treasure-hunt-protoype
+
 ***
 # WEEK 1 HOMEWORK, due Sunday September 8th, 7pm
 ### PREP: download and install [Blender3D 2.8](https://builder.blender.org/download/) and, if you don't have a Code Editor, [Visual Studio Code](https://code.visualstudio.com/) before Monday... 
