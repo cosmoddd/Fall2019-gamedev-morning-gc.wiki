@@ -40,6 +40,7 @@ Isaac: https://isaacwirth.itch.io/weirdworld
 
 Ronojoy: https://ronojoymitra.itch.io/a-90s-theme-fever-dream
 
+Zman - [BlendyBoi3](https://slime103.itch.io/blendyboi3)
 
 ***
 # WEEK 1 HOMEWORK, due Sunday September 8th, 7pm
