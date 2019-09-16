@@ -12,7 +12,8 @@ _Depends on the game._
 
 The article highlights how complex and difficult developing a game truly is. It’s a peek behind the curtains, to the cogs in the wheel of game development.
 
-Devlog #2: 1. For simplicity. It’s just enough points to define a plane, but not too many points as to slow down the computer rendering it.
+Devlog #2: 
+1. For simplicity. It’s just enough points to define a plane, but not too many points as to slow down the computer rendering it.
 
 2. The Painter’s algorithm works similarly to how a painter would when painting a scene. It paints(renders) the background, followed by the middle and then the foreground. While this leads to accurate renderings it also wastes a lot of memory rendering parts of the scene that aren’t scene. Z buffering is a rendering method that calculates the distance and only fills in the pixels that are seen by the player.
 
