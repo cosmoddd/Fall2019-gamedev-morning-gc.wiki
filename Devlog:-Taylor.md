@@ -45,3 +45,4 @@ PURPLE BUNNY!!!Crap I keep forgetting what a normal is.I'm going to go with for 
 **Pick a part of the video where you thought either "wow that makes so much sense" or "wtf is that, why would you do that?"**
 "were living in a 3d world and I'm a 3d girl" with the 2d animation. WE REALLY AREN'T. cause smell is in the 4th dimension supposedly like that joke wasn't needed, and the 2d animation kind of counters that.
 Also Why do we need to know that 3d projection is just the illusion of 3d. so basically and 3d graphic we make is just 2d and a half?? Why would we call it 3d? SO When we are making 3d objects on a computer, we are just making their shadows? That's still not actually 3d.
+**The Lab that doesn't work and I'm not proud of it Treasure hunt** Just so there is something turned in (But the more updated one) https://shywolfghost.itch.io/real-treasure-hunt-i-hope
