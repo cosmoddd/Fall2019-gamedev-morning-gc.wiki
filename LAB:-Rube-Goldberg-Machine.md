@@ -1,8 +1,13 @@
 ![](https://upload.wikimedia.org/wikipedia/commons/a/a9/Rube_Goldberg%27s_%22Self-Operating_Napkin%22_%28cropped%29.gif)
 
 examples from a previous semester:
-- https://spencerpilarski.itch.io/week-3-homework-rube-goldberg
-- https://kariomart.itch.io/rubego
+
+
+- https://annamariakoshy.itch.io/rube-goldberg-exercise
+- https://thenerdgiant.itch.io/rube-goldburg
+- https://crownella.itch.io/chimp-experiment
+- https://zaiyun-lin.itch.io/rubegoldbergexplosion
+
 
 ## 1. make a test scene and test build
 - build a scene where (1) a ball rolls down a ramp, then (2) bounces off the floor, and then (3) hits some dominos on a platform
