@@ -14,11 +14,11 @@ Is it true that all directors do is approve this and that? CEO, Producers, and P
 [**Primitives Project**](https://slime103.itch.io/proprimitives)
 
 ## Entry: 02 <p>
-3D Graphics Crash Course <p>
+3D Graphics Crash Course. <p>
 Triangles are used purely out of simplicity becuase three points is the minimum numkber of points to form a plane. The painters algorithim renders objects in order from farthest to nearest. Z-buffer skips the initial sorting step and checks the Z value per pixel during rendering, however it often results in Z-fighting. My desk has a surface normal pointing straight up because it is flat and pointing to the sky. After working in source engine for years I had always wondered why walls are shaded the way they are especially when they are intersecting. There is constant flickering where walls overlap. Aha! Z-fighting due to the Z-buffer! I love that.
 
 [**BlendyBoi3**](https://slime103.itch.io/blendyboi3)
 
 ## Entry: 03 <p>
-Messing Around in 3D Studio R4 <p>
+Messing Around in 3D Studio R4. <p>
 We don't regularly make renders because blender has a cheap render mode which gives a decent preview of what the final render will look like without fully calculating everything. A few functions in common between Blender at 3DS-R4 are placing and connecting verticies and using an array to create circles/cylinders. 3D Studio R4 was big in the early 1990s. I couldn't find particular games that used this software but I'd imagine it being used extensively for games like the first Resident Evil. I am greatful for the amazing realtime photorealism and out of this world possibilities Blender allows for today.
