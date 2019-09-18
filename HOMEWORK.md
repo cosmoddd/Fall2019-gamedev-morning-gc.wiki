@@ -1,4 +1,4 @@
-# WEEK 3 HOMEWORK, due Monday 9PM
+# WEEK 3 HOMEWORK, due Sunday September 22 7PM
 
 ## devlog: “Messing Around in 3D Studio R4” https://youtube.com/watch?v=BayZZQFFO_s 
 - Why do you think the user make renders at 2:22 and 3:18? Why do you think we don’t regularly make renders when working in Blender today?
