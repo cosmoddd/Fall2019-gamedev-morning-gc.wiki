@@ -48,7 +48,7 @@ Also Why do we need to know that 3d projection is just the illusion of 3d. so ba
 
 **The Lab that doesn't work and I'm not proud of it Treasure hunt** Just so there is something turned in (But the more updated one) https://shywolfghost.itch.io/real-treasure-hunt-i-hope
 
-##Due 9/23/19["Messing around in 3D Studio R4: 2D Shaper, Lofter, and 90's-style Raytracing"]https://www.youtube.com/watch?v=BayZZQFFO_s) Response:
+##Due 9/23/19["Messing around in 3D Studio R4: 2D Shaper, Lofter, and 90's-style Raytracing"](https://www.youtube.com/watch?v=BayZZQFFO_s) Response:
 
 **Why do you think the user make renders at 2:22 and 3:18? Why do you think we don’t regularly make renders when working in Blender today?**
 I know for fact that today some computer programs autosave, and I think it's a similar process with modern Blender. 
