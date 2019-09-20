@@ -47,3 +47,19 @@ PURPLE BUNNY!!!Crap I keep forgetting what a normal is.I'm going to go with for 
 Also Why do we need to know that 3d projection is just the illusion of 3d. so basically and 3d graphic we make is just 2d and a half?? Why would we call it 3d? SO When we are making 3d objects on a computer, we are just making their shadows? That's still not actually 3d.
 
 **The Lab that doesn't work and I'm not proud of it Treasure hunt** Just so there is something turned in (But the more updated one) https://shywolfghost.itch.io/real-treasure-hunt-i-hope
+
+##Due 9/23/19["Messing around in 3D Studio R4: 2D Shaper, Lofter, and 90's-style Raytracing"]https://www.youtube.com/watch?v=BayZZQFFO_s) Response:
+
+**Why do you think the user make renders at 2:22 and 3:18? Why do you think we don’t regularly make renders when working in Blender today?**
+I know for fact that today some computer programs autosave, and I think it's a similar process with modern Blender. 
+However I think the reason 3d Studio doesn't auto render is because the user is constructing a shape with several lines vs constructing a shape with several other shapes. To the tune of Gallaga, it's a similar concept where the lines are too large for the computer to handle so it's better to compact your shape as often as you can.
+which I looked it up, and from an unreliable source I'm right that the computer pre renders. ["What is Rendering?"](https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=3&ved=2ahUKEwjSv4WajuDkAhWrdN8KHfpkB-QQFjACegQIDRAG&url=https%3A%2F%2Fwhatis.techtarget.com%2Fdefinition%2Frendering&usg=AOvVaw2pZn8gQ1TAwKLNy2-NDrs7)
+
+**Which functions / buttons from 3DS 4 are in Blender too? Name at least 3 similarities.**
+Scale Bevel insert, move vertex, insert vertex.
+
+**What year is 3DS 4 from? Google / name two 3D games from that year.**
+1994. games released: Donkey Kong94, Sonic the hedgehog 3 and Jazz Jackrabbit. (which from yt videos Jazz was hard to control.)
+
+**Do you wish you were alive making 3D back then, or are you thankful you are learning 3D in 2019?**
+Ya know, as much as I kind of hate modeling with blender, I like the fact that my skill set at beginner level has pretty similar results to games from 1994. It's easier to get a product you'r proud of in a shorter amount of time with preset shapes.
