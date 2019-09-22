@@ -17,11 +17,14 @@ examples from a previous semester:
 	- (WHY? if there's problems with the build, you'll want to find out as soon as possible)
 	
 ## 2. prototype the camera system
+
+**NOTE: IN LAB WE DID THIS BY ACTIVATING / DEACTIVATING GAME OBJECTS WITH CAMERAS ATTACHED.  THAT METHOD IS SIMPLER BUT THIS ONE PROVIDES THE SAME RESULT WITHOUT HAVING TO DEACTIVATE GAME-OBJECTS**
+
 - create an invisible cube trigger object like we practiced in class
 - tag every Camera as "MainCamera"
      - double-check that your Main Camera is tagged as "MainCamera"
      - create a Camera object, and also set its tag to "MainCamera", and then disable it (uncheck the checkbox on the Camera **component**)
-          - do NOT uncheck the checkbox for the whole GameObject at the top of the inspector! that disables the entire GameObject
+
 - translate this pseudocode, and **put the script on the trigger**:
 <pre>
 declare a public variable of type Camera called "myCamera"
