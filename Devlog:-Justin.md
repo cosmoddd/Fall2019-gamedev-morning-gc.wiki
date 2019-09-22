@@ -1,4 +1,11 @@
-Devblog: 01 - "The Door Problem"
+Devlog: 03 - "Messing Around in 3D Studio R4"
+
+Looking back at the old technology once used for 3D modeling, am I glad that we have moved pass this age of technology. In the video we watched the user was attempting to make a vase or cone-like object and it just amazes me how much works still has to go into something that doesn't even look that great because of the old computer processing used to create the objects. That isn't to say that modeling shouldn't have used tools such as these as starting points though. You can even see that modern day modeling engines still use some of the same tools once used in 3DSR4. There is mapping, smoothing, and lights still all able to be applied to the object in use and many other inspirations that ended migrating over with time.
+
+3DSR4 was created in 1994, the same year 3D games such as Donkey Kong Country and Sim City 2000 were created, and honestly it amazes me how these games were even able to come to be with all their art assets created from only a program like 3DRS4. Its amazing how such incredible games could have still been created with all the artistic affordances that were in the way. They were able to buckle down and make with what they had and the end results were still able to turn out fantastic.
+
+
+Devlog: 01 - "The Door Problem"
 
 After reading the article, "The Door Problem," my mind started wandering towards the question of what roles do I think best suit me in the Games Industry. While I think my current strengths in the Game Design field are design and programming, I don't think that my actual coding skills warrant industry level programming (_you'd be surprised_); I feel that as I start progressing and leveling with more experienced programmers I won't be able to keep up (_or you're presence around them will allow you to absorb more skills_). That being said I do think that I both enjoy and have a good understanding of both general and level design. I like being able to utilize my creativity which is something that programming somewhat limits. On top of that I really enjoy intuitively teaching the players on how to play the game. When I think about design I think about working on a game like Dishonored and it excites me so much to the possibilities of what the designers can do.
 
