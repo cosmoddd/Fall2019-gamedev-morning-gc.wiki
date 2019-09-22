@@ -21,6 +21,8 @@ add links to Rube Goldberg WebGL players below here.  If WebGL doesn't work, pos
 
 Zitta: "Untitled Machine" https://zittacheng.itch.io/untitled-machine
 
+Luke: "Spazzmatical" https://replex49.itch.io/spazzmatical
+
 ***
 # WEEK 2 homework, due Sunday September 15th, 7pm
 # [LAB: Treasure Hunt](https://github.com/cosmoddd/Fall2019-gamedev-morning-gc/wiki/LAB:-Treasure-Hunt)
