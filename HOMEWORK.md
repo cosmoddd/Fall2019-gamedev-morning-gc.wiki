@@ -29,6 +29,9 @@ Luke: "Spazzmatical" https://replex49.itch.io/spazzmatical
 
 Michael: "Monsieur Mouche" https://mtang8264.itch.io/monsieur-mouche
 
+Isaac: "Ramen Machine" https://isaacwirth.itch.io/rube-goldberg-machine
+**password is RubeGoldberg**
+
 ***
 # WEEK 2 homework, due Sunday September 15th, 7pm
 # [LAB: Treasure Hunt](https://github.com/cosmoddd/Fall2019-gamedev-morning-gc/wiki/LAB:-Treasure-Hunt)
