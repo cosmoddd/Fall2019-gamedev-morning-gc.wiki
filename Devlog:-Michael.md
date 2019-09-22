@@ -1,3 +1,15 @@
+Devlog 3 - September 22nd:
+
+I assume the reason the user made renders at those points was to assure that the model was faced the right way. It's pretty easy for us to accidentally create back-facing faces in modern Blender so I can't imagine how it must have been working with only wireframes in such old software. I assume the reason we don't have to render so much in Blender is that our computers are powerful enough to be constantly showing us more details without having to fully render everything.
+
+Both 3DS 4R and Blender seem to have the ability to work with points and lines and move each of these features individually to affect the model. Additionally, both have the ability to apply different materials and smoothings to the model to improve quality without having to actually create a perfectly smoothed or textured surface with polygons.
+
+I believe 3DS 4 was released in 1994. While it is technically a 2D game, Donkey Kong Country came out that year and its 2D graphics were images of 3D models. That year also saw the release of System Shock.
+
+I don't really wish I was alive back then. I'm glad computers are more capable now and that almost anyone can begin to work in 3D modeling. 
+
+***
+
 Devlog 2 - September 15th:
 
 3D graphics are made up of triangles because they provide a definite shape of a plane. With only three points, you can calculate the exact position of a plane no matter how it is rotated and you can only generate one plane from those three points. A quad would not define a definite plane and would allow for strange warped shapes.
