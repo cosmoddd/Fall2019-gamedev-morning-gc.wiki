@@ -13,7 +13,7 @@ From the examples of “The Door Problem”, the Director roles appeared surpris
 The Monetization Designer role was news to me, I had thought monetization was handled by the publishers.
 _Depends on the game, genre and platform.  Pubs play a role, but some games have monetization ingrained in their DNA._
 
-## Devlog 02
+### Devlog 02
 1. We use triangles instead of quads for “simplicity’s sake”. With three points in space, we can always draw a plane through it without complications. 
 
 2. Painter’s Algorithm sorts the polygons it will fill first by distance, then it fills each one in order from farthest to nearest. Z-Buffer doesn’t sort the polygons first. Instead, what it does is go through every pixel and compares between its distance and infinity, then it will assign the lower of the two values that are being compared to be colored. In this case, it won’t draw unnecessary pixels which would be drawn over by a closer polygon.
@@ -21,3 +21,12 @@ _Depends on the game, genre and platform.  Pubs play a role, but some games have
 3. The physical surface is the top of my desk. Its surface normal in Vector 3 would be Vector3.up since it is a flat horizontal desk surface.
 
 4. I've never really thought about how texture mapping worked, but when they explained it I was like yeah that makes sense. However, what I wonder about now is how does the texture mapping scale with lower and higher pixel density.
+
+### Devlog 03
+1. I think the user makes renders during that section of the video so that they can understand how their object really looks at that point. Before rendering all the user knows is how their object looks in orthographic views. So, to find out how it really looks when in 3D, and interacts with light, the user has to render. We don’t regularly make renders because when we’re working in Blender, it’s basically being rendered in real-time.
+
+2. 3DS 4 and Blender share the Boolean function/modifier, move button, rotate button, material editor function, and connect function.
+
+3. 3D Studio 4 was released in 1994. Donkey Kong Country and Tekken also came out during that year.
+
+4. I am soooo so so so so thankful for the advancements made to 3D Modeling software, and that I am learning it in 2019.
