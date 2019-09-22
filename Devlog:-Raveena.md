@@ -1,3 +1,24 @@
+soggy bread x3.
+
+**Devlog #3**
+
+**Why do you think the user make renders at 2:22 and 3:18? Why do you think we don’t regularly make renders when working in Blender today?**
+
+I think the user makes renders at those specific moments to understand how his/hers object is currently rendering. The user can only see their creation in orthographic view, so rendering at key moments to see how the object looks from time to time would have been important. We don't regularly make renders when working in Blender because everything renders real time as we create it on screen. 
+
+**Which functions / buttons from 3DS 4 are in Blender too? Name at least 3 similarities.**
+
+Both 3DS 4 and Blender share the rotate button, the move button, and the delete vertex button (it is a right-click option in Blender however, and it can account for multiple vertices).
+
+**What year is 3DS 4 from? Google / name two 3D games from that year.**
+
+3DS 4 was released in 1994. Tekken Arcade (1994), Donkey Kong Country, and (maybe) Minecraft 3D Shareware v1.34 (I'm not sure because it was supposedly a joke?).
+
+**Do you wish you were alive making 3D back then, or are you thankful you are learning 3D in 2019?**
+
+Learning 3D right now is not so difficult, as there are countless of tutorials and teachers to help you 3D model, and while there are many options, buttons, etc. in Blender, the basics of Blender is what makes it achievable in terms of creating simple assets for a game. I think it would have been both rewarding and frustrating to learn 3D back then, as it was newer and less people knew how to use it. I am thankful I have the resources to learn 3D efficiently today. 
+--------------------------------------------------------------------------------------------------------------------------
+
 soggy bread x2.
 
 **Devlog #2**
