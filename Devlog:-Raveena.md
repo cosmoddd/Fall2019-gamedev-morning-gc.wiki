@@ -16,7 +16,7 @@ Both 3DS 4 and Blender share the rotate button, the move button, and the delete 
 
 **Do you wish you were alive making 3D back then, or are you thankful you are learning 3D in 2019?**
 
-****Learning 3D right now is not so difficult, as there are countless of tutorials and teachers to help you 3D model, and while there are many options, buttons, etc. in Blender, the basics of Blender is what makes it achievable in terms of creating simple assets for a game. I think it would have been both rewarding and frustrating to learn 3D back then, as it was newer and less people knew how to use it. I am thankful I have the resources to learn 3D efficiently today. ****
+Learning 3D right now is not so difficult, as there are countless of tutorials and teachers to help you 3D model, and while there are many options, buttons, etc. in Blender, the basics of Blender is what makes it achievable in terms of creating simple assets for a game. I think it would have been both rewarding and frustrating to learn 3D back then, as it was newer and less people knew how to use it. I am thankful I have the resources to learn 3D efficiently today.
 --------------------------------------------------------------------------------------------------------------------------
 
 soggy bread x2.
