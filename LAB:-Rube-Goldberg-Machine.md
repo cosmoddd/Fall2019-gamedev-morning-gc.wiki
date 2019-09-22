@@ -24,7 +24,7 @@ examples from a previous semester:
 - tag every Camera as "MainCamera"
      - double-check that your Main Camera is tagged as "MainCamera"
      - create a Camera object, and also set its tag to "MainCamera", and then disable it (uncheck the checkbox on the Camera **component**)
-     - **note: You don't need to deactivate GameObjects with this method.**
+     - **To reiterate: You don't need to deactivate any GameObjects with this approach, just their attached Camera components.**
 
 - translate this pseudocode, and **put the script on the trigger**:
 <pre>
