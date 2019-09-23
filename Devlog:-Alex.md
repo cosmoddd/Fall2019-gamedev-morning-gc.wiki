@@ -25,3 +25,20 @@ It is the wall in front of me. The normal in Vector3 should be (-10, 0, -10) sin
 
 **Pick a part of the video where you thought either "wow that makes so much sense" or "wtf is that, why would you do that?"**
 The part that the video talked about there are two surfaces for one figure and the computer only paints the one facing outside. It made so much sense since when I was playing games, sometimes I could look through the wall and I could never understand why I could look through from one side, but not the other side. Now it made a lot of sense since the computer was only painting one side of the wall.
+
+9.23 Week 3
+* **Why do you think the user make renders at 2:22 and 3:18? Why do you think we don’t regularly make renders when working in Blender today?**
+
+I think the user wants to make sure everything is doing well in half way and the render looks expected. Ohtherwise, the user has to make the whole project again which is super frustrating. We don't need that because the blender can provide the render within a click and we can check it anytime we want.
+
+* **Which functions / buttons from 3DS 4 are in Blender too? Name at least 3 similarities.**
+
+The first one is the 3D Editor. It is similar to the modify that circles the objects. The second one is the Smoothing surface function. It is similar to the Shade Smooth, or subdevide in blender. The third one is Mapping. It is the same as the Material in Blender.
+
+* **What year is 3DS 4 from? Google / name two 3D games from that year.**
+
+It is from 1994. _Doctor Hauzer_ and _Sensory Overload_.
+
+* **Do you wish you were alive making 3D back then, or are you thankful you are learning 3D in 2019?**
+
+I am thankful that I am learning 3D in 2019. The applications for 3D is much more convenient, though the functions are a little too much for the beginners.
