@@ -21,7 +21,8 @@ Devlog #2:
 
 4. I had no idea that the painter’s algorithm was a thing in computer science. I thought that they had always used z buffering or a process similar.
 
-Devlog #3: 1. I think that the user made renders at 2:22 and 3:18 to be able to see what his object looks like at that moment, so he could make whatever changes going off of what the render looks like. I don’t think we need to regularly make renders nowadays because modern computers and software render them in real time. 
+Devlog #3: 
+1. I think that the user made renders at 2:22 and 3:18 to be able to see what his object looks like at that moment, so he could make whatever changes going off of what the render looks like. I don’t think we need to regularly make renders nowadays because modern computers and software render them in real time. 
 
 2.  Smoothing, Materials, and the movement options under adjust such as move, rotate and scale.
 
