@@ -38,6 +38,8 @@ Zman: [**DominoBoi**](https://slime103.itch.io/dominospizzaburger)
 
 Lynn https://lynntrassh.itch.io/tom-and-jerry
 
+Alex - "To Be Continued":https://enomototakaya.itch.io/tobecontinued
+
 ***
 # WEEK 2 homework, due Sunday September 15th, 7pm
 # [LAB: Treasure Hunt](https://github.com/cosmoddd/Fall2019-gamedev-morning-gc/wiki/LAB:-Treasure-Hunt)
