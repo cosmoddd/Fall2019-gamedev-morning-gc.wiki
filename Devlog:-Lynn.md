@@ -1,4 +1,21 @@
 Lynntrassh at ur service
+
+## DEVLOG 03:
+https://www.youtube.com/watch?v=BayZZQFFO_s
+Why do you think the user make renders at 2:22 and 3:18? Why do you think we don’t regularly make renders when working in Blender today?
+I think that the user was mainly building the basic structure before 2:22, and he renders the model, just to see if it went as he expects, and what else needs to be changed. And 3:18 is when he checks again, see if it satisfies him.
+These days, the computer renders the models in real time, so there is no need to manually render the thing.
+
+Which functions / buttons from 3DS 4 are in Blender too? Name at least 3 similarities.
+Rotate, Scale, Smooth, loop out.
+
+What year is 3DS 4 from? Google / name two 3D games from that year.
+1996.  Tomb Raider, Mario Cart 64, Diablo.
+
+Do you wish you were alive making 3D back then, or are you thankful you are learning 3D in 2019?
+I am so happy to live in the 21 century. Its definitely easier to have the models visualized perfectly in the computer. All the great function of Blender and Maya make things so much better.
+
+
 ## DEVLOG 02:
 - because its the simplest way to define a dot and place, and most importantly, space. By giving them exact position, we the modeler can know exactly what we are doing.
 
