@@ -1,3 +1,9 @@
+# Devlog3
+- I think it's because rendering is an expensive process. And the software back then can not afford to render very often.
+- It has a function similar to modifier in blender, which can duplicate objects in a pattern. It's also similar to the spin function. There is also smoothing.
+- It's from 1994; Games: The Need For Speed, System Shock
+- I can't answer that question, since at that time 3D modeling is probably something very advanced in terms of technology, and because of that I might have a different view on it.
+
 # Devlog2
 - 3 it's the minimal (and only) amount of points needed to decide a definite surface.
 - Painter's algorithm renders each surface from back to front, while Z-Buffer renders each pixel according to the surface it is on that have the lowest stored Z value.
