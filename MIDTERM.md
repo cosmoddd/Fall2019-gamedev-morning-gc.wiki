@@ -1,0 +1,20 @@
+## MIDTERM PROJECT: autobiographical game (solo project)
+- choose a memory, or moment, or real-world real-life aspect of your life / daily routine / identity
+- keep it **small** (you only have 3-4 weeks to do this), keep it **short (1-4 minutes long)**
+- must have 1 interaction / mechanic / verb other than basic movement (e.g. jump, pick-up, vomit, sing, dance, etc.)
+- must be "character based" (control a character in a game world)
+- must use 3D assets (a "2.5D" game is OK)
+    - you must model at least one of each in Blender:
+	- a character (player or npc)
+	- gameplay object / powerup / pickup / item
+	- world object / decoration
+- must maintain a Git repo on GitHub and update it each week, or I will give you a lower midterm grade
+
+- CONSTRAINTS:
+NO TERRAIN TOOL (if you want terrain, model it in Blender)
+NO UNITY STANDARD ASSETS  (make and texture your own assets in Blender)
+NO CODE FROM THE ASSET STORE (roll your own code using the techniques we've covered.)
+
+As always... *SCOPE RESPONSIBLY*
+
+- some examples from past semesters: ...incoming
