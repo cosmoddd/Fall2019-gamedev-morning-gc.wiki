@@ -1,4 +1,4 @@
-### NOTE: FOR SOME OF YOU, THIS WILL BE THE TRICKIEST PART OF THE COURSE. <BR>
+### THIS IS TRICKY AT FIRST, BUT WITH PRACTICE, YOU WILL BE SET FOR THE REST OF YOUR DEV DAYS<BR>
 
 ## 0. have a Unity project
 - it's OK if it's a brand new Unity project
