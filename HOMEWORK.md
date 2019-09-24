@@ -15,10 +15,10 @@
 ***
 Example Finished Projects (these all took ~a month to make)
 <br>
-https://lukebrockmann.itch.io/airport-anarchy
-https://itch.io/jam/intermediate-game-dev-spring-2019-mid-term/rate/391851
-https://annamariakoshy.itch.io/midterm-game
-https://azhcreates.itch.io/mental-checklist
+https://lukebrockmann.itch.io/airport-anarchy<br>
+https://itch.io/jam/intermediate-game-dev-spring-2019-mid-term/rate/391851<br>
+https://annamariakoshy.itch.io/midterm-game<br>
+https://azhcreates.itch.io/mental-checklist<br>
 <br>
 ***
 add links to prototype WebGL player **and your GitHub repo** below here...
