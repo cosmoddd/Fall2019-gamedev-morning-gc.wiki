@@ -1,5 +1,5 @@
 ## MIDTERM MILESTONE 1, due September 29th - 7pm
-## MIDTERM ASSIGNMENT PAGE
+## [MIDTERM ASSIGNMENT PAGE](https://github.com/cosmoddd/Fall2019-gamedev-morning-gc/wiki/MIDTERM)
 ### devlog 4, read ["how to do a gamejam" by Michael Brough](http://mightyvision.blogspot.com/2013/04/how-to-do-game-jam.html)
 - which of Michael Brough's steps seem most important to you? why?
 - so... what is your midterm game concept? (2-3 sentences maximum)
