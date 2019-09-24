@@ -1,3 +1,23 @@
+## MIDTERM MILESTONE 1, due September 29th - 7pm
+## MIDTERM ASSIGNMENT PAGE
+### devlog 4, read ["how to do a gamejam" by Michael Brough](http://mightyvision.blogspot.com/2013/04/how-to-do-game-jam.html)
+- which of Michael Brough's steps seem most important to you? why?
+- so... what is your midterm game concept? (2-3 sentences maximum)
+- what will happen in it? how big will your game world be? can you build all that?
+- what will be hard to make? foresee any difficulties? what do you need to learn to do?
+
+### prototype player movement, camera, and mechanic (with basic test level)
+- you have learned how to make third person and first person games; choose one
+- build a simple test level, it's OK if it's just gray boxes
+- **AVOID WORKING IN BLENDER**, don't do your artpass yet, **focus on prototyping your game functionality**
+- from now on, you must also link to your GitHub repo... [read the Git guide](https://github.com/radiatoryang/fall2018_gamedev2_afternoon/wiki/TUTORIAL:-Tell-Me-How-To-Git)
+
+***
+add links to prototype WebGL player **and your GitHub repo** below here...
+***
+
+
+***
 # WEEK 3 HOMEWORK, due Sunday September 22 7PM
 
 ## devlog: “Messing Around in 3D Studio R4” https://youtube.com/watch?v=BayZZQFFO_s 
