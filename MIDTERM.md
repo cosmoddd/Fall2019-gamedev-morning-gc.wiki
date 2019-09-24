@@ -10,11 +10,11 @@
 	- world object / decoration
 - must maintain a Git repo on GitHub and update it each week, or I will give you a lower midterm grade
 
-**- CONSTRAINTS:**
-
-**- NO TERRAIN TOOL (if you want terrain, model it in Blender)**
-**- NO UNITY STANDARD ASSETS  (make and texture your own assets in Blender)**
-**- NO CODE FROM THE ASSET STORE (roll your own code using the techniques we've covered.)**
+**- CONSTRAINTS:**<br>
+<br>
+**- NO TERRAIN TOOL (if you want terrain, model it in Blender)** <br>
+**- NO UNITY STANDARD ASSETS  (make and texture your own assets in Blender)**  <br>
+**- NO CODE FROM THE ASSET STORE (roll your own code using the techniques we've covered.)**<br>
 
 As always... *SCOPE RESPONSIBLY*
 
