@@ -10,8 +10,16 @@
 - you have learned how to make third person and first person games; choose one
 - build a simple test level, it's OK if it's just gray boxes
 - **AVOID WORKING IN BLENDER**, don't do your artpass yet, **focus on prototyping your game functionality**
-- from now on, you must also link to your GitHub repo... [read the Git guide](https://github.com/radiatoryang/fall2018_gamedev2_afternoon/wiki/TUTORIAL:-Tell-Me-How-To-Git)
+- from now on, you must also link to your GitHub repo... [read the Git guide](https://github.com/cosmoddd/Fall2019-gamedev-morning-gc/wiki/TUTORIAL:-Version-Control,-Git-and-Sourcetree)
 
+***
+Example Finished Projects (these all took ~a month to make)
+<br>
+https://lukebrockmann.itch.io/airport-anarchy
+https://itch.io/jam/intermediate-game-dev-spring-2019-mid-term/rate/391851
+https://annamariakoshy.itch.io/midterm-game
+https://azhcreates.itch.io/mental-checklist
+<br>
 ***
 add links to prototype WebGL player **and your GitHub repo** below here...
 ***
