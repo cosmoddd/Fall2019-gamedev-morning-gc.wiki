@@ -29,7 +29,7 @@ Git is only useful if you make **commits** -- a commit is a snapshot / backup of
 	 - click the ``Stage`` button next to each file you want to stage (hint: all of them)
 - click ``Commit __ files`` button
 ![](https://cosmodmusic.com/pub/test%20project%20for%20git%202.gif)
-
+***
 ## double-check: you should now see your new commit in the timeline in the left sidebar... if you don't, repeat step 3
 
 ## 4. create a "remote" repo on GitHub
@@ -51,15 +51,21 @@ So far, we have done this only on your own "local" computer. We need to create y
 
 ## 5. link your "remote" repo
 We need to tell your "local" repo about the "remote" repo on GitHub
+***
 ![](https://i.imgur.com/G8xOTKE.png)
+***
 ![](https://i.imgur.com/fafNCEp.png)
-
+***
+![](https://i.imgur.com/phWY1uD.png)
+***
+![](https://i.imgur.com/idLQQEo.jpg)
+**and... CONNECTION!?**
 
 ## 6. push your files
 To upload your files to GitHub, you need to "push" your commits
 - click the ``Up arrow`` in the upper-right to push all commits to GitHub
 - if it asks you to login with your password, then do that
-
+![](https://cosmodmusic.com/pub/test%20project%20for%20git%203.gif)
 ## double-check: you should now see "origin/master" in the left sidebar
 ## triple-check: refresh your GitHub repo page... you should now see your files there!
 
