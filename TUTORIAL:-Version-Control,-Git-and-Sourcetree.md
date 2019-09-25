@@ -82,16 +82,20 @@ To upload your files to GitHub, you need to "push" your commits
 ***
 ## 3. save a backup / snapshot (a "commit") in Git
 Git is only useful if you make **commits** -- a commit is a snapshot / backup of all the files in your folder
-- click on ``Commit Message`` and type a good message to describe your changes
+- in the 'Message' area of your Commit panel, type a good message to describe your changes
      - good example: "initial commit" or "added new script for level 3, changed rock model to look more orange"
      - bad example: "blah" or "rat salad" or "I hate git"
 - to commit a file, you must "stage" it first
-     - click ``Untracked files`` button
-	 - click the ``Stage`` button next to each file you want to stage (hint: all of them)
-	 - if it takes too long: click on the long "master" button at the top (to open the Command Palette), type "stage all", and press ENTER
-- click ``Commit __ files`` button
+     Typically you'll want to `Stage` each file you want to comment(hint: all of them)
+- Once you've staged all your files and written a Commit message, click the ``Commit`` button
+![](https://cosmodmusic.com/pub/test%20project%20for%20git%202.gif)
+***
+## double-check: you should now see your new commit in the 'Master' timeline... if you don't, repeat step 3
 
 ## 6. push your files
 To upload your files to GitHub, you need to "push" your commits
-- click the ``Push`` in the upper-right to push all commits to GitHub
+- click the ``Push`` button to push all commits to GitHub.  You can do this at any point in your work session.  
 - if it asks you to login with your password, then do that
+![](https://cosmodmusic.com/pub/test%20project%20for%20git%203.gif)
+## double-check: you should now see "origin/master" in the left sidebar
+## triple-check: refresh your GitHub repo page... you should now see your files there!
