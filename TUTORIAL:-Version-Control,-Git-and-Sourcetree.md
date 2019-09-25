@@ -75,7 +75,9 @@ To upload your files to GitHub, you need to "push" your commits
 - work on your game as usual
 - every now and then, you should **commit** and **push** to **save your progress**
 - you already setup everything, so now you just need to repeat step 3 and 6
-
+<br>
+**TYPICAL GIT WORKFLOW**<br>
+![](https://cosmodmusic.com/pub/test%20project%20for%20git4%20.gif)<br>
 ## 3. save a backup / snapshot (a "commit") in Git
 Git is only useful if you make **commits** -- a commit is a snapshot / backup of all the files in your folder
 - click on ``Commit Message`` and type a good message to describe your changes
