@@ -10,13 +10,15 @@
 ## 2. create a Git folder ("repository") for your Unity project folder
 
 ![](https://i.imgur.com/GeZlsNd.png)
+***
 ![](https://cosmodmusic.com/pub/test%20project%20for%20git.gif)
-
+***
 - (VERY IMPORTANT) DOWNLOAD THIS .GITIGNORE FILE AND PUT IT IN THE ROOT OF YOUR PROJECT DIRECTORY.  
 - https://cosmodmusic.com/pub/.gitignore
 - IT WILL TELL SOURCETREE TO IGNORE UNDER-THE-HOOD PARTS OF YOUR UNITY PROJECT THAT DON'T REQUIRE VERSION CONTROL
-
+***
 ![](https://i.imgur.com/Oz36Kpx.png)
+***
 ## double-check: if you see over 1000 untracked files then you did not do step 2 correctly
 	 
 ## 3. save a backup / snapshot (a "commit") in Git
