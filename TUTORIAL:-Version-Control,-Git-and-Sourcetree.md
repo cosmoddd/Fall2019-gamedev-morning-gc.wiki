@@ -8,29 +8,33 @@
 - go to https://www.sourcetreeapp.com/ and download and install it for free
 
 ## 2. create a Git folder ("repository") for your Unity project folder
-A Git **repository** ("repo") is a folder that remembers how it changes
-- in SourceTree, click ``New Repository`` and browse to your project folder (the folder that has \Assets\ and \ProjectSettings\ in it)
-- (VERY IMPORTANT) then go to ``Tools > Edit .gitignore...`` and open it in a text editor like Notepad (Windows) or TextEdit (Mac)
-     - google "gitignore unity", click the first result, then copy and paste that template into your own
-	 - WHY? the GitIgnore tells Git what files to ignore, and for Unity, we want to ignore 99% of these files... if you don't do this step, then you will have to check thousands of useless files every time you use Git
-	 
-## double-check: if Sublime Merge still says something like "Untracked files: 1000", then you did not do step 2 correctly
+
+![](https://i.imgur.com/GeZlsNd.png)
+![](https://cosmodmusic.com/pub/test%20project%20for%20git.gif)
+
+- (VERY IMPORTANT) DOWNLOAD THIS .GITIGNORE FILE AND PUT IT IN THE ROOT OF YOUR PROJECT DIRECTORY.  
+- https://cosmodmusic.com/pub/.gitignore
+- IT WILL TELL SOURCETREE TO IGNORE UNDER-THE-HOOD PARTS OF YOUR UNITY PROJECT THAT DON'T REQUIRE VERSION CONTROL
+
+![](https://i.imgur.com/Oz36Kpx.png)
+## double-check: if you see over 1000 untracked files then you did not do step 2 correctly
 	 
 ## 3. save a backup / snapshot (a "commit") in Git
 Git is only useful if you make **commits** -- a commit is a snapshot / backup of all the files in your folder
 - click on ``Commit Message`` and type a good message to describe your changes
      - good example: "initial commit" or "added new script for level 3, changed rock model to look more orange"
-     - bad example: "blah" or "robert smells" or "I hate git"
+     - bad example: "blah" or "rat salad" or "I hate git"
 - to commit a file, you must "stage" it first
      - click ``Untracked files`` button
 	 - click the ``Stage`` button next to each file you want to stage (hint: all of them)
-	 - if it takes too long: click on the long "master" button at the top (to open the Command Palette), type "stage all", and press ENTER
 - click ``Commit __ files`` button
+![](https://cosmodmusic.com/pub/test%20project%20for%20git%202.gif)
 
 ## double-check: you should now see your new commit in the timeline in the left sidebar... if you don't, repeat step 3
 
 ## 4. create a "remote" repo on GitHub
 So far, we have done this only on your own "local" computer. We need to create your repo's twin on GitHub, the "remote" repo
+![](https://i.imgur.com/kxVyuWy.png)
 - go to GitHub.com, log-in, click the ``+`` button in upper-right corner, and select ``New Repository``
 - name your GitHub repository
      - ignore GitHub.com's bad name suggestion
@@ -44,9 +48,12 @@ So far, we have done this only on your own "local" computer. We need to create y
      - it should start with "https"
 	 - it should end with ".git"
 
+
 ## 5. link your "remote" repo
 We need to tell your "local" repo about the "remote" repo on GitHub
-- ** IN PROGRESS
+![](https://i.imgur.com/G8xOTKE.png)
+![](https://i.imgur.com/fafNCEp.png)
+
 
 ## 6. push your files
 To upload your files to GitHub, you need to "push" your commits
