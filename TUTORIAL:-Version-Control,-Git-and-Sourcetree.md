@@ -25,9 +25,8 @@ Git is only useful if you make **commits** -- a commit is a snapshot / backup of
      - good example: "initial commit" or "added new script for level 3, changed rock model to look more orange"
      - bad example: "blah" or "rat salad" or "I hate git"
 - to commit a file, you must "stage" it first
-     - click ``Untracked files`` button
-	 - click the ``Stage`` button next to each file you want to stage (hint: all of them)
-- click ``Commit __ files`` button
+     Typically you'll want to `Stage` each file you want to comment(hint: all of them)
+- click the ``Commit`` button
 ![](https://cosmodmusic.com/pub/test%20project%20for%20git%202.gif)
 ***
 ## double-check: you should now see your new commit in the timeline in the left sidebar... if you don't, repeat step 3
