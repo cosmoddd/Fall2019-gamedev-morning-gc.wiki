@@ -64,7 +64,7 @@ We need to tell your "local" repo about the "remote" repo on GitHub
 
 ## 6. push your files
 To upload your files to GitHub, you need to "push" your commits
-- click the ``Up arrow`` in the upper-right to push all commits to GitHub
+- click the ``Push`` button to push all commits to GitHub.  You can do this at any point in your work session.  
 - if it asks you to login with your password, then do that
 ![](https://cosmodmusic.com/pub/test%20project%20for%20git%203.gif)
 ## double-check: you should now see "origin/master" in the left sidebar
