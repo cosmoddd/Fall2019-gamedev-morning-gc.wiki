@@ -21,15 +21,15 @@
 	 
 ## 3. save a backup / snapshot (a "commit") in Git
 Git is only useful if you make **commits** -- a commit is a snapshot / backup of all the files in your folder
-- click on ``Commit Message`` and type a good message to describe your changes
+- in the 'Message' area of your Commit panel, type a good message to describe your changes
      - good example: "initial commit" or "added new script for level 3, changed rock model to look more orange"
      - bad example: "blah" or "rat salad" or "I hate git"
 - to commit a file, you must "stage" it first
      Typically you'll want to `Stage` each file you want to comment(hint: all of them)
-- click the ``Commit`` button
+- Once you've staged all your files and written a Commit message, click the ``Commit`` button
 ![](https://cosmodmusic.com/pub/test%20project%20for%20git%202.gif)
 ***
-## double-check: you should now see your new commit in the timeline in the left sidebar... if you don't, repeat step 3
+## double-check: you should now see your new commit in the 'Master' timeline... if you don't, repeat step 3
 
 ## 4. create a "remote" repo on GitHub
 So far, we have done this only on your own "local" computer. We need to create your repo's twin on GitHub, the "remote" repo
