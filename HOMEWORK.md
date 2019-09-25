@@ -11,6 +11,7 @@
 - build a simple test level, it's OK if it's just gray boxes
 - **AVOID WORKING IN BLENDER**, don't do your artpass yet, **focus on prototyping your game functionality**
 - from now on, you must also link to your GitHub repo... [read the Git guide](https://github.com/cosmoddd/Fall2019-gamedev-morning-gc/wiki/TUTORIAL:-Version-Control,-Git-and-Sourcetree)
+** be prepared to have a partner play-test your prototype in class on Monday*
 
 ***
 Example Finished Projects (these all took ~a month to make)
