@@ -2,10 +2,10 @@
 ## MIDTERM MILESTONE 1, due September 29th - 7pm
 ## [MIDTERM ASSIGNMENT PAGE](https://github.com/cosmoddd/Fall2019-gamedev-morning-gc/wiki/MIDTERM)
 ### devlog 4, read ["how to do a gamejam" by Michael Brough](http://mightyvision.blogspot.com/2013/04/how-to-do-game-jam.html)
-- which of Michael Brough's steps seem most important to you? why?
-- so... what is your midterm game concept? (2-3 sentences maximum)
-- what will happen in it? how big will your game world be? can you build all that?
-- what will be hard to make? foresee any difficulties? what do you need to learn to do?
+- Which of Michael Brough's steps seem most important to you? why?
+- Now that you've had some time to think on the concept we worked out in Lab - put it in writing.  What is it, in nutshell? (2-3 sentences maximum)
+- What will happen in it? how big will your game world be? can you build all that?
+- What will be hard to make? foresee any difficulties? what do you need to learn to do?
 
 ### prototype player movement, camera, and mechanic (with basic test level)
 - you have learned how to make third person and first person games; choose one
