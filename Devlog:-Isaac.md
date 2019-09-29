@@ -1,3 +1,14 @@
+**9/29/2019**
+Which of Michael Brough's steps seem most important to you? why?
+Playing the game frequently and often, seems the most important to me. Your game's purpose is to be played, and if it fails at that, then you have a problem on your hands.
+Now that you've had some time to think on the concept we worked out in Lab - put it in writing. What is it, in nutshell? (2-3 sentences maximum)
+My game is going to be a game where you have to navigate everyday situations while having Tourette's syndrome. It takes place in a middle school, and you have to navigate through many daily tasks while trying your hardest to not have a tic. Some examples: walking through a crowded hallway, taking a test, talking with a group of people. 
+What will happen in it? how big will your game world be? can you build all that?
+My game world will be the size of a very small school, comprised of an entrance, main hallway, your classroom, and a lunchroom. 
+What will be hard to make? foresee any difficulties? what do you need to learn to do?
+I can see myself struggling to code the interactions with other students, and I need to learn how to raycast so I can just. Figure it all out. 
+
+
 **9/15/2019**
 Triangles are primarily used in 3D models because they are the most minimalist way to make a plane in 3D space. You can't make a plane with just one or two points in 3D, and you do not want too many points in space which will take up too much data. Occlusion is created by using the painters algorithm, which renders the objects in the scene from farthest to nearest first, similar to how a painter creates a painting. Z-buffering is a more complicated algorithm for occlusion, but it is faster. It uses a matrix of values initialized to infinity, and stores the values of the lowest polygon values in memory. It can cause an issue if two objects are at the same distance, and will flicker. On my right is my computer monitor screen. I am not sure what it's normal would be, because I am still unsure of the concept of normals in general. I really did not understand in this video the Z-Buffering algorithm, it is really confusing overall.
 
