@@ -30,3 +30,12 @@ _Depends on the game, genre and platform.  Pubs play a role, but some games have
 3. 3D Studio 4 was released in 1994. Donkey Kong Country and Tekken also came out during that year.
 
 4. I am soooo so so so so thankful for the advancements made to 3D Modeling software, and that I am learning it in 2019.
+
+### Devlog 4
+1. I believe step 6 is the most important out of them all because it’s about scoping. Sure all the other steps are good for working on the game, but ultimately you need to finish the game. That’s why step 6 is so important, you need to learn to let ideas go and scope down to complete the game, “Kill your babies.”
+
+2. You are trapped between two crumbling dimensions, and the way out is an interdimensional portal at the far edge where these dimensions collide. The power to shift yourself and objects between these two dimensions is your tool to find a way towards safety.
+
+3. You will wake up on a relatively safe platform, and straight ahead you can see the glow of the portal. However, the path in front of you appears to be falling apart. Suddenly the platform you’re on starts to collapse, and you’re forced to push forward. The world will be this one level, with the time length of the path about 2-3 minutes. I’ll most likely be able to build it all.
+
+4. The hardest part to make will be the visual shader effect of “crossing dimensions” with the camera. I probably won’t be able to get the split-screen effect I want exactly, so I’ll compromise on the effect a bit. I’ll need to learn to work with shaders.
