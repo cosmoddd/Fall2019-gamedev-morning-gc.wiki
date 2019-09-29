@@ -29,6 +29,7 @@ add links to your GitHub repo** below the line--V
 [Michael's Not-An-Example Github Project](https://github.com/mtang8264/Locked)
 Siena's repo : https://github.com/ses880/intMidterm
 [Isaac's Project](https://github.com/isaacwirth527/Tics)
+[Ron's Project](https://github.com/RonojoyMitra/BusinessAsUsual)
 ***
 # WEEK 3 HOMEWORK, due Sunday September 22 7PM
 
