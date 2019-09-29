@@ -23,7 +23,7 @@ https://annamariakoshy.itch.io/midterm-game<br>
 https://azhcreates.itch.io/mental-checklist<br>
 <br>
 ***
-add links to prototype WebGL player **and your GitHub repo** below here...
+add links to your GitHub repo** below here...
 ***
 [Greg's Example Github Project](https://github.com/cosmoddd/Fall2019-gamedev-morning-gc)
 ***
