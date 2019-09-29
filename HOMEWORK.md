@@ -25,8 +25,7 @@ https://azhcreates.itch.io/mental-checklist<br>
 ***
 add links to prototype WebGL player **and your GitHub repo** below here...
 ***
-
-
+[Greg's Example Github Project](https://github.com/cosmoddd/Fall2019-gamedev-morning-gc)
 ***
 # WEEK 3 HOMEWORK, due Sunday September 22 7PM
 
