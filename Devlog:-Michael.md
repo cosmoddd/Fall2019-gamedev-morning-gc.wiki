@@ -1,3 +1,13 @@
+Devlog 4 - September 29th:
+
+Step 6 is by far the most important to me. In my experience at game jams its always a good idea to start with a massive idea and then scale back to what seems reasonable within your time after you've gotten a sense of how difficult each step of your original idea would have taken.
+
+An environmental first-person puzzle game which gives the player a sense of unease and discomfort.
+
+The player will begin in a hallway and then walk into their small one-room apartment. After they sleep they will find themselves locked in until they can find a way out. Everything else is bonuses. I think I can make everything as long as I'm alright with a bit more of a stylized look than a completely realistic look.
+
+Modeling everything and testing puzzles can be challenging. It's always difficult to create puzzles which can be solved within reason but aren't completely obvious. I'm also not the best at 3D modeling so everything I make will probably have to be sort of simplistic and stylized rather than real looking.
+
 Devlog 3 - September 22nd:
 
 I assume the reason the user made renders at those points was to assure that the model was faced the right way. It's pretty easy for us to accidentally create back-facing faces in modern Blender so I can't imagine how it must have been working with only wireframes in such old software. I assume the reason we don't have to render so much in Blender is that our computers are powerful enough to be constantly showing us more details without having to fully render everything.
