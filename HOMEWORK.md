@@ -30,6 +30,7 @@ add links to your GitHub repo** below the line--V
 Siena's repo : https://github.com/ses880/intMidterm
 [Isaac's Project](https://github.com/isaacwirth527/Tics)<br>
 [Ron's Project](https://github.com/RonojoyMitra/BusinessAsUsual)
+[Luke's Project](https://github.com/RePleX49/Two-Camera-POV)<br>
 ***
 # WEEK 3 HOMEWORK, due Sunday September 22 7PM
 
