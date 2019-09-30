@@ -31,6 +31,7 @@ Siena's repo : https://github.com/ses880/intMidterm
 [Isaac's Project](https://github.com/isaacwirth527/Tics)<br>
 [Ron's Project](https://github.com/RonojoyMitra/BusinessAsUsual)
 [Luke's Project](https://github.com/RePleX49/Two-Camera-POV)
+[Alex's Project](https://github.com/TakayaEnomoto/VolleyDeathMatch)
 ***
 # WEEK 3 HOMEWORK, due Sunday September 22 7PM
 
