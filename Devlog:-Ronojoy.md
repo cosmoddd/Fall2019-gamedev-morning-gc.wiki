@@ -30,6 +30,16 @@ Devlog #3:
 
 4. Absolutely not. It seems much more tedious and time consuming than 3D modelling today. 
 
+Devlog #4:
+1.In my opinion step 6 seems to be the most important. Overscoping is such a common thing when trying to come up with ideas for games and especially when you have a very limited amount of time to execute them.
+
+2.You’re a grumpy man who hates people but people can’t seem to leave you alone. 
+
+3.The game consists of you closing a series of doors on people’s faces as you just want to be left alone. 
+
+4.Coming up with interesting characters to visit you seems like it will be the biggest challenge.
+
+
 
 
 
