@@ -35,6 +35,7 @@ Siena's repo : https://github.com/ses880/intMidterm
 
 
 [Justin's Project](https://github.com/vnotjustin/Sunflower)
+[Zitta's Project](https://github.com/zittacheng/TheLaptop)
 ***
 # WEEK 3 HOMEWORK, due Sunday September 22 7PM
 
