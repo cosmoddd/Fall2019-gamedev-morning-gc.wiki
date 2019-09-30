@@ -11,9 +11,11 @@ Now that you've had some time to think on the concept we worked out in Lab - put
 I would like to make a silly game, that reflects my long way of growing up, by giving out a lot of bad choices along with the consequences of them. The effect I am expecting is that players could burst out laughs when seeing the feedback, feel related to them, and feel the realism(even though the feedback are extravagant).
 
 What will happen in it? how big will your game world be? can you build all that?
-My game will happen in 3 small room, with fixed perspectives (camera will only rotate and adjust it self when going to specifics area of the space. 
+My game will happen in 3 small room （and a hallway）, with fixed perspectives (camera will only rotate and adjust it self when going to specifics area of the space. The three rooms are in three different times, what happened in the room of history will get a correspondent result in present.
 
 What will be hard to make? foresee any difficulties? what do you need to learn to do?
+The movement of the camera will be a challenge for me, as I am using one single cam, and its rotating and moving would be related to trigonometry.
+
 
 
 
