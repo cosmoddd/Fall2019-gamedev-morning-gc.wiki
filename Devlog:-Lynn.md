@@ -1,5 +1,22 @@
 Lynntrassh at ur service
 
+## DEVLOG 04:
+http://mightyvision.blogspot.com/2013/04/how-to-do-game-jam.html
+Which of Michael Brough's steps seem most important to you? why?
+* To me, the step 4 is very important and sometimes challenging.
+"Spend lots of time on graphics, and on getting the feel of the controls right. These are really important for being able to trick yourself that this could plausibly be an Actual Game."
+This whole step could take quite a long time, as not every try could be it. In this step, the designers are deciding the main mechanics of the game. If the basic controls, the interaction feels right to fit the theme and are able to express the message that need to be done, then there is the next step. 
+
+Now that you've had some time to think on the concept we worked out in Lab - put it in writing. What is it, in nutshell? (2-3 sentences maximum)
+I would like to make a silly game, that reflects my long way of growing up, by giving out a lot of bad choices along with the consequences of them. The effect I am expecting is that players could burst out laughs when seeing the feedback, feel related to them, and feel the realism(even though the feedback are extravagant).
+
+What will happen in it? how big will your game world be? can you build all that?
+My game will happen in 3 small room, with fixed perspectives (camera will only rotate and adjust it self when going to specifics area of the space. 
+
+What will be hard to make? foresee any difficulties? what do you need to learn to do?
+
+
+
 ## DEVLOG 03:
 https://www.youtube.com/watch?v=BayZZQFFO_s
 Why do you think the user make renders at 2:22 and 3:18? Why do you think we don’t regularly make renders when working in Blender today?
