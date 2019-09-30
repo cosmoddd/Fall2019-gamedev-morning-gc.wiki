@@ -24,3 +24,6 @@ Messing Around in 3D Studio R4. <p>
 We don't regularly make renders because blender has a cheap render mode which gives a decent preview of what the final render will look like without fully calculating everything. A few functions in common between Blender at 3DS-R4 are placing and connecting verticies and using an array to create circles/cylinders. 3D Studio R4 was big in the early 1990s. I couldn't find particular games that used this software but I'd imagine it being used extensively for games like the first Resident Evil. I am greatful for the amazing realtime photorealism and out of this world possibilities Blender allows for today.
 
 [**DominoBoi**](https://slime103.itch.io/dominospizzaburger)
+
+## Entry: 04 <p>
+How to do a Game Jam. <p>
