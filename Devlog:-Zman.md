@@ -27,3 +27,4 @@ We don't regularly make renders because blender has a cheap render mode which gi
 
 ## Entry: 04 <p>
 How to do a Game Jam. <p>
+The most important step is probably "play the game" as Michael himself indicates when he explicitly says it's far more important than programming. That is what seperates making a game from just making any ol'piece of software. A good game, of course, requires hours and hours of playtesting by different hands. My concept is fairly simple, essentially the player will control a bike while navigating a trail. Although it might turn out more like a sled. I plan making trail large enough to contain a small sotry arc of rolling hills so to speak. I think the hardest thing will be getting the bike controls to feel right. The player has to believe they are rolling and pedaling up and down hills not sliding or out of control. 
