@@ -42,3 +42,13 @@ It is from 1994. _Doctor Hauzer_ and _Sensory Overload_.
 * **Do you wish you were alive making 3D back then, or are you thankful you are learning 3D in 2019?**
 
 I am thankful that I am learning 3D in 2019. The applications for 3D is much more convenient, though the functions are a little too much for the beginners.
+
+9.30 week 4<br>
+* **Which of Michael Brough's steps seem most important to you? why?**<br>
+The 7th step that ties all things together is the most important to me because I always want to put everything I want, or I like, into my game. They usually seems to be too much for a game and for the players to play.<br>
+* **Now that you've had some time to think on the concept we worked out in Lab - put it in writing.**<br>
+I'm going to make a first-person volleyball game. In this game, I need to make 2 players to move. They can DASH, JUMP, Hit the ball up and forward; a ball to mess around; and floors that fall when the volleyball hits on them.<br>
+* **What will happen in it? how big will your game world be? can you build all that?**<br>
+As I said above. It will be a volleyball ground big. I can build all that, hopefully.<br>
+* **What will be hard to make? foresee any difficulties? what do you need to learn to do?**<br>
+I'm worrying about the physics of the ball, as well as the programming part of hitting the ball. I need to learn raycast for the "hitting the ball" part for sure.
