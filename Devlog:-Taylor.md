@@ -63,3 +63,22 @@ Scale Bevel insert, move vertex, insert vertex.
 
 **Do you wish you were alive making 3D back then, or are you thankful you are learning 3D in 2019?**
 Ya know, as much as I kind of hate modeling with blender, I like the fact that my skill set at beginner level has pretty similar results to games from 1994. It's easier to get a product you'r proud of in a shorter amount of time with preset shapes.
+
+## Due 9/30/19:[""how to do a gamejam" by Michael Brough"](http://mightyvision.blogspot.com/2013/04/how-to-do-game-jam.html) Response:
+Just pretend this was done at 7 pm
+**Which of Michael Brough's steps seem most important to you? why?**
+I..... I hated basically all of them. As a gamedesigner, I think I choose concepts that I think I can easily do because A. I underestimate myself a lot, and B. Anything more challenging ends up breaking my game and I restart the entire file C. I can't handle a lot of challenges on my own, and I hate asking for help, mainly cause of the whole" I'm 100% independent I can totally figure this out with out being annoying" mentality.
+That said the first step of have a concept seems the most important. What my under scoping type of brain says is Pick a theme and a skeleton for what you want your game to be. Like a quiz game and cats. Get that concept locked and get a player and controls working. Aka Make sure you have a outline for NaNOWRIMO. Everything else in your game is just fluff and detail. GameJams Really should be treated like rough drafts not final products with how frequent they are. Ultimately anything made in 24 hours could of been better if you had 48 hours or even 174 hours. just know that isn't a representation of your work.
+
+**Now that you've had some time to think on the concept we worked out in Lab - put it in writing. What is it, in nutshell? (2-3 sentences maximum)**
+
+I want to make a game that forces the player to interact with things I like and see the near daily struggle of wanting to share something you are interested in and Something you created With a population of people you care about, But they don't care about what you are interested in. To accomplish this my plan is to have a player acquire a cassette representative of a song and have an NPC give a not positive yet not negative reaction. Following that, I want the player to have to complete an activity To symbolize something like the editing of a meme in photo shop, and the game ends when you give that to the npc and Get a not positive yet not negative response. 
+
+**What will happen in it? how big will your game world be? can you build all that?**
+
+I think my world is gonna be pretty small. Even with that focus, I doubt I'll be able to build it.
+
+**What will be hard to make? foresee any difficulties? what do you need to learn to do?**
+
+I need to learn how to do a lot, All of it will be hard to make, That't kind of the point of learning....
+I still have no clue what I want the activity to be, and text on screen is a no from me, yet I plan on using it as a congratulations on acquiring the cassette. Maybe I can use that same text so the computer tells you "Achievement Unlocked: One of your peers did something cool.
