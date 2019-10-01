@@ -1,5 +1,5 @@
 ## MIDTERM PROJECT: autobiographical game (solo project)
-## Midterm due date:  SUNDAY OCTOBER 22ND 7PM
+## Midterm due date:  SUNDAY OCTOBER 20ND 7PM
 ***
 - choose a memory, or moment, or real-world real-life aspect of your life / daily routine / identity
 - keep it **small** (you only have 3-4 weeks to do this), keep it **short (1-4 minutes long)**
