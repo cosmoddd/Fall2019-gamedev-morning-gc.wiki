@@ -21,7 +21,7 @@
 As always... *SCOPE RESPONSIBLY*
 
 Example Finished Projects (these all took ~a month to make)
-https://lukebrockmann.itch.io/airport-anarchy
-https://dataecto.itch.io/mind-cleaning
-https://annamariakoshy.itch.io/midterm-game
-https://azhcreates.itch.io/mental-checklist
+https://lukebrockmann.itch.io/airport-anarchy<br>
+https://dataecto.itch.io/mind-cleaning<br>
+https://annamariakoshy.itch.io/midterm-game<br>
+https://azhcreates.itch.io/mental-checklist<br>
