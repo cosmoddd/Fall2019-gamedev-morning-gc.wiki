@@ -20,4 +20,8 @@
 
 As always... *SCOPE RESPONSIBLY*
 
-- some examples from past semesters: ...incoming
+Example Finished Projects (these all took ~a month to make)
+https://lukebrockmann.itch.io/airport-anarchy
+https://dataecto.itch.io/mind-cleaning
+https://annamariakoshy.itch.io/midterm-game
+https://azhcreates.itch.io/mental-checklist
