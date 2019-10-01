@@ -20,7 +20,7 @@
 
 As always... *SCOPE RESPONSIBLY*
 
-Example Finished Projects (these all took ~a month to make)
+Example Finished Projects (these all took ~a month to make)<br>
 https://lukebrockmann.itch.io/airport-anarchy<br>
 https://dataecto.itch.io/mind-cleaning<br>
 https://annamariakoshy.itch.io/midterm-game<br>
