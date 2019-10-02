@@ -1,3 +1,12 @@
+# Devlog4
+- For the game jam steps, I think the most important one is step 4. personally speaking, I can only be motivated by projects that I like. If I start playing my own game and see the ugly graphics and clunky movements, I tend to lose hope on the project no matter how insane the idea behind is. So no matter I'm doing a game jam or working on a semesters-long project, I always polish my prototype as soon as possible to please myself in order to develop it further.
+
+- For the midterm project, it's likely to be a survival game about game dev?
+- The player will have to make games, draw assets, and play games, to keep their sanity and existence.
+- Right now I'm imagine the entire game is happening on a laptop screen, and the gameplay is opening different apps to stay alive.
+- Right now I'm using render texture for the laptop screen, as it's a completely new thing to me, but it has some issues with resolution and screen size. So maybe I need to find another way to make the screen. Maybe I'll use Canvas, but Canvas cannot interacts with light and shadow...I still haven't figure it out.
+
+
 # Devlog3
 - I think it's because rendering is an expensive process. And the software back then can not afford to render very often.
 - It has a function similar to modifier in blender, which can duplicate objects in a pattern. It's also similar to the spin function. There is also smoothing.
