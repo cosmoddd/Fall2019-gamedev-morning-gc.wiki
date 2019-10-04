@@ -7,16 +7,17 @@
      - what are you going to do next? do you have any concerns?
      - how do you feel about your progress so far?
 
-### iterate on your midterm prototype: start prototyping content / level / game world
+### iterate on your midterm prototype: start prototyping content / level / game world.  I want to play some semblance of this on Monday.
+
 - finish your movement / input tuning; if you haven't prototyped all your mechanics, ASK FOR HELP ASAP
 - make a more complicated test level / game world now
 - start modeling the most important game-critical meshes in Blender now
 - don't forget to push / update your GitHub repo! 
-     - you just need to commit and push... see the [git guide](https://github.com/cosmoddd/spring2019-gamedev-morning/wiki/TUTORIAL---Tell-Me-How-To-GIT--(work-in-progress)) for help
+     - you just need to commit and push... see the [git guide](https://github.com/cosmoddd/Fall2019-gamedev-morning-gc/wiki/TUTORIAL:-Version-Control,-Git-and-Sourcetree) for help
      - to **avoid losing credit on homework, you must push to your GitHub** anytime from before **Sunday Oct 6th 7pm**
 
 ***
-add links to your GitHub repo** below here -v...
+once again, add links to your GitHub repo** below here -v...
 ***
 
 ***
