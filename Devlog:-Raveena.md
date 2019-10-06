@@ -10,9 +10,6 @@ The second point about how keeping a devlog helps manage time. I think for me, e
 
 Last week I created a pigeon model I enjoyed more than my first one, coded my pigeon behavior, and adjusted my players movement to feel better. I think this week I'd like to started building a maze for my player to navigate through to find bread, model LOTS of assets, adjust the pigeon behavior code to fit better, etc. I definitely think coding is my biggest concern. I know that Greg thinks I will be okay coding wise and that I'm on scope, but I'm still pretty weak at translating what I understand code wise into actual code, which gets frustrating. I do feel behind on my asset creation because I have so much backlog I must address for my Japanese class, which is preventing me from modeling in blender more often. I feel like if I can dedicate more time this week in blender and coding I will be able to finish a large portion of my game. As for my progress so far, I think I am in a okay place. My player can move smoothly and the pigeon behavior works as I want it to, I just need to readjust the pigeon behavior to not just latch onto the player immediately, but spread the speed out so the player can actually play. 
 
-what did you do last week?
-what are you going to do next? do you have any concerns?
-how do you feel about your progress so far?
 --------------------------------------------------------------------------------------------------------------------------
 
 soggy bread x4.
