@@ -82,3 +82,14 @@ I think my world is gonna be pretty small. Even with that focus, I doubt I'll be
 
 I need to learn how to do a lot, All of it will be hard to make, That't kind of the point of learning....
 I still have no clue what I want the activity to be, and text on screen is a no from me, yet I plan on using it as a congratulations on acquiring the cassette. Maybe I can use that same text so the computer tells you "Achievement Unlocked: One of your peers did something cool.
+
+##Due 10/6/19 ["10 Things I Learned In One Year Of Keeping a Devlog" by J. Kyle Pittman](http://gunmetalarcadia.com/wordpress/10-things-i-learned-in-one-year-of-keeping-a-devlog/) Response##
+
+**which of those 10 things resonates with you? why?**
+
+"Sometimes I think I like the writing even more than making games" I mean that's not one of the 10 things, but it sums up a lot of them. Its hard to estimate the time it takes to do a task and organize what you have left to do.
+
+**write a 100-150 word devlog entry about your midterm project: what did you do last week?, what are you going to do next? do you have any concerns?,how do you feel about your progress so far?**
+In terms of what I have accomplished in class I'm actually really proud. Easily half of the first portion of my game is coded, which maybe I underestimated how long that would take. That said, I haven't trimmed the audio clip, and once I complete the second part of my game, the booleans I have inlace will become more complex. A problem that has raised is I still have no clue what I want the second half of my game to be. Its still a giant box of "Complete An Activity, than return to the NPC". What I have left to do is figure out what audio I want the third button to be, than mock the code for it, and trim all 3 audios and put them in to the scene, I also need to finish my cassette that symbolizes the player has learned a new song they like (that cassette appears in the corner of the screen and disappears on collision. That giant box of "an activity" is so vague and that adds more code I don't know for what on to this list.
+In all honesty I'm in a phase where I really just don't feel like doing work when I'm bored and have literally nothing else do. I mean I should be doing it, and I know I'll finish it to some caliber before the due date and time, but I'm stressed knowing I'm using poor time management, so I'm procrastinating and making the time management worse. Furthermore I also have a different midterm I have yet to start or any idea on how to start, so that's gonna be fun.  
+
