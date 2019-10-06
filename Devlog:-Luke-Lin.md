@@ -43,3 +43,8 @@ _"Kill your darlings" is the more, ah, appropriate way of putting it._
 4. The hardest part to make will be the visual shader effect of “crossing dimensions” with the camera. I probably won’t be able to get the split-screen effect I want exactly, so I’ll compromise on the effect a bit. I’ll need to learn to work with shaders.
 
 _I can guide you in this regard._
+
+### Devlog 5
+1. The part on “Progress is more apparent to myself” really describes how I’m feeling right now in terms of slowly progressing. I made a really big leap with what I have so far, but now it feels like I’m getting news things in too slow. That’s mostly due to me wanting a very specific controller feel, but it is a bit demoralizing as Pittman puts it. I think since it’s a bit short of a project, the devlog doesn’t scale as well for showing progression.
+
+2. I worked on the player controller for movement and the third person camera. In addition, I made the first dissolve shader I needed for platforms, and I prototyped a Sphere cast to interact with the dissolving platforms. There is a small level blockout as well. Next, I want to refine the Spherecast, and blockout more of the level. I’m a bit concerned on the controller because I do want to tweak it to very specific standards. I feel that my progress was pretty good up till now, and I’m kind of stagnating a bit. Hopefully, I get a boost this week.
