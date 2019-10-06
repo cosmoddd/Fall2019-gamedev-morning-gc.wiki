@@ -1,3 +1,42 @@
+soggy bread x5.
+
+**Devlog #5**
+
+**Which of those 10 things resonates with you? why?**
+
+The second point about how keeping a devlog helps manage time. I think for me, even though I don't necessarily use my devlog to keep track of my game progress, I use a bullet journal and apps like trello to track my progress and time management. I have a hard time with time management sometimes because I often fall sick and its hard to catch up on all my subjects. I usually write down everything I need to do and check it off as I go, but I found that if I don't put mini deadlines for myself to finish work, I do it all the day before, which doesn't allow me to give out my best work. 
+
+**Write a 100-150 word devlog entry about your midterm project**
+
+Last week I created a pigeon model I enjoyed more than my first one, coded my pigeon behavior, and adjusted my players movement to feel better. I think this week I'd like to started building a maze for my player to navigate through to find bread, model LOTS of assets, adjust the pigeon behavior code to fit better, etc. I definitely think coding is my biggest concern. I know that Greg thinks I will be okay coding wise and that I'm on scope, but I'm still pretty weak at translating what I understand code wise into actual code, which gets frustrating. I do feel behind on my asset creation because I have so much backlog I must address for my Japanese class, which is preventing me from modeling in blender more often. I feel like if I can dedicate more time this week in blender and coding I will be able to finish a large portion of my game. As for my progress so far, I think I am in a okay place. My player can move smoothly and the pigeon behavior works as I want it to, I just need to readjust the pigeon behavior to not just latch onto the player immediately, but spread the speed out so the player can actually play. 
+
+what did you do last week?
+what are you going to do next? do you have any concerns?
+how do you feel about your progress so far?
+--------------------------------------------------------------------------------------------------------------------------
+
+soggy bread x4.
+
+**Devlog #4**
+
+**Which of Michael Brough's steps seem most important to you? why?**
+
+Step 10 resonated with me the most because I believe that creating any artistic work should not be done under constraints that restrict the artist from maximizing their creative talent to execute their work (programming, graphics, assets, etc.). Perhaps putting constraints can be helpful sometimes, but in terms of creating a game that isn't under a company, I think giving yourself time to test and play with an idea is more important then trying to scrap a game together in under 3 or less days. 
+
+**Now that you've had some time to think on the concept we worked out in Lab - put it in writing. What is it, in nutshell? (2-3 sentences maximum)**
+
+You are in union square surrounded by pigeons. You love pigeons, however you have a deadly fear of them. Find the loaf (or untainted piece) of bread to appease the pigeons and escape. 
+
+**What will happen in it? how big will your game world be? can you build all that?**
+
+You will play as the person navigating around the plane, which is modeled after Union Square to find the bread and try not to touch the pigeons, or you lose. I think the game world will be relatively big, or big enough so its not to hard or easy to find the bread. I think I can build all of it if I keep everything simple or low poly. 
+
+**What will be hard to make? foresee any difficulties? what do you need to learn to do?**
+
+I think coding will be the hardest thing for me. I am a weak programmer so I will have to ask for plenty of help and learn along the way. I think some assets I want detailed, but because of time I am not sure I can go quite detailed. I think laying out a maze for the player to find bread that isn't too hard or easy will take some testing. 
+
+--------------------------------------------------------------------------------------------------------------------------
+
 soggy bread x3.
 
 **Devlog #3**
