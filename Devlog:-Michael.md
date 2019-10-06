@@ -1,3 +1,13 @@
+Devlog 5 - October 6th - Time to get Spoopy:
+
+Of those ten points, I think the ones that resonate the most with me are "Keeping a devlog forces me to schedule my time better," "My progress is more apparent to myself," and "This game is still exciting to me." I often find myself excited about a project that I want to start working on but I'm not really sure what I'm doing or where I'm going with it and I end up getting distracted by other ideas and don't follow through on things.
+
+This past week I spent a lot of time working on the look of the game. I've done a decent bit of 3D modeling of assets and trying to figure out how to get my baked lighting to work better. I was having an issue where my lights were really lighting things up quite as much as I wanted. It seems that things are just naturally a lot darker than I thought and I had to increase a few variables in the Lighting menu to get the light to bounce around more and bring out more of the actual color of the environment. Things look a good bit better now I think and I've set myself up to continue working.
+
+This next week I want to start focusing mostly on the puzzles of the game. I have a loose idea of the story of the game but I think I need to step away from the game engine to start planning puzzles and environmental story beats a little better. As with most things which are on a schedule, I'm a little concerned with having enough time to get everything done, but I think I should be able to get it all done if I just make sure that everything I put into the game works that way I can create some kind of ending or cliffhanger or something along those lines.
+
+***
+
 Devlog 4 - September 29th:
 
 Step 6 is by far the most important to me. In my experience at game jams its always a good idea to start with a massive idea and then scale back to what seems reasonable within your time after you've gotten a sense of how difficult each step of your original idea would have taken.
