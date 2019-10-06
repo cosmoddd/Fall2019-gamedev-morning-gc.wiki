@@ -19,6 +19,7 @@
 ***
 once again, add links to your GitHub repo** below here -v...
 ***
+https://github.com/isaacwirth527/Tics
 
 ***
 ## FYI THE MIDTERM IS DUE - SUNDAY OCTOBER 20TH 7PM
