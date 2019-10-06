@@ -2,6 +2,7 @@
 From the blog post, I feel that using a devlog to keep track of progress is a really important factor. By forcing yourself to have  at least two substantial things to write about each week, it helps you pace yourself with your game, and not overwork yourself in the process.
 
 Last week I worked on creating a bunch of 3D models, and building the world that the game will take place in. I tinkered with lighting, and began to create some basic prototype materials for my objects - that will hopefully be updated in the future if time permits. Next, I will work on fleshing out the mechanics of the game. Specifically, the hallway portion and the dialogue portion that is available in the cafeteria. So far, I feel that I am making good progress. I am using an app on my computer to make sure I complete certain tasks on time for this assignment. I am worried that I won't be able to code a good dialogue system this week (because I will be missing lab for Yom Kippur), but luckily I have the internet at my fingertips to help me with that if needed. So far, progress is coming along smoothly, and I can't wait to work on it some more. 
+_Glad to hear it's going well!_
 
 **9/29/2019**
 Which of Michael Brough's steps seem most important to you? why?
