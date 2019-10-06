@@ -6,6 +6,8 @@ This past week I spent a lot of time working on the look of the game. I've done 
 
 This next week I want to start focusing mostly on the puzzles of the game. I have a loose idea of the story of the game but I think I need to step away from the game engine to start planning puzzles and environmental story beats a little better. As with most things which are on a schedule, I'm a little concerned with having enough time to get everything done, but I think I should be able to get it all done if I just make sure that everything I put into the game works that way I can create some kind of ending or cliffhanger or something along those lines.
 
+_Seems like you're on the right track, and you know your own pace and workflow.  Keep it up!_
+
 ***
 
 Devlog 4 - September 29th:
