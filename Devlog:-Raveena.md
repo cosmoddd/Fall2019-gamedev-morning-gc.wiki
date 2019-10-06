@@ -1,4 +1,7 @@
+> I know that Greg thinks I will be okay coding wise and that I'm on scope, but I'm still pretty weak at translating what I understand code wise into actual code, which gets frustrating.
 soggy bread x5.
+
+_Someone once told me, "We prefer to overcome obstacles that are a consequence of our own choices."  I think that's what's happening here.  You have a lot of good ideas.  Now you're also learning what those ideas 'cost' in terms of programming / blender modeling, etc.  Your scope is good, just keep pace and stay focused.  Keep your Trello board about the size it is (don't add any new cards) and just polish and execute on what's there and you'll be in a good place for the due date._
 
 **Devlog #5**
 
