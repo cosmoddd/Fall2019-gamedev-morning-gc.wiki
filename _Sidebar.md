@@ -1,5 +1,5 @@
 # LINKS <br>
-**[!! HOMEWORK !!](https://github.com/cosmoddd/Fall2019-gamedev-morning-gc/wiki/HOMEWORK)**<br>
+**[!! HOMEWORK ASSIGNMENTS !!](https://github.com/cosmoddd/Fall2019-gamedev-morning-gc/wiki/HOMEWORK)**<br>
 **[MIDTERM](https://github.com/cosmoddd/Fall2019-gamedev-morning-gc/wiki/MIDTERM)**<br>
 [TUTORIAL: Blender - Textures and UVs](https://github.com/cosmoddd/Fall2019-gamedev-morning-gc/wiki/Blender-How-To---Pt.-1---Materials)<br>
 [TUTORIAL: Blender - Materials](https://github.com/cosmoddd/Fall2019-gamedev-morning-gc/wiki/Blender-How-To---Pt.-1---Materials)<br>
