@@ -1,3 +1,13 @@
+# Devlog5
+- I think it's the motivation part. I struggle with losing motivation a lot. Every 3-4 month I start a new project because I don't want to continue working on the previous one...I do think one of the reason is that I often feel "thankless" when doing those solo project, knowing that I still have a lot to learn so the projects I'm doing right now can't be anything good.
+
+- About my midterm project:
+The project I have right now is so different than the original concept. I prototyped a functional version of the survival game concept on Saturday, but I feel like it's not interesting enough. Also, I do want to make an action/platformer game that's not that system driven. So I take the "use laptop to change environment" concept and make a puzzle platformer in which the player can program every platform?
+
+I think this new prototype has even more problems. Right now the game feels more like a sandbox than a puzzle. Maybe I can change the programing part to simply changing gravity for each platforms to make it more like traditional puzzle game, but I do want to spend a bit more time seeing where this goes...
+
+In terms of progress, the framework is done, I can easily make some levels with what I have; my only concern is the puzzle design...
+
 # Devlog4
 - For the game jam steps, I think the most important one is step 4. personally speaking, I can only be motivated by projects that I like. If I start playing my own game and see the ugly graphics and clunky movements, I tend to lose hope on the project no matter how insane the idea behind is. So no matter I'm doing a game jam or working on a semesters-long project, I always polish my prototype as soon as possible to please myself in order to develop it further.
 
