@@ -1,3 +1,7 @@
+> "Humans prefer to overcome obstacles that are a consequence of their own choices." <br>
+-Cool Ghosts Episode 3
+<br>
+
 ![](https://i.imgur.com/aKIilZd.jpg)
 ## Monday - Wednesday -  370 Jay St.  10AM-12:45PM Room 409
 [Course Syllabus](https://docs.google.com/document/d/1EDaGc4oAS3_4ipRYcDf9_M8S0mtqayOR96cL9xZb1Cc/edit?usp=sharing)<br>
