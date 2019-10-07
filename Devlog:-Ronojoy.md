@@ -31,6 +31,7 @@ Devlog #3:
 4. Absolutely not. It seems much more tedious and time consuming than 3D modelling today. 
 
 Devlog #4:
+
 1.In my opinion step 6 seems to be the most important. Overscoping is such a common thing when trying to come up with ideas for games and especially when you have a very limited amount of time to execute them.
 
 2.You’re a grumpy man who hates people but people can’t seem to leave you alone. 
@@ -38,6 +39,12 @@ Devlog #4:
 3.The game consists of you closing a series of doors on people’s faces as you just want to be left alone. 
 
 4.Coming up with interesting characters to visit you seems like it will be the biggest challenge.
+
+Devlog #5: 
+
+Out of those 10 I’d say the one that resonated with me the most was definitely “My Progress is more apparent to myself”. With all the games I've worked on, I feel like I spend a lot of time working on them and after a week or so I look back at them and feel like I haven’t done much. Forcing myself to keep track of what I do on a project, like I’m doing for the midterm, reassures me that I’m headed in the right direction. 
+
+Over the last week I(with your help ofc) managed to finish coding almost all the core functionality of BusinessAsUsual. With most of the core programming out of the way I can focus on the theming and overall vibe of the game. 3D modelling and texturing assets is one of the highest priorities at the moment, and finishing writing the dialogue is also something that needs to be completed ASAP. I’m kinda concerned with whether I’ll be able to write funny dialogue for the visitors to say when they visit you. I feel pretty good about my progress so far, I’d ideally be slightly ahead of where I am right now but overall I think I’m in a good place.
 
 
 
