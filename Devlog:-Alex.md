@@ -51,4 +51,16 @@ I'm going to make a first-person volleyball game. In this game, I need to make 2
 * **What will happen in it? how big will your game world be? can you build all that?**<br>
 As I said above. It will be a volleyball ground big. I can build all that, hopefully.<br>
 * **What will be hard to make? foresee any difficulties? what do you need to learn to do?**<br>
-I'm worrying about the physics of the ball, as well as the programming part of hitting the ball. I need to learn raycast for the "hitting the ball" part for sure.
+I'm worrying about the physics of the ball, as well as the programming part of hitting the ball. I need to learn raycast for the "hitting the ball" part for sure.<br>
+<br>
+10.6 week 5<br>
+<br>
+which of those 10 things resonates with you? why?<br>
+I really enjoy writing. I am super into writing narratives in my games, and writing a devlog helps me express myself. Also, my progress is more apparat. I know where I am, and I clearly know what I still have to do. I can feel I’m going the right direction. When I read my devlogs, I realize how much I have done and how they feel like, which gives me a response.<br>
+write a 100-150 word devlog entry about your midterm project
+what did you do last week?<br>
+what are you going to do next? do you have any concerns?<br>
+how do you feel about your progress so far?<br>
+I changed the codes for jumping into a more elegant way. I fixed most of the bugs I know for now. The game should have no bugs now, unless I did not find it. I made the player to hit the ball upwards and then punch the ball function by raycast function. I made the player’s half ground to fall down when the ball touches it, and the ball will be bounced back.<br>
+I am going to make a simple volleyball ejecting machine for test play. Although I am aiming for a simple AI to move around and hit the ball, this is my concern that I am a little short of time. My basic idea is to set 3 electric piles, which are the power for the machine. Players have to punch volleyball to the piles to destroy them, and the machine will stop. Therefore, I am going to make a volleyball ejector and the 3 electric piles first. Then turn my aspect to blender to make models. If I have time at last, I’ll make the AI to work.<br>
+For my project, I feel it is a fast-paced volleyball game that requires players to stop the machine in order to survive. This game is know my type, since I love fast-paced games, but there are still some tuning stuff I have to make after others have playtested it.
