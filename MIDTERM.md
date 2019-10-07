@@ -25,11 +25,17 @@ Criteria:
 **- CONSTRAINTS:**<br>
 <br>
 **- NO TERRAIN TOOL (if you want terrain, model it in Blender)** <br>
-**- NO UNITY STANDARD ASSETS  (make and texture your own assets in Blender)**  <br>
+**- NO UNITY STANDARD ASSETS  (make + texture your own assets in Blender, with textures you've made / sourced yourself)**  <br>
 **- NO CODE FROM THE ASSET STORE (roll your own code using the techniques we've covered.)**<br>
 
-As always... *SCOPE RESPONSIBLY*
-
+**PERMITTED OUTSIDE RESOURCES:**<br>
+<br>
+**- SOUND / SFX - source music and sound from wherever you'd like, or make it yourself.**<br>
+**- SITUATIONAL GENERIC TEXTURES (grass, plaster, wood, metal, concrete, etc).** <br>
+**If you need wood for a wooden chair, a google image search should suffice.**<br>
+ <br>
+**As always... *SCOPE RESPONSIBLY***
+***
 Example Finished Projects (these all took ~a month to make)<br>
 https://lukebrockmann.itch.io/airport-anarchy<br>
 https://dataecto.itch.io/mind-cleaning<br>
