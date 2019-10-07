@@ -21,6 +21,7 @@ once again, add links to your GitHub repo** below here -v...
 ***
 https://github.com/isaacwirth527/Tics<br>
 [Alex’s project](https://github.com/TakayaEnomoto/VolleyDeathMatch)<br>
+[Tay's repo] (https://github.com/ShyWolfGhost/IntermedGameDevMidterm)
 
 ***
 ## FYI THE MIDTERM IS DUE - SUNDAY OCTOBER 20TH 7PM
