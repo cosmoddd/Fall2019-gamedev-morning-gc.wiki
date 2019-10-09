@@ -1,4 +1,5 @@
 ## MIDTERM PROJECT: autobiographical game (solo project)
+## [SUBMIT MIDTERM HERE](https://itch.io/jam/intermediate-game-dev-fall-2019-mid-term) 
 ## Midterm due date:  SUNDAY OCTOBER 20TH 7PM
 ***
 - choose a memory, or moment, or real-world real-life aspect of your life / daily routine / identity
