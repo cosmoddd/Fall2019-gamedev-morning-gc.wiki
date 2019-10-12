@@ -1,3 +1,25 @@
+## MIDTERM MILESTONE 3, due MONDAY, OCTOBER 14, 7pm
+
+
+devlog 6, go to http://polycount.com/categories/3d-art-showcase-critiques and read a thread
+
+Choose a thread with 10+ posts that interests you, and link to it, then write 100+ words about it:
+
+    What kind of 3D asset did they make? What techniques did they use to make it?
+    What kind of feedback are they getting? What was the most important feedback?
+
+your midterm should be "gameplay complete"
+
+    implement some kind of ending; it should be possible to win / lose / complete your game
+    don't forget to push / update your GitHub repo!
+        you just need to commit and push... see the git guide for help
+        to avoid losing credit on homework, you must push to your GitHub within 48 hours before class starts
+***
+add links to prototype WebGL player and your GitHub repo below here...
+***
+TRY TO MAKE YOUR GAME RUN IN WEBGL. IF YOU JUST TOTALLY CAN'T, MAKE A LINK TO A DOWNLOADABLE BUILD.
+
+***
 ## MIDTERM MILESTONE 2, due Sunday Oct 6th 7pm
 
 ### devlog 5, read ["10 Things I Learned In One Year Of Keeping a Devlog" by J. Kyle Pittman](http://gunmetalarcadia.com/wordpress/10-things-i-learned-in-one-year-of-keeping-a-devlog/)
