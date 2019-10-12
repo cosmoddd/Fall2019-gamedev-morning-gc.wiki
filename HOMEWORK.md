@@ -1,4 +1,4 @@
-## MIDTERM MILESTONE 3, due MONDAY, OCTOBER 14, 7pm
+## MIDTERM MILESTONE 3, due TUESDAY, OCTOBER 13, 7pm
 
 
 devlog 6, go to http://polycount.com/categories/3d-art-showcase-critiques and read a thread
