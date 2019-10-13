@@ -19,6 +19,10 @@ add links to prototype WebGL player and your GitHub repo below here... TRY TO MA
 ***
 
 [it's not done, like not at all but 2 days before class is short let me have my monday](https://github.com/ShyWolfGhost/IntermedGameDevMidterm)(
+Isaacs (broken) game + Repository
+-isaacwirth.itch.io/tics (Password is Tourettes)
+-https://github.com/isaacwirth527/Tics
+
 
 ## MIDTERM MILESTONE 2, due Sunday Oct 6th 7pm
 
