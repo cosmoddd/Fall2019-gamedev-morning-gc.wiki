@@ -1,5 +1,6 @@
 # Devlog6
 https://polycount.com/discussion/211392/wip-catacombs-corridor
+
 The designer is making a scene in a catacomb. For me, the interesting part is that he is making a lot of element with material, including the skulls and bones on the wall. I never know that material can be used in this way. He also got a lot of feedback about scenery. Someone said that the scene is too busy and there is nothing to focus on. looking through the progress I realized that the designer is intentionally adding or reducing elements to make the scene more clear.
 
 
