@@ -15,10 +15,9 @@ your midterm should be "gameplay complete"
         you just need to commit and push... see the git guide for help
         to avoid losing credit on homework, you must push to your GitHub within 48 hours before class starts
 ***
-add links to prototype WebGL player and your GitHub repo below here...
+add links to prototype WebGL player and your GitHub repo below here... TRY TO MAKE YOUR GAME RUN IN WEBGL. IF YOU JUST TOTALLY CAN'T, MAKE A LINK TO A DOWNLOADABLE BUILD.
 ***
-TRY TO MAKE YOUR GAME RUN IN WEBGL. IF YOU JUST TOTALLY CAN'T, MAKE A LINK TO A DOWNLOADABLE BUILD.
-***
+
 [it's not done, like not at all but 2 days before class is short let me have my monday](https://github.com/ShyWolfGhost/IntermedGameDevMidterm)(
 
 ## MIDTERM MILESTONE 2, due Sunday Oct 6th 7pm
