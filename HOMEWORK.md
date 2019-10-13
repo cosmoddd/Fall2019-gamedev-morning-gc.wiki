@@ -17,10 +17,10 @@ your midterm should be "gameplay complete"
 ***
 add links to prototype WebGL player and your GitHub repo below here...
 ***
-[it's not done, like not at all but 2 days before class is short let me have my monday](https://github.com/ShyWolfGhost/IntermedGameDevMidterm)(
 TRY TO MAKE YOUR GAME RUN IN WEBGL. IF YOU JUST TOTALLY CAN'T, MAKE A LINK TO A DOWNLOADABLE BUILD.
-
 ***
+[it's not done, like not at all but 2 days before class is short let me have my monday](https://github.com/ShyWolfGhost/IntermedGameDevMidterm)(
+
 ## MIDTERM MILESTONE 2, due Sunday Oct 6th 7pm
 
 ### devlog 5, read ["10 Things I Learned In One Year Of Keeping a Devlog" by J. Kyle Pittman](http://gunmetalarcadia.com/wordpress/10-things-i-learned-in-one-year-of-keeping-a-devlog/)
