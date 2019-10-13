@@ -83,7 +83,7 @@ I think my world is gonna be pretty small. Even with that focus, I doubt I'll be
 I need to learn how to do a lot, All of it will be hard to make, That't kind of the point of learning....
 I still have no clue what I want the activity to be, and text on screen is a no from me, yet I plan on using it as a congratulations on acquiring the cassette. Maybe I can use that same text so the computer tells you "Achievement Unlocked: One of your peers did something cool.
 
-##Due 10/6/19 ["10 Things I Learned In One Year Of Keeping a Devlog" by J. Kyle Pittman](http://gunmetalarcadia.com/wordpress/10-things-i-learned-in-one-year-of-keeping-a-devlog/) Response##
+## Due 10/6/19 ["10 Things I Learned In One Year Of Keeping a Devlog" by J. Kyle Pittman](http://gunmetalarcadia.com/wordpress/10-things-i-learned-in-one-year-of-keeping-a-devlog/) Response:
 
 **which of those 10 things resonates with you? why?**
 
@@ -94,3 +94,8 @@ In terms of what I have accomplished in class I'm actually really proud. Easily 
 In all honesty I'm in a phase where I really just don't feel like doing work when I'm bored and have literally nothing else do. I mean I should be doing it, and I know I'll finish it to some caliber before the due date and time, but I'm stressed knowing I'm using poor time management, so I'm procrastinating and making the time management worse. Furthermore I also have a different midterm I have yet to start or any idea on how to start, so that's gonna be fun.  
 
 _I think if we sit down and decide what the next step is together, and put it down in some organizational capacity (Trello, todo list), it'll be a good roadmap for the next two weeks._
+
+
+## Due 10/13/19 [3D Art Showcase and Critiques]( http://polycount.com/categories/3d-art-showcase-critiques) Response:
+```What kind of 3D asset did they make? What techniques did they use to make it?
+What kind of feedback are they getting? What was the most important feedback?```
