@@ -1,3 +1,7 @@
+**10/13/2019**
+https://polycount.com/discussion/211561/fatoss-art-corner
+This is a thread made by an aspiring character artist. The first creation they posted is a collection of many progress shots for one of their characters. The asset is a player character/or a npc. The feedback they are getting is a collection of positive critiques, tyipically about the way the character is painted, and not the way the character is actually modeled. Things like more painterly texture, and more details to be added to the outfit are some of the things that are requested by the viewers. 
+
 **10/6/2019**
 From the blog post, I feel that using a devlog to keep track of progress is a really important factor. By forcing yourself to have  at least two substantial things to write about each week, it helps you pace yourself with your game, and not overwork yourself in the process.
 
