@@ -19,7 +19,7 @@ add links to prototype WebGL player and your GitHub repo below here... TRY TO MA
 ***
 
 [it's not done, like not at all but 2 days before class is short let me have my monday](https://github.com/ShyWolfGhost/IntermedGameDevMidterm)<br>
-Isaacs broken [[game](isaacwirth.itch.io/tics)] + [Repository](https://github.com/isaacwirth527/Tics) Password is Tourettes
+Isaacs broken [game](https://isaacwirth.itch.io/tics) + [Repository](https://github.com/isaacwirth527/Tics) Password is Tourettes
 
 
 
