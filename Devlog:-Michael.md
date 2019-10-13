@@ -1,3 +1,15 @@
+Devlog 6 - October 13th:
+
+https://polycount.com/discussion/214448/wip-tiefling-rogue
+
+So I'm not 100% confident that this thread is the best one for this assignment but I really like it so I'm doing it.
+
+The user is working on a character model of a Tiefling Rogue from D&D. Their focus appears to be to work on their pipeline and process while working to sort of maximize efficiency without giving up their aesthetic appearance and ideas. They're apparently working ZBrush and a big thing I think they're working with it multiple levels of detail and their modeling everything in a higher topology than they plan to finish in so their working on maintaining simpler shapes and using textures and such to bring out details.
+
+Most of the feedback they're getting is just encouragement but other than that a lot of people are bringing up the ideas of keeping polygon counts low enough to run on whatever platform the creator is planning to use this in. It doesn't particularly seem like the original poster is making this model for anything in particular so there isn't really like a limit for technical reasons but I do think they're trying to keep it reasonable so that they have the experience of making a model which could be used in a game.
+
+***
+
 Devlog 5 - October 6th - Time to get Spoopy:
 
 Of those ten points, I think the ones that resonate the most with me are "Keeping a devlog forces me to schedule my time better," "My progress is more apparent to myself," and "This game is still exciting to me." I often find myself excited about a project that I want to start working on but I'm not really sure what I'm doing or where I'm going with it and I end up getting distracted by other ideas and don't follow through on things.
