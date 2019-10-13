@@ -98,4 +98,5 @@ _I think if we sit down and decide what the next step is together, and put it do
 
 ## Due 10/13/19 [3D Art Showcase and Critiques]( http://polycount.com/categories/3d-art-showcase-critiques) Response:
 ```What kind of 3D asset did they make? What techniques did they use to make it?
-What kind of feedback are they getting? What was the most important feedback?```
+What kind of feedback are they getting? What was the most important feedback?
+
