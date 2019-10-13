@@ -18,10 +18,9 @@ your midterm should be "gameplay complete"
 add links to prototype WebGL player and your GitHub repo below here... TRY TO MAKE YOUR GAME RUN IN WEBGL. IF YOU JUST TOTALLY CAN'T, MAKE A LINK TO A DOWNLOADABLE BUILD.
 ***
 
-[it's not done, like not at all but 2 days before class is short let me have my monday](https://github.com/ShyWolfGhost/IntermedGameDevMidterm)(
-Isaacs (broken) game + Repository
--isaacwirth.itch.io/tics (Password is Tourettes)
--https://github.com/isaacwirth527/Tics
+[it's not done, like not at all but 2 days before class is short let me have my monday](https://github.com/ShyWolfGhost/IntermedGameDevMidterm)
+Isaacs broken [game](isaacwirth.itch.io/tics) + [Repository](https://github.com/isaacwirth527/Tics) Password is Tourettes
+
 
 
 ## MIDTERM MILESTONE 2, due Sunday Oct 6th 7pm
