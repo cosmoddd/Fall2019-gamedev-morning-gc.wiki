@@ -1,3 +1,17 @@
+soggy bread x6.
+
+**Devlog #6**
+
+[3D Asset Creation Link](https://polycount.com/discussion/211392/wip-catacombs-corridor)
+
+**What kind of 3D asset did they make? What techniques did they use to make it?**
+The artist, Daniel Swing, documented their process to create a small scene inspired from Dark Souls and like-minded/ scenic games. They created many assets, included background, a player, secondary items, etc. They first started out by just tinkering with various materials in unreal, creating a basic layer for their scene, as well as a basic model and simple lighting. At first they tried using xGen to instance objects randomly around the scene, but later found it was unintuitive  and produced inconsistent workflow. They switched to MASH once they had a more solidified scene to instantiate the skeletons arms randomly among the scene. They first did a mock up scene with coloring, lightning and simple model, and then after they were happy with how it looked, they redefined their materials to be more detailed. For example, in order to have the transition from cobblestone to mud to feel realistic, they used three different materials, all detailed to the core, to achieve the blend they desired. 
+
+**What kind of feedback are they getting? What was the most important feedback?**
+The feedback was almost always positive, that the artist was doing well and should perhaps consider something specific in the scene. Comments were often pointing out small things that could have the already beautifully designed scene become better. I think the most important feedback for the artist was pointing out that the scene, while it is coming together, is very cluttered and takes away from the ambiance of the scene. Asking the artist to consider reducing the amount of skeleton was important, as the scene was really cluttered and took away from any focal point intended. There was another important comment on color + lighting, where the commentator remarked how more color should be added, because the scene felt a bit flat and the artist noted that this was a recurring comment from others and went on to experiment in color. The artist is still working on the scene, and even got feedback on it today.  
+
+--------------------------------------------------------------------------------------------------------------------------
+
 > I know that Greg thinks I will be okay coding wise and that I'm on scope, but I'm still pretty weak at translating what I understand code wise into actual code, which gets frustrating.
 soggy bread x5.
 
