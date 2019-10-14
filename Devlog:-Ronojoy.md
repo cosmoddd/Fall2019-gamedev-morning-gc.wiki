@@ -46,6 +46,13 @@ Out of those 10 I’d say the one that resonated with me the most was definitely
 
 Over the last week I(with your help ofc) managed to finish coding almost all the core functionality of BusinessAsUsual. With most of the core programming out of the way I can focus on the theming and overall vibe of the game. 3D modelling and texturing assets is one of the highest priorities at the moment, and finishing writing the dialogue is also something that needs to be completed ASAP. I’m kinda concerned with whether I’ll be able to write funny dialogue for the visitors to say when they visit you. I feel pretty good about my progress so far, I’d ideally be slightly ahead of where I am right now but overall I think I’m in a good place.
 
+Devlog #6: 
+
+https://polycount.com/discussion/210424/ue4-japanese-alley-wip
+
+This thread stood out to me for multiple reasons. 1. He’s making an environment and 2. His progression/workflow was interesting to observe. He started out by referencing his moodboard and making a scene without any textures to work off of. Lighting scenes is something I struggle with looking at this guy’s work with lighting his scene was fascinating. He didn’t get too much constructive feedback but he did get a lot of support and encouragement which too, in my opinion, have its place.
+
+
 
 
 
