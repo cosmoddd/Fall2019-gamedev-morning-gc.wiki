@@ -18,7 +18,7 @@ your midterm should be "gameplay complete"
 add links to prototype WebGL player and your GitHub repo below here... TRY TO MAKE YOUR GAME RUN IN WEBGL. IF YOU JUST TOTALLY CAN'T, MAKE A LINK TO A DOWNLOADABLE BUILD.
 ***
 
-[it's not done, like not at all but 2 days before class is short let me have my monday](https://github.com/ShyWolfGhost/IntermedGameDevMidterm)<br>
+[Tays Repo](https://github.com/ShyWolfGhost/IntermedGameDevMidterm) and [Broken Web Gl Build] (https://shywolfghost.itch.io/demointmidterm) (the pc demo doesn't work nvm)<br>
 Isaacs broken [game](https://isaacwirth.itch.io/tics) + [Repository](https://github.com/isaacwirth527/Tics) Password is Tourettes
 
 [Luke Lin Repo](https://github.com/RePleX49/Two-Camera-POV) 
