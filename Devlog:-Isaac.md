@@ -2,7 +2,7 @@
 https://polycount.com/discussion/211561/fatoss-art-corner
 This is a thread made by an aspiring character artist. The first creation they posted is a collection of many progress shots for one of their characters. The asset is a player character/or a npc. The feedback they are getting is a collection of positive critiques, tyipically about the way the character is painted, and not the way the character is actually modeled. Things like more painterly texture, and more details to be added to the outfit are some of the things that are requested by the viewers. 
 
-_This is an intriguing character - reminds me of Urdnot Wrex from the Mass Effect series.  I wonder why no one is criticizing the model itself - I guess with a fictional impressionistic creatures like this, critiquing the model would be beside the point - it's not a real thing, so the artist can shape the physique however they want.  That said, I wonder what sort of critique **could **be thrown at the model.  Maybe a more frog-themed gun?._
+_This is an intriguing character - reminds me of Urdnot Wrex from the Mass Effect series.  I wonder why no one is criticizing the model itself - I guess with a fictional impressionistic creatures like this, critiquing the model would be beside the point - it's not a real thing, so the artist can shape the physique however they want.  That said, I wonder what sort of critique **could **be thrown at the model.  A more frog-themed gun?_
 
 **10/6/2019**
 From the blog post, I feel that using a devlog to keep track of progress is a really important factor. By forcing yourself to have  at least two substantial things to write about each week, it helps you pace yourself with your game, and not overwork yourself in the process.
