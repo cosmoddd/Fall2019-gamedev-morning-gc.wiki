@@ -1,4 +1,4 @@
-_This scene is absurdly cool to me.  The way the artist made 'bone' materials is... nuts.  He's also using Substance Designer which is a pretty creative / quasi-intuitive tool for making crazy materials like the ones being used.  This is high-level stuff, but the actual process of making this is very gradual and the fundamental building blocks are in full display.  Excellent deep-dive!_
+_This scene is absurdly cool to me.  The way the artist made 'bone' materials is... nuts.  He's also using Substance Designer which is a pretty creative / quasi-intuitive tool for making crazy materials like the ones being used.  This is high-level stuff, but the actual process of making this is very gradual and the fundamental building blocks are on full display.  Excellent deep-dive!_
 
 soggy bread x6.
 
