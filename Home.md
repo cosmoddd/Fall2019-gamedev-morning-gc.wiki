@@ -1,4 +1,4 @@
-> "Humans prefer to overcome obstacles that are a consequence of their own choices." <br>
+> "Humans prefer to overcome obstacles that are a consequence of their own choices.  Silly humans." <br>
 -Cool Ghosts Episode 3
 <br>
 
