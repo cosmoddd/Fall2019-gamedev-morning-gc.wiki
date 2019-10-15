@@ -2,9 +2,13 @@ Devlog: 05 - "10 Things I Learned in One Year of Keeping a Devlog
 
 I think out of the things the author learned within their year of devlogging, the thing that most resonated with me the most is their realization of further aspirations. I feel with the different Game Design articles and videos I see both in and out of classwork have just motivated me to practice better techniques and skills that I didn't previously think about when developing a game, and the process of writing down how I receive these ideas lets me better put them into practice. I think that writing down these ideas also lets me better process how I am interpreting the information which allows with it to stick with me longer.
 
+_Writing down your ideas allows you to really see how much 'weight' they actually have.  How long do they really take?  What do they really entail?_
+
 As for updates on my Midterm Project, I most recently implemented 3D sound into the collectibles within my game. They now radiate the song, "Sunflower," as you walk closer to the objects but only start playing after you reach a certain range. I also have a better idea of the color scheme I want to work with that can compliment the art design of some of the textures I'm using. I think I'm settling on a paint/watercolor mood for the project that comes out from the grayscale with the more collectibles you get. The grayscale effect I haven't been able to fully get down yet, but I have a loose idea of what I'm going to do. Along with these updates I also added a bobbing to the collectibles to make them seem more interactive and modeled a few textures.
 
 For this next week I think I'm going to be tackling more models and attempting to set up a real scene soonish, but I am not entirely sure if that will happen by next week. I feel my progress with the gameplay is setting up to be alright, but I have a slight concern that my art won't be able to match the vibe I'm trying to set with my game. It's all a matter of my capability of pulling this off on my own. I also need to setup either subtitles or real voice lines signifying the significance of each collectible. That all being said I think it will all come together nicely.
+
+_Excellent.  Keep on it!_
 
 Devlog: 03 - "Messing Around in 3D Studio R4"
 
