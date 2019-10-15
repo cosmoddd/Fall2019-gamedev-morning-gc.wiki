@@ -8,6 +8,7 @@ The user is working on a character model of a Tiefling Rogue from D&D. Their foc
 
 Most of the feedback they're getting is just encouragement but other than that a lot of people are bringing up the ideas of keeping polygon counts low enough to run on whatever platform the creator is planning to use this in. It doesn't particularly seem like the original poster is making this model for anything in particular so there isn't really like a limit for technical reasons but I do think they're trying to keep it reasonable so that they have the experience of making a model which could be used in a game.
 
+_While Zbrush is a notrious framerate killer for game engines, I imagine if the artist involved really wanted to make the model run in Unity or Unreal, they could decimate the mesh in ways that would preserve the overall shape.  Typically, most of my models have between 5k to 20k triangles.  Ellie from Last Of Us had 15k tris.  Tripple-A games in 2019 seem to be pushing towards 30 to 50k tris, even w fancy shader and material tricks.  They look great, but are part of the reason Red Dead 2 is asking for 150gb of hard drive space.  For my money, if you put in the work, you can make an expressive model and get the point across in under-10k tris._
 ***
 
 Devlog 5 - October 6th - Time to get Spoopy:
