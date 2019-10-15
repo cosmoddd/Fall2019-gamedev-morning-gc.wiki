@@ -52,6 +52,9 @@ https://polycount.com/discussion/210424/ue4-japanese-alley-wip
 
 This thread stood out to me for multiple reasons. 1. He’s making an environment and 2. His progression/workflow was interesting to observe. He started out by referencing his moodboard and making a scene without any textures to work off of. Lighting scenes is something I struggle with looking at this guy’s work with lighting his scene was fascinating. He didn’t get too much constructive feedback but he did get a lot of support and encouragement which too, in my opinion, have its place.
 
+_Making night scenes is its own type of hard.  you don't have the advantage of natural light to mask any inconsistencies and a convincing night scene needs to have a lot of light bouncing off of surfaces (usually time-intensive calculations for the light baking).  That said, I think for a simpler scene like yours is within reach, if you were to make it a night scene._  
+
+_I also agree that constructive feedback and encouragement do both have their place - the challenge is knowing your personal tolerance for both, while also recognizing where to find a bit of each.  For me, Playtest Thursdays have always been an effective arena for constructive feedback.  Games Festivals are more the raw support comes from, and less the constructive feedback.  (they're festivals after all, so it's about celebrating, not critiquing)_
 
 
 
