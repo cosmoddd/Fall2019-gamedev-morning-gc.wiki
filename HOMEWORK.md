@@ -1,3 +1,20 @@
+## HOMEWORK, due SUNDAY, OCTOBER 27TH, 7pm
+
+FINISH THE VLAMBEER LAB  https://github.com/cosmoddd/nyu_vlambeerLab
+
+Devlog (100+ words): 
+
+Looking back, what do you feel went right with your mid-term?  What would you have done differently looking back?  Anything surprise you about the process?
+
+What kind of game would you like to clone?  What aspect of that game would you like to clone?
+
+Post a link to your game as an Itch.io WebGL project below----v
+************
+
+
+************
+
+
 ## MIDTERM MILESTONE 3, due SUNDAY, OCTOBER 13, 7pm
 
 
