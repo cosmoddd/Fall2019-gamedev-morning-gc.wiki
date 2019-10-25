@@ -1,7 +1,8 @@
 ## HOMEWORK, due SUNDAY, OCTOBER 27TH, 7pm
 
 FINISH THE VLAMBEER LAB  https://github.com/cosmoddd/nyu_vlambeerLab.
-* (from STEP 6 in the script)
+
+**(from STEP 6 in the script):  ---v**
 
 * move the game camera to a position high in the world, and then point it down, so we can see your world get generated 
 * CHANGE THE DEFAULT UNITY COLORS <br>
