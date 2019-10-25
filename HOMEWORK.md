@@ -3,15 +3,12 @@
 FINISH THE VLAMBEER LAB  https://github.com/cosmoddd/nyu_vlambeerLab.
 * (from STEP 6 in the script)
 
-// - move the game camera to a position high in the world, and then point it down, so we can see your world get generated <br>
-// - CHANGE THE DEFAULT UNITY COLORS <br>
-// - add more detail to your original floorTile placeholder -- and let it randomly pick one of 3 different floorTile models, etc. so for example, it could randomly pick a "normal" floor tile, or a cactus, or a rock, or a skull <br>
-// - MODEL 3 DIFFERENT TILES IN BLENDER <br>
-// - add a simple in-game restart button; let us press [R] to reload the scene and see a new level generation <br>
-// - with Text UI, name your proc generation system ("AwesomeGen", "R Life", etc.) and display Text UI that tells us we can press [R]<br>
-<br>
-
-
+* move the game camera to a position high in the world, and then point it down, so we can see your world get generated 
+* CHANGE THE DEFAULT UNITY COLORS <br>
+* add more detail to your original floorTile placeholder -- and let it randomly pick one of 3 different floorTile models, etc. so for example, it could randomly pick a "normal" floor tile, or a cactus, or a rock, or a skull <br>
+* MODEL 3 DIFFERENT TILES IN BLENDER <br>
+* add a simple in-game restart button; let us press [R] to reload the scene and see a new level generation <br>
+* with Text UI, name your proc generation system ("AwesomeGen", "R Life", etc.) and display Text UI that tells us we can press [R]
 
 ## Devlog (100+ words): 
 
