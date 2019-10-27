@@ -1,4 +1,25 @@
-_This scene is absurdly cool to me.  The way the artist made 'bone' materials is... nuts.  He's also using Substance Designer which is a pretty creative / quasi-intuitive tool for making crazy materials like the ones being used.  This is high-level stuff, but the actual process of making this is very gradual and the fundamental building blocks are on full display.  Excellent deep-dive!_
+soggy bread x7.
+
+**Devlog #7**
+
+**Looking back, what do you feel went right with your mid-term?**
+
+For (bad) pigeon game, I think the interaction of pigeons and bread was the best part of my mid-term. I think the interaction went very well and was quite comical. I also think the models for everything turned out great. Some were designed to look bad and others were designed to seem bad, but actually look kinda nice. I also really loved how the tuning of the player controls turned out. I think there were still some things I could've tuned in regards to the player controls, but with the time I had I think it turned out well. 
+
+**What would you have done differently?**
+
+I think I might have spent more time on adding sound design and maybe researching songs that may fit more. I do like the songs I put, but I feel as if they were slightly too much. With the time I had, I think I could've modeled the subway instead of it being a big block. I felt rushed towards the end and decided to not model it and I regret that. I also think I could've spent more time on the win state. Currently the win state is just throwing the bread, but nothing happens after. You aren't prompted to do anything after. I wish I added something to complete the win state. 
+
+**Anything surprise you about the process?**
+
+There isn't anything I can think of that surprised me. I suppose maybe in the beginning, there was a lot I wanted to achieve with my game, and I thought it would all be out of scope, but surprisingly, a lot of it wasn't. It was only towards the end of the mid-term when I decided some tasks that were previously in scope could no longer be done and had to be removed. 
+
+**thinking ahead...**
+**What kind of game would you like to clone? What aspect of that game would you try making as part of the cloning process?**
+There is this one game that is really interesting, its called "Only If," developed by Creability. It had fantastic 3D models, extremely realistic, and an interesting puzzle narrative I'd like to replicate. Its a FP horror, comic, puzzle game. The game doesn't really tell you much in directions, which is why its interesting to me, you basically have to figure out how to solve the puzzles, and if you lose, you restart at your last checkpoint. While this game seems like it would be fun to replicate, I can't see how it can be done, since it feels very detailed. So, another game I'd like to clone is Getting Over It with Bennett Foddy, which I ALSO realize would be hard to clone, but I think the physics system for this game would be really fun to try recreating. (and I don't need to explain what this game is about because you probably already know this one :D ).
+--------------------------------------------------------------------------------------------------------------------------
+
+_This scene is absurdly cool to me.  The way th e artist made 'bone' materials is... nuts.  He's also using Substance Designer which is a pretty creative / quasi-intuitive tool for making crazy materials like the ones being used.  This is high-level stuff, but the actual process of making this is very gradual and the fundamental building blocks are on full display.  Excellent deep-dive!_
 
 soggy bread x6.
 
@@ -7,9 +28,11 @@ soggy bread x6.
 [3D Asset Creation Link](https://polycount.com/discussion/211392/wip-catacombs-corridor)
 
 **What kind of 3D asset did they make? What techniques did they use to make it?**
+
 The artist, Daniel Swing, documented their process to create a small scene inspired from Dark Souls and like-minded/ scenic games. They created many assets, included background, a player, secondary items, etc. They first started out by just tinkering with various materials in unreal, creating a basic layer for their scene, as well as a basic model and simple lighting. At first they tried using xGen to instance objects randomly around the scene, but later found it was unintuitive  and produced inconsistent workflow. They switched to MASH once they had a more solidified scene to instantiate the skeletons arms randomly among the scene. They first did a mock up scene with coloring, lightning and simple model, and then after they were happy with how it looked, they redefined their materials to be more detailed. For example, in order to have the transition from cobblestone to mud to feel realistic, they used three different materials, all detailed to the core, to achieve the blend they desired. 
 
 **What kind of feedback are they getting? What was the most important feedback?**
+
 The feedback was almost always positive, that the artist was doing well and should perhaps consider something specific in the scene. Comments were often pointing out small things that could have the already beautifully designed scene become better. I think the most important feedback for the artist was pointing out that the scene, while it is coming together, is very cluttered and takes away from the ambiance of the scene. Asking the artist to consider reducing the amount of skeleton was important, as the scene was really cluttered and took away from any focal point intended. There was another important comment on color + lighting, where the commentator remarked how more color should be added, because the scene felt a bit flat and the artist noted that this was a recurring comment from others and went on to experiment in color. The artist is still working on the scene, and even got feedback on it today.  
 
 --------------------------------------------------------------------------------------------------------------------------
