@@ -1,3 +1,13 @@
+Devlog 7 - October 27th:
+
+I think the thing that went the best for me was the aesthetic. I feel like I managed to make everything look alright given the amount of time I had and I think I did a good job at differentiating the sort of feeling of the inside and outside spaces.
+
+I spent a lot of time on things that weren't really related to gameplay. If I would do anything differently it probably would have been centered around created a little bit of a more malleable system in my scripts. Right now there's just a lot of code checking for a specific event and then recording that it happened, and I think if I were to choose to make this a larger project I would need to simplify my code so that it has a few repeated methods which check things like different clicks and events.
+
+In terms of what I'd like to clone, I'm not entirely sure yet. I would be interested to work on feeling related things, like the way the game can make you feel powerful. I'd be interested to try and create something like a simple version of combat in the latest God of War game.
+
+***
+
 _While Zbrush is a notrious framerate killer for game engines, I imagine if the artist involved really wanted to make the model run in Unity or Unreal, they could decimate the mesh in ways that would preserve the overall shape.  Typically, most of my models have between 5k to 20k triangles.  Ellie from Last Of Us had 15k tris.  Tripple-A games in 2019 seem to be pushing towards 30 to 50k tris, even w fancy shader and material tricks.  They look great, but are part of the reason Red Dead 2 is asking for 150gb of hard drive space.  For my money, if you put in the work, you can make an expressive model and get the point across in under-10k tris.  Even this tiefling model, cool as it is, would be fine in under 10k tris._
 
 Devlog 6 - October 13th:
