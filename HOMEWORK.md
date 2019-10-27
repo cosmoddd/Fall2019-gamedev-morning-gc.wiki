@@ -25,6 +25,8 @@ Lynn - https://lynntrassh.itch.io/progen
 
 Justin - https://vnotgames.itch.io/procedural-generation-prototype
 
+[Taylor](https://shywolfghost.itch.io/thismadeitsself)
+
 ************
 
 
