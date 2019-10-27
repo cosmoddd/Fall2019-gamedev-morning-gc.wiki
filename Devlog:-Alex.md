@@ -69,4 +69,14 @@ For my project, I feel it is a fast-paced volleyball game that requires players 
 **10.13 Week 6**<br>
 [Here's the link](https://polycount.com/discussion/213044/wip-stylized-city-environment)<br>
 The person's making stylized city environment. Thus, he's making a lot of buildings and some facilities in the city. He's mainly blockout the basic shapes right now and adding some of the details and materials. He also puts out some reference images that shows what he is aiming for.<br>
-There is one comment that suggest him trying more shapes for the buildings. There are a lot of shapes and architecture for the buildings to have. As going back to the author's model, he is making the building too much in rectangles and has a lack of other shapes.
+There is one comment that suggest him trying more shapes for the buildings. There are a lot of shapes and architecture for the buildings to have. As going back to the author's model, he is making the building too much in rectangles and has a lack of other shapes.<br>
+
+**10.27 Week 7**<br>
+* **what do you feel went right with your mid-term?**<br>
+I feel the mechanics and the moving path of the ball went right with my mid-term. Although I have changed some of the mechanics, everything is right at the end. Also, the ball was super hard to control at first because of the gravity, so I write movements for the volleyball by myself.<br>
+* **What would you have done differently?**<br>
+I would definitely tune the volleyball ground into a better place. For now, it is too small, even though I already made it a little large.<br>
+* **Anything surprise you about the process?**<br>
+Well, I have to say that I never imagined I can program such a game on my own. I figured out a lot of functions by myself and learned a lot of things, like debugging. I used to think programming as boring and dislike it a lot. However, I got into programming and loved making my own game this time.<br>
+* **What kind of game would you like to clone? What aspect of that game would you try making as part of the cloning process?**<br>
+I would like to clone games like _Noel the Mortal Life_ or _Touhou Luna Night_. I understand, however, these games are not really 3D games. I can't really come up with any 3D games that I would like to clone, since they are just too big for me to clone. Actions games would be great for me since I like to play those games.
