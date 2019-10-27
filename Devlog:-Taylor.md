@@ -108,9 +108,13 @@ They definitely waited until their design was mostly ready pre skin texture to s
 _It takes someone with a skilled hand and a ton of patience to wade into the waters of making a model like this.  I think it's interesting you call out the quality of the feedback given.  Whereas certain contributors are pushing vague platitudes along the lines of, "This is great." or generally unhelpful "The eyes look crossed," a skilled feedback-giver zeroes in on specific technical points that can substantially improve the model, or recognize its specific strengths.  That sort of feedback is hard to find, and extremely valuable once found.  Recognizing good feedback and knowing when feedback is useless or less-than-useful - a strong skill to have._
 
 
-## Due 10/27/19 Reflection on the midTerm Yeehaw:
+## Due 10/27/19 Reflection on the MidTerm Yeehaw:
 **Looking back, what do you feel went right with your mid-term?
 What would you have done differently?
 Anything surprise you about the process? 
 thinking ahead...
 What kind of game would you like to clone? What aspect of that game would you try making as part of the cloning process?**
+
+Well the audio stuff works. I might have made the volume a bit louder on the background noise and the other volumes lower, on the other audios. It sounded fun when I was playing them for myself, but things might os shifted after inputting them into unity. I wish I didn't procrastinate on anything. Also the setting I made was just a box, when I could of made it several boxed rooms that branch off of the main box.
+
+In terms of looking ahead, I do not want to make a shooter, literally screw the first person shooter genre, I hate it and may get slight motion sickness from the perspective, blame half-life 2 on that, the game thats at the top of my head right now to do is pac man, but I think people did it last year, and I kind of don't want to do a repeat. That said puzzles are fun, so maybe something along the lines of that, but not Tetris because Tetris is practically perfect. A rhythm game could be fun,(THE DANCE GAME FROM CLUBPENGUIN HELL YEAH) but I'm not looking forward to not being able to add my own creativity. Not going to lie
