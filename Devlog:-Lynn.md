@@ -3,8 +3,8 @@ Lynntrassh at ur service
 
 ## DEVLOG 07:
 I am very proud of myself in how my midterm had came out! I know the fact that I am not a quick learner in coding, but I really tried and spent a lot of time to make all the function works. 
-It surprises my that, writing only one small function would take that much steps, there is actually a lot of things going on behind the scene, and because of this, my codes are very messy. If I were to do it again, I would definitely think ahead, of my main functions, and build a module that make things more clear and easy.
-I also notice that because of the limitation of my skills, walking sims is the only type of game that i am capable of. I would like to do other types more to practice.
+It surprises my that, writing only one small function would take that much steps, there is actually a lot of things going on behind the scene, and because of this, my codes are very messy. If I were to do it again, I would definitely think ahead, of my main functions, and build a module that make things more clear and easy. Also I realize that I missed 2 readings during the time we were making the midterm, I totally did not look at the assignment page cause I thought the midterm was our only thing :( I will make them up!!!
+I notice that because of the limitation of my skills, walking sims is the only type of game that i am capable of. I would like to do other types more to practice.
 I would like to clone the goose game! I really like the art style and would like to learn from it!
 
 Pro Gen HW:
