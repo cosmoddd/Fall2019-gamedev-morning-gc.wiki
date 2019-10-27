@@ -15,7 +15,9 @@ I think I might have spent more time on adding sound design and maybe researchin
 There isn't anything I can think of that surprised me. I suppose maybe in the beginning, there was a lot I wanted to achieve with my game, and I thought it would all be out of scope, but surprisingly, a lot of it wasn't. It was only towards the end of the mid-term when I decided some tasks that were previously in scope could no longer be done and had to be removed. 
 
 **thinking ahead...**
-**What kind of game would you like to clone? What aspect of that game would you try making as part of the cloning process?**
+**What kind of game would you like to clone? What aspect of that game would you try making as part of the cloning** 
+**process?**
+
 There is this one game that is really interesting, its called "Only If," developed by Creability. It had fantastic 3D models, extremely realistic, and an interesting puzzle narrative I'd like to replicate. Its a FP horror, comic, puzzle game. The game doesn't really tell you much in directions, which is why its interesting to me, you basically have to figure out how to solve the puzzles, and if you lose, you restart at your last checkpoint. While this game seems like it would be fun to replicate, I can't see how it can be done, since it feels very detailed. So, another game I'd like to clone is Getting Over It with Bennett Foddy, which I ALSO realize would be hard to clone, but I think the physics system for this game would be really fun to try recreating. (and I don't need to explain what this game is about because you probably already know this one :D ).
 --------------------------------------------------------------------------------------------------------------------------
 
