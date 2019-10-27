@@ -19,6 +19,7 @@ There isn't anything I can think of that surprised me. I suppose maybe in the be
 **process?**
 
 There is this one game that is really interesting, its called "Only If," developed by Creability. It had fantastic 3D models, extremely realistic, and an interesting puzzle narrative I'd like to replicate. Its a FP horror, comic, puzzle game. The game doesn't really tell you much in directions, which is why its interesting to me, you basically have to figure out how to solve the puzzles, and if you lose, you restart at your last checkpoint. While this game seems like it would be fun to replicate, I can't see how it can be done, since it feels very detailed. So, another game I'd like to clone is Getting Over It with Bennett Foddy, which I ALSO realize would be hard to clone, but I think the physics system for this game would be really fun to try recreating. (and I don't need to explain what this game is about because you probably already know this one :D ).
+
 --------------------------------------------------------------------------------------------------------------------------
 
 _This scene is absurdly cool to me.  The way th e artist made 'bone' materials is... nuts.  He's also using Substance Designer which is a pretty creative / quasi-intuitive tool for making crazy materials like the ones being used.  This is high-level stuff, but the actual process of making this is very gradual and the fundamental building blocks are on full display.  Excellent deep-dive!_
