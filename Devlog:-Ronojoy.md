@@ -57,6 +57,9 @@ _Making night scenes is its own type of hard.  you don't have the advantage of n
 _I also agree that constructive feedback and encouragement do both have their place - the challenge is knowing your personal tolerance for both, while also recognizing where to find a bit of each.  For me, Playtest Thursdays have always been an effective arena for constructive feedback.  Games Festivals are where more of the positive support comes from, and less the constructive feedback.  (they're festivals after all, so it's about celebrating, not critiquing)_
 
 
+Devlog #8
+
+The Midterm was really fun to work on. It definitely wasn’t as polished, pretty or had as many characters as I wanted to. I wasn’t able to really add a full ending or have custom voiced characters but overall I feel like it went well. Overall I feel like I paced myself pretty well except for the fact that I underestimated how much time it would take to fix all the small issues I had saved for the very end. When it comes to cloning for the final project I think it’d be fun to try and make a low poly physics based fps/fighting game something along the lines of what Landfall Games make.
 
 
 
