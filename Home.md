@@ -1,5 +1,5 @@
-> "Humans prefer to overcome obstacles that are a consequence of their own choices.  Silly humans." <br>
--Cool Ghosts Episode 3
+> "gmg (good morning gamers)" <br>
+-justin
 <br>
 
 ![](https://i.imgur.com/aKIilZd.jpg)
