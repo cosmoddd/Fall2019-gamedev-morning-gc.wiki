@@ -7,7 +7,7 @@ But if we need to clone the game strictly, making our project be as similar as p
 
 
 
-
+#
 _This scene is just so cool.  The idea of using skulls and bones as part of a material is extremely inventive and just makes me want to try doing that on my own.  Very inspiring.  Composition of the scene is great if the camera is fixed and the scene is static, but if this were an actual Dark Souls level, you'd probably be focusing on... the live skeleton(s) trying to take you down!  Lights in the level itself would mainly be used for guidance or ambience._
 
 # Devlog6
