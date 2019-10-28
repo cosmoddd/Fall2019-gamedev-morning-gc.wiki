@@ -1,9 +1,13 @@
 # Devlop7
 About Midterm:
+
 I'm glad that it's finished, but ultimately I'm not very satisfied. I should have spend a decent amount of time on puzzle design, but instead I focused too much on polish and the ending.
 
+
 About cloning:
+
 That depends on what's the definition of clone in the context of this class. Do we have to make a game that looks and plays exactly like another game? Or do we only need to clone the core system of the game and can freely add level design/new mechanics on top of it? If latter is the case, then I really want to make dark souls but with low poly abstract shapes, or Sci-fi Rock of Ages, or a roguelike version of Masters of Anima.
+
 But if we need to clone the game strictly, making our project be as similar as possible, then I think there is no game I really want to clone... Or maybe I should say I have no preference. I feel like genre won't make a difference If I know exactly what a project will be like when it's finished.
 
 
