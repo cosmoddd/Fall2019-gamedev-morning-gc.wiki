@@ -1,17 +1,26 @@
 ## HOMEWORK, due SUNDAY, NOVEMBER 3rd, 7pm
 
-### GET CONTROLS FUNCTIONAL.  Start merging your work and implementing your systems.  I want to be able to play through something basic so I can get a feel for what people are going for.  
+Reading & DEVLOG:
+
+"The Gaming Library That Helped a Neglected Neighborhood Find a New Identity"
+https://www.vice.com/en_us/article/7x57db/the-gaming-library-that-helped-a-neglected-neighborhood-find-a-new-identity
+
+~in 100 words
+
+* Do any public gaming opportunities / conventions exist in the community where you're from?  
+* If so, what are they?
+* If not, how have you managed to find your own gaming communities, either within our outside of school?
+* If you were in charge of running a gaming 'club' or community gaming scene, what would that look like?  Dream scenario.
+
+### FINAL PROJECT: GET CONTROLS FUNCTIONAL.  Start merging your work and implementing your systems.  I want to be able to play through something basic so I can get a feel for what people are going for.  
 
 - Mario Galaxy - 3rd person controls with jumping
 - Hotline Miami - top-down fluid movement on a 2d-plane
-- Goose Game - isometric 3rd person controls, maybe with honking.
+- Goose Game(?) - isometric 3rd person controls
 
 - practice pulling / merging / merge conflicts during lab!
 - focus on core player movement and actions.  **everyone should code at least one thing, even if it's basic**  
 - it's OK if it's buggy, broken or incomplete, test it anyway
-
-final project prep and prototyping
-go to our class wiki page "FINAL PROJECT"  
 
 Post a link to your Github game page below----v
 ***
