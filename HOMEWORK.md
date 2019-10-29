@@ -5,7 +5,7 @@ Reading & DEVLOG:
 "The Gaming Library That Helped a Neglected Neighborhood Find a New Identity"
 https://www.vice.com/en_us/article/7x57db/the-gaming-library-that-helped-a-neglected-neighborhood-find-a-new-identity
 
-~in 100 words
+In 100+ words:
 
 * Do any public gaming opportunities / conventions exist in the community where you're from?  
 * If so, what are they?
