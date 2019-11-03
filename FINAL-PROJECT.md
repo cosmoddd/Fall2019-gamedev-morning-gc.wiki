@@ -1,4 +1,4 @@
-## DUE DATE: December 12th 7pm
+## DUE DATE: Tuesday December 12th @ 7pm
 ## FINAL PROJECT: clone part of a famous 3D game
 - Copy *everything* as best as you can. The ideal project will be easy to spot as a replica of the original game, with personal touches to make it yours.
 - Everyone is going to have to make at least 1 3d model and code at least 1 system.
