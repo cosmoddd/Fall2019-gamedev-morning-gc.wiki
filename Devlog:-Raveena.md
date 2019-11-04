@@ -8,11 +8,19 @@ For (bad) pigeon game, I think the interaction of pigeons and bread was the best
 
 **What would you have done differently?**
 
-I think I might have spent more time on adding sound design and maybe researching songs that may fit more. I do like the songs I put, but I feel as if they were slightly too much. With the time I had, I think I could've modeled the subway instead of it being a big block. I felt rushed towards the end and decided to not model it and I regret that. I also think I could've spent more time on the win state. Currently the win state is just throwing the bread, but nothing happens after. You aren't prompted to do anything after. I wish I added something to complete the win state. 
+I think I might have spent more time on adding sound design and maybe researching songs that may fit more. I do like the songs I put, but I feel as if they were slightly too much. 
+
+_The cue you're using in the main part of the game is hilarious and spot-on.  I'd be pleasantly surprised if you could find a better song for that sequence, but I also think you could probably do it._
+
+With the time I had, I think I could've modeled the subway instead of it being a big block. I felt rushed towards the end and decided to not model it and I regret that. I also think I could've spent more time on the win state. Currently the win state is just throwing the bread, but nothing happens after. You aren't prompted to do anything after. I wish I added something to complete the win state. 
+
+_Next time..._
 
 **Anything surprise you about the process?**
 
 There isn't anything I can think of that surprised me. I suppose maybe in the beginning, there was a lot I wanted to achieve with my game, and I thought it would all be out of scope, but surprisingly, a lot of it wasn't. It was only towards the end of the mid-term when I decided some tasks that were previously in scope could no longer be done and had to be removed. 
+
+_Development!_
 
 **thinking ahead...**
 **What kind of game would you like to clone? What aspect of that game would you try making as part of the cloning** 
