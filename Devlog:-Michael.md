@@ -6,7 +6,7 @@ _Your environmental design was strong all around.  I see a lot of promising path
 
 I spent a lot of time on things that weren't really related to gameplay. If I would do anything differently it probably would have been centered around created a little bit of a more malleable system in my scripts. Right now there's just a lot of code checking for a specific event and then recording that it happened, and I think if I were to choose to make this a larger project I would need to simplify my code so that it has a few repeated methods which check things like different clicks and events.
 
-_I think we truly realize how to best to scale up our projects when we've brush up against the limitations of scale in our current project.  I have to imagine this game showed you a path to making a more durable 'framework' for making more games of this type._
+_I think we truly realize how to best to scale up our projects once we've brushed up against the limitations of scale in our current project.  I have to imagine this game showed you a path to making a more durable 'framework' for making more games of this type._
 
 In terms of what I'd like to clone, I'm not entirely sure yet. I would be interested to work on feeling related things, like the way the game can make you feel powerful. I'd be interested to try and create something like a simple version of combat in the latest God of War game.
 
