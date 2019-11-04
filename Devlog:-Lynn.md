@@ -1,5 +1,6 @@
 Lynntrassh at ur service
 
+ _I mentioned this in my feedback, but your Mid-term was powerful and cathartic.  It's amazing what you achieved, given what you had set out for yourself - it was ambitious and you pulled it off.  And don't sell short your abilities in the 'Walking Simulator' genre - a LOT of people resonate with those sorts of games when they deal with **real** stories and emotions, as yours did.  Also, it's a very accessible genre.  Because you don't need to 'win', it can be played by a very broad and varied audience - a good thing!_
 
 ## DEVLOG 07:
 I am very proud of myself in how my midterm had came out! I know the fact that I am not a quick learner in coding, but I really tried and spent a lot of time to make all the function works. 
