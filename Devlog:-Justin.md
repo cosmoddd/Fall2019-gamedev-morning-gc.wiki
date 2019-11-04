@@ -1,12 +1,20 @@
 Devlog: 08 - Gaming Communities
 
-Here in New York, there are a TON of opportunities to engage in with the gaming community here. From small indie events, to their own annual video game awards, there it is definitely the land of opportunity when it comes to finding something gaming related to do here in New York City. Personally I don't engage with the community too much aside from big conventions, but I do think it is nice to have all of this access right next door. Most of the stuff I find about the community comes from Gamecenter Emails because they are normally very much on top of their game with finding out when things are happening. They even create their own communities within NYU from eSports teams, speaker events, and even just by having a games library is able to create a community around gamers looking for it.
+Here in New York, there are a TON of opportunities to engage in with the gaming community here. From small indie events, to their own annual video game awards, there it is definitely the land of opportunity when it comes to finding something gaming related to do here in New York City. Personally I don't engage with the community too much aside from big conventions, but I do think it is nice to have all of this access right next door. 
+
+_Which of the big conventions have you attended?  Any you're looking forward to?_
+
+Most of the stuff I find about the community comes from Gamecenter Emails because they are normally very much on top of their game with finding out when things are happening. They even create their own communities within NYU from eSports teams, speaker events, and even just by having a games library is able to create a community around gamers looking for it.
 
 I actually did have the chance to run a gaming club back in high school. I created an esports club for my highschool which was the first of its kind. That being said it was pretty difficult to actually manage, so it wasn't my "dream scenario," but it did help me learn of realistic goals and expectations when creating something of that sort. It was a big lesson in scope management. And as for what a dream scenario would actually be, I don't think I really have one. As long as its a community of friendly people all sharing this same passion of games, I would be satisfied.
+
+_Sounds excellent.  The fact that you ran the gaming club shows that you already have leadership chops going into this final._
 
 Devlog: 07 - Midterm Reflection
 
 Looking back at my midterm assignment, I think the things I did right came from nailing down the tone down of the project. I feel I was able to convey elements of what made that dark time in my life so difficult. The monologues also I think contributed to giving this feel of how impactful each item collected within the game was in its influence during the depression episode. Thinking about what I would have done differently, honestly I don't see a whole lot I would have changed. Aside from small things such as volume shifts, I think I was able to create the same feel I envisioned from the start of my development process and I'm proud of myself for being able to do so. Something that did surprise me in the process though, was learning to better space out my timing of work. I generally work very sporadically, so I was glad I was able to pace myself and set checkpoints along the way.
+
+_I feel like your mid-term came together for you in a 'kismet' sort of way.  You did everything right for this and that's worth savoring._
 
 As for a game I want to clone, I think cloning the powers within the Dishonored franchise would be a ton of fun. They all just function in such unique ways that I would like to challenge myself to see if I could recreate those abilities. Aside from that, cloning a MOBA such as League of Legends would also make for a very fun task, because it's a type of game generally not practiced in developing within game development classes, so I think it would be very interesting to learn the ropes of how the game is made.
 
