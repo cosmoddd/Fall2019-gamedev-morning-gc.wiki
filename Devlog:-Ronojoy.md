@@ -63,3 +63,8 @@ The Midterm was really fun to work on. It definitely wasn’t as polished, prett
 
 _Underestimating the home stretch - that's development at its realest!_
 
+Devlog #9
+
+Public gaming opportunities don’t really exist in India. The community that I would play games with back in the day was my friends that lived in my neighbourhood and that’s about it. With the currentIndian government and the general public opinion about video games a public community gaming event wouldn’t really be feasible in the long term. In terms of being part of a community now, I got into KQ last semester during Charles’ Mastery and Ethics Class, and now I run NYU KQ every Tuesday along with the MFA Siddarth and Charles, trying to get more people from NYU playing KQ.
+
+
