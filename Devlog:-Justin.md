@@ -14,7 +14,7 @@ Devlog: 07 - Midterm Reflection
 
 Looking back at my midterm assignment, I think the things I did right came from nailing down the tone down of the project. I feel I was able to convey elements of what made that dark time in my life so difficult. The monologues also I think contributed to giving this feel of how impactful each item collected within the game was in its influence during the depression episode. Thinking about what I would have done differently, honestly I don't see a whole lot I would have changed. Aside from small things such as volume shifts, I think I was able to create the same feel I envisioned from the start of my development process and I'm proud of myself for being able to do so. Something that did surprise me in the process though, was learning to better space out my timing of work. I generally work very sporadically, so I was glad I was able to pace myself and set checkpoints along the way.
 
-_I feel like your mid-term came together for you in a 'kismet' sort of way.  You did everything right for this and that's worth savoring._
+_I feel like your mid-term came together for you in a 'kismet' sort of way.  You did everything right for this and that's worth celebrating._
 
 As for a game I want to clone, I think cloning the powers within the Dishonored franchise would be a ton of fun. They all just function in such unique ways that I would like to challenge myself to see if I could recreate those abilities. Aside from that, cloning a MOBA such as League of Legends would also make for a very fun task, because it's a type of game generally not practiced in developing within game development classes, so I think it would be very interesting to learn the ropes of how the game is made.
 
