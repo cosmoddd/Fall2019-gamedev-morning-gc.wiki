@@ -3,6 +3,7 @@ About Midterm:
 
 - I'm glad that it's finished, but ultimately I'm not very satisfied. I should have spend a decent amount of time on puzzle design, but instead I focused too much on polish and the ending.
 
+_I think with enough time and play-testing, you could polish this into something that will meet your standards, but I also imagine a possibility where your standards keep rising as you continue to iterate on this game._
 
 About cloning:
 
