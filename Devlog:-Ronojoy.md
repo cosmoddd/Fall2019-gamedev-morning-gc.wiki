@@ -61,5 +61,5 @@ Devlog #8
 
 The Midterm was really fun to work on. It definitely wasn’t as polished, pretty or had as many characters as I wanted to. I wasn’t able to really add a full ending or have custom voiced characters but overall I feel like it went well. Overall I feel like I paced myself pretty well except for the fact that I underestimated how much time it would take to fix all the small issues I had saved for the very end. When it comes to cloning for the final project I think it’d be fun to try and make a low poly physics based fps/fighting game something along the lines of what Landfall Games make.
 
-
+_Underestimating the home stretch - that's development at its realest!_
 
