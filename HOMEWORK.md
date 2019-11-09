@@ -6,7 +6,7 @@ practice pull requests / merging / merge conflicts during lab!
 focus on core player movement and actions
 it's OK if it's buggy and broken, test it anyway
 
-**devlog 10 pt. 1: reflect on your project, ~100 words**
+**devlog 10 pt. 1: reflect on your project, ~100 words or more**
 1) other than the giant Git mess this week, how else are you feeling?
 2) what are you working on this week? is there anything you are working on that you don't know how to do yet?
 
