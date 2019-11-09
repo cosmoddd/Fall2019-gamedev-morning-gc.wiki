@@ -17,7 +17,7 @@ SPOILER - Darklands was hugely influential to titles like Baldur's Gate, Pillars
 3) Where did Darklands fall apart at the development level?  
 4) If you were in charge of Darklands' development team, what would you cut from its design?   What would you keep?  And why?
 
-each group: please link to your NEW GitHub repo below!
+each group: please link to your UPDATED GitHub repo below!
 ***
 
 
