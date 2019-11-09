@@ -1,7 +1,7 @@
 ## HOMEWORK, due SUNDAY, NOVEMBER 10th, 7pm
 ### PRELIMINARY PLAYTEST
 
-start merging your prototypes and have a very basic prototype ready to playtest on Tuesday
+start merging your prototypes and have a very basic prototype ready to playtest on Monday
 practice pull requests / merging / merge conflicts during lab!
 focus on core player movement and actions
 it's OK if it's buggy and broken, test it anyway
