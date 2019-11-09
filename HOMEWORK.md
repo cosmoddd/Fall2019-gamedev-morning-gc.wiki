@@ -1,4 +1,4 @@
-## HOMEWORK, due SUNDAY, NOVEMBER 10rd, 7pm
+## HOMEWORK, due SUNDAY, NOVEMBER 10th, 7pm
 ### PRELIMINARY PLAYTEST
 
 start merging your prototypes and have a very basic prototype ready to playtest on Tuesday
