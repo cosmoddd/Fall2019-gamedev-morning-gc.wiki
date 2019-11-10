@@ -1,3 +1,13 @@
+Devlog 10 - November 10th:
+
+Overall, I think I'm feeling pretty good about the project. I feel like I have a good handle of the things that I'm supposed to be working on right now. The only thing I'm concerned about is the work of bringing everything together. It seems like everything is a little disorganized right now just with everyone working very isolated from each other.
+
+My next goal for the project is to finish up the actions which Mario can take in Super Mario Galaxy. In particular, I'll have to implement the spinning action you can do by swinging the Wii remote. After that, I'll probably be working with Alex to produce the enemy AI; I believe that he has a handle on the actual sort of AI parts but I'm the one who has figured out gravity in the game so there's no reason to do it twice.
+
+In terms of Darklands, it seems to me that no one ever really stopped to consider what is fun about games if that makes any sense? As a developer of mostly flight simulators, MicroProse seemed to think that it was important to put incredible detail into certain things like the combat system and character creation, but it doesn't really sound like that kind of stuff would be fun. If I were to be working on that project I think I would scrap a lot of the intense simulation aspects. The idea of a medieval RPG that focuses more on "what if the beliefs of the middle ages were real?" seems like a cool idea that hasn't necessarily been explored, even today, but that should be the focus. This game should revolve around those things and not around the realism or precision in how deep a weapon is able to pierce an enemy.
+
+***
+
 Devlog 7 - October 27th:
 
 I think the thing that went the best for me was the aesthetic. I feel like I managed to make everything look alright given the amount of time I had and I think I did a good job at differentiating the sort of feeling of the inside and outside spaces.
