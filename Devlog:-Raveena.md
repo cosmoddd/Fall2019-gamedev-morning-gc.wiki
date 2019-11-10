@@ -1,3 +1,15 @@
+soggy bread x9.
+
+**Devlog 9**
+
+**Reflect on Final Project Progress**
+
+This week I am working on refining the human model as well as modeling the items and working on the camera system. I feel comfortable with modeling now, but I am not sure how to apply rigid bodies (I think?) to the models to be able to animate them for our goose game clone. I feel like I'm not doing enough work, only because I've been swamped with all my other classes and am only now free to spend time on the final, which shouldn't be an excuse to not put in the effort, but unfortunately is. I am still unsure how to got about the camera for our game, but hopefully I can figure it out. The camera is top-side down and its a camera angle I haven't worked with before, so it will be interesting to code. I think I'm going to code a simple system and ask my teammates to help me refine what I coded. 
+
+**Where did Darklands fall apart at the development level?**
+
+**If you were in charge of Darklands' development team, what would you cut from its design? What would you keep? And why?**
+
 soggy bread x7.
 
 **Devlog #7**
