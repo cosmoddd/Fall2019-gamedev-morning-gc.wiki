@@ -10,6 +10,9 @@ This week I am working on refining the human model as well as modeling the items
 
 **If you were in charge of Darklands' development team, what would you cut from its design? What would you keep? And why?**
 
+--------------------------------------------------------------------------------------------------------------------------
+
+
 soggy bread x7.
 
 **Devlog #7**
