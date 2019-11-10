@@ -138,6 +138,23 @@ Finally, some people just need to play games to get a basic digital literacy. In
 
 _I imagine the age groups would be pretty mixed, but I think that's a good thing!_
 
-Furthermore, the groups should be close enough toeachother that it is easy to fluidly move between areas of interest.
+Furthermore, the groups should be close enough to eachother that it is easy to fluidly move between areas of interest.
 
 _I've found that proximity to a central hub is essential to building a healthy scene.  Porousness of groups and overlapping interests create the most potential for innovation._
+
+
+## Due 11/10/19 ["Darklands" Response](https://www.filfre.net/2019/03/darklands/)AND DevLog:
+** 100ish words other than the giant Git mess this week, how else are you feeling?
+what are you working on this week? is there anything you are working on that you don't know how to do yet?**
+How are we feeling? Sick today very unfortunate, but hey I still have no clue how the hell to merge all our scenes together, so that's fantastic, not like it's due at 7pm or anything. What I started doing was modeling a coin in blender, that I'm going to use in the unity ui, and hopefully it can double as a collectable coin in the game. Also I made a list of sounds that I want to import into the game. Not specific sources or actual clips. I still have no clue what to do for background music as well. Also coding the life counter to animate and count down then move on in relation to the Mario heads is still confusing. 
+
+**The Article**
+**SPOILER - Darklands was hugely influential to titles like Baldur's Gate, Pillars of Eternity, Mount & Blade, and a ton of story-generator RPGs that have come out in the recent past. Darklands was from the same publisher (Microprose) that gave us Civilization (1 & 2) and Sid Meier's Pirates! They shared a lot of the same team and management.** This note right here interests me by the way. Obviously they learned.
+**Where did Darklands fall apart at the development level?
+If you were in charge of Darklands' development team, what would you cut from its design? What would you keep? And why?**
+
+From only reading the intro of the article, Darklands was released in 1992, and I predict that the developers wanted way more in their game than computers were able to handle at the time.  So lets see.
+
+Who the hell is Hendrick, I skimmed over his first name, but this Hendrick guy decided to create a setting as accurately as possible without thinking about the interactive game elements that a game needs to have. Tor-ahn-no
+anyways this game was doomed to fail because it was too high concept.so basically the guy writing this article is calling them idiots for wanting an overly accurate historical experience that no one would want to buy. This seems a little biased. ARNOLD HENDRICK. FINALLY THE AUTHOR DROPS A FIRST NAME. (Not gonna lie, I kind of hate this author's writing style. like it's a 3/10 for me because he seems to be getting the facts write, but you can tell he has a massive grudge)
+As much as I hate to say it I would make it less historically accurate. Basically delete a few of the superfluous details in the games character creator. Keep Headshape, hair eyes, type of armor and like fewer stats. Furthermore, Id suggest to use a combat system that they know works. Also make the dialogue clearly transition player from a to b. Well apparently it does the a to b thing, BUT the dialogue isn't human generated.the pace is slow.they released it buggy. Go figure.
