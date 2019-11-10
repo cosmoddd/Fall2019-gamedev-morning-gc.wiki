@@ -61,3 +61,12 @@ _This is an impressively detailed scene.  To the point where other artists are s
 I think for my midterm project, I pretty much got the effect how the shaders I wanted. However, it was to a point where I obsessed over the shaders and controls and kind of neglected the other parts of the game. I definitely would've stopped myself from being as critical as I was of the small details, and focused more on the actual game's design. I think what was surprising was how the desire to do a single kind of mechanic, the dissolving, influenced the game to become a platformer. A game I would like to clone would probably be a turn-based game, maybe something like Transistor's gameplay. One thing I would like to try making is the attack planning mechanic in Transistor. It seems really cool, and I haven't really dabbled in that kind of stuff yet.
 
 _It's fascinating how a single idea can actually shape the entire game experience.  I took a similar approach with my own work and I think it's paid off - one good idea executed well is durable - and a good foundation for building more good ideas, piece by piece._  
+
+### Devlog 9
+1. To be honest, I’m feeling a bit burned out right now. I’m getting my work done, but I don’t feel as energetic about it.
+
+2. This week I’m working on the weapon system. For now, things are going smoothly, but that doesn’t mean my code won’t crap out somewhere.
+
+3. From what I read, it would seem that Darklands suffered from a lack from player oriented design-thinking. There was lots of complexity, but no thought put into how to make the experience fluid for the player to immerse themselves in.
+
+4. I would’ve stripped down the character creator and the combat system down to more simple systems. It seems that the combat system had a lot of content to develop simply because of the realism that they wanted to implement. Having to make sure every weapon had unique interaction with different materials definitely would’ve hindered development of all the other content.
