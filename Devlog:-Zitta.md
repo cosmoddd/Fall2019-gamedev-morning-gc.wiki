@@ -1,3 +1,16 @@
+#devlog 10
+About goose game:
+I'm feeling pretty well about this project. This week I figured out the overall structure of the AI behavior system. What I don't know about is 3D humanoid animation. I had only done 2D animation before and I guess 3D animation is on a whole new level...
+
+About Darklands
+According to the article, Darklands failed because it was too ambitious. Or, maybe it's because it was so ambitious that the team did not have time to make their innovative ideas enjoyable to the player?
+
+About things I will change
+I think that depends on how much the game cares about making money. If making money is its only goal, than I will probably change it to a flight simulator in middle age, so that the game will still have the same audience and market.
+But if the game doesn't care about money that much, I will keep everything as it is. There are still people writing about Darklands 27 years after its release; I would say that's a successful game even though the it did not sell much.
+
+#
+
 # Devlop7
 About Midterm:
 
