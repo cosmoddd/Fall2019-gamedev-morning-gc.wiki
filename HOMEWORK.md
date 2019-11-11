@@ -46,6 +46,7 @@ In 100+ words:
 Post a link to your Github game page below----v
 ***
 https://github.com/vnotjustin/Goose-Game
+[SuperMarioGalaxy Github](https://github.com/ShyWolfGhost/TeamSuperMarioGalaxyMidterm)
 ***
 
 
