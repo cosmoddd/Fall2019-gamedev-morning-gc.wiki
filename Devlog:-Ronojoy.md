@@ -67,4 +67,11 @@ Devlog #9
 
 Public gaming opportunities don’t really exist in India. The community that I would play games with back in the day was my friends that lived in my neighborhood and that’s about it. With the current Indian government and the general public opinion about video games a public community gaming event wouldn’t really be feasible in the long term. In terms of being part of a community now, I got into KQ last semester during Charles’ Mastery and Ethics Class, and now I run NYU KQ every Tuesday along with the MFA Siddarth and Charles, trying to get more people from NYU playing KQ.
 
+Devlog #10 
+
+The hotline project seems to be going well so far. I’m happy with the direction in which we’re headed and the rest of the group seems to be on the same page. Personally, I'm concerned about how the 2D assets will work with the 3D project and how the animations would tie in since I really don’t have a lot of experience with art and animation, let alone this 2D to 3D wizardry , but Siena seems confident in the process and I trust her. 
+
+The Darklands project was an interesting read. In my personal opinion I don’t think the idea was inherently one that wouldn’t succeed. I feel like it suffered from a lack of clear direction, in terms of what the game was, inter department communication and in the minute details of the design of the game. A large open world systems based fantasy rpg could and has worked even in that era of games, The Elder Scrolls 2: Daggerfall is a game with what I would say has a similar scope. Daggerfall worked while Darklands didn’t due to the clear direction that Bethesda had while making Daggerfall which Darklands didn’t. I don’t believe that a game like Darklands wouldn’t work, it’s just that the team didn’t have a clear idea of what they were making and any ship without a captain is bound to sink.
+
+
 
