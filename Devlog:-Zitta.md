@@ -1,5 +1,4 @@
-#devlog 10
-
+# Devlog 10
 About goose game:
 I'm feeling pretty well about this project. This week I figured out the overall structure of the AI behavior system. What I don't know about is 3D humanoid animation. I had only done 2D animation before and I guess 3D animation is on a whole new level...
 
