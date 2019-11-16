@@ -1,3 +1,25 @@
+## HOMEWORK, due SUNDAY, NOVEMBER 17th, 7pm
+### PREP FOR A PLAYTEST
+
+* I'll be playing all of the prototypes on Monday.  Have some material ready to be played!<br>
+* I'll be checking each team's branch to see who pushed material for their git repo this week. <br> 
+* Anyone who hasn't pushed anything in the past week will **not** get homework credit.<br>
+
+## DEVLOG:
+
+pt 1:
+1.  Did you learn / realize anything about any part of your project, or workflow this week?<br>
+2.  talk about one thing you are doing well<br>
+3.  talk about one thing you need to improve; how are you going to improve at it?
+
+pt: 2
+
+Watch Video:
+**How Dead Space's Scariest Scene Almost Killed the Game:**  https://www.youtube.com/watch?v=BQ3iqq49Ew8  (warning, some jump scares in this vid)
+
+4. How did you feel about the way Glen Schoenfeld handled the various development challenges / opportunities of Dead Space?  Especially _that_ scene?
+5. Do you see yourself wanting to take on these sorts of development challenges at some point in your professional future?  Or would you prefer to operate at a different speed?  If you don't know, that's a valid response - just riff on the question however you want.
+
 ## HOMEWORK, due SUNDAY, NOVEMBER 10th, 7pm
 ### PRELIMINARY PLAYTEST
 
