@@ -173,4 +173,15 @@ What needs to improve? I'm trying to manage people in to organizing what has to 
 Do you see yourself wanting to take on these sorts of development challenges at some point in your professional future? Or would you prefer to operate at a different speed? If you don't know, that's fine - just riff on the question however you want.**
 
 "Don't worry we had a version like him That covered up the dead bodies"
-This guy is nuts. Of course the dude lives in Northern California. Shout out to the BART. The sound being important is a mood. 
+This guy is nuts. Of course the dude lives in Northern California. Shout out to the BART. The sound being important is a mood.
+
+The vent spawn point thing is interesting, cause then every play through won't have the exact same jumpscare timing(I just hate jump scares)
+
+Hud was on character like a scuba diver, kinda gauge, but if the setting is deep water or space it makes enough logical sense that it kinda keeps the player sane, and knowing that something is happening, even though everything else is vague.
+
+Dismemberment changed design of everything. Okay so death scenes got longer cause they were "fun" sir I have some questions, this isn't mortal kombat.... Lots of anatomy
+
+"The drag tentacle"
+Basically this could of been a cut scene but wasn't cause that breaks the no cutscene rule.Apparently leg than throw than animate the organization was off. Layered problem and very large tentacle then effects
+
+Some of the dev challenges seemed interesting, I just don't like first person mode (100% of the time) and horror, that I don't think a close enough challenge would come up in any game I make. That said the scuba diver suit type of hud seemed interesting.I think that would be fun to explore. 
