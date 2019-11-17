@@ -143,7 +143,7 @@ Furthermore, the groups should be close enough to eachother that it is easy to f
 _I've found that proximity to a central hub is essential to building a healthy scene.  Porousness of groups and overlapping interests create the most potential for innovation._
 
 
-## Due 11/10/19 ["Darklands" Response](https://www.filfre.net/2019/03/darklands/)AND DevLog:
+## Due 11/10/19 ["Darklands" Response](https://www.filfre.net/2019/03/darklands/) AND DevLog:
 ** 100ish words other than the giant Git mess this week, how else are you feeling?
 what are you working on this week? is there anything you are working on that you don't know how to do yet?**
 How are we feeling? Sick today very unfortunate, but hey I still have no clue how the hell to merge all our scenes together, so that's fantastic, not like it's due at 7pm or anything. What I started doing was modeling a coin in blender, that I'm going to use in the unity ui, and hopefully it can double as a collectable coin in the game. Also I made a list of sounds that I want to import into the game. Not specific sources or actual clips. I still have no clue what to do for background music as well. Also coding the life counter to animate and count down then move on in relation to the Mario heads is still confusing. 
@@ -158,3 +158,19 @@ From only reading the intro of the article, Darklands was released in 1992, and 
 Who the hell is Hendrick, I skimmed over his first name, but this Hendrick guy decided to create a setting as accurately as possible without thinking about the interactive game elements that a game needs to have. Tor-ahn-no
 anyways this game was doomed to fail because it was too high concept.so basically the guy writing this article is calling them idiots for wanting an overly accurate historical experience that no one would want to buy. This seems a little biased. ARNOLD HENDRICK. FINALLY THE AUTHOR DROPS A FIRST NAME. (Not gonna lie, I kind of hate this author's writing style. like it's a 3/10 for me because he seems to be getting the facts write, but you can tell he has a massive grudge)
 As much as I hate to say it I would make it less historically accurate. Basically delete a few of the superfluous details in the games character creator. Keep Headshape, hair eyes, type of armor and like fewer stats. Furthermore, Id suggest to use a combat system that they know works. Also make the dialogue clearly transition player from a to b. Well apparently it does the a to b thing, BUT the dialogue isn't human generated.the pace is slow.they released it buggy. Go figure.
+
+
+## Due 11/17/19 ["How Dead Space's Scariest Scene Almost Killed the Game" Response](https://www.youtube.com/watch?v=BQ3iqq49Ew8)AND DevLog:
+
+**DEVLOG**
+Work sucks when your sick, this might be an all classes thing but I'm just sader and want to do things less for all classes. That said, I honestly don't know what I am supposed to be doing. Like What I have so far is text on the screen, and a model and icon for the star and coin. Interms of ui, I don't know what I need to do to code that text, If the coding of all the ui falls to me and the specifics of that, and the Creativity of titling our game. I also need a model and Icon for the gems "straits" (that I could maybe do this weekend despite the writing for game design) Along with the player head, that I can't make until I get the model of the player from Drew. 
+I haven't even started anything to do with music and sound yet, which is a big bummer. This is due after thanksgiving right? just ugghhh. On the audio front there's a lot I want to do (specifically my personal main secret goal was recreate the background music with no knowledge of instruments cause :/, which would go utterly poorly) that seems out of scope. Also my computer may fight me on storage space for storing the audios.
+What am I doing well? idk more stuff is done than I realize, and I actually had a button do something which didn't happen in my final last year.
+What needs to improve? I'm trying to manage people in to organizing what has to be done, when I don't know what I'm doing specifically, along with the master branch thing (Pull each member to my branch, push my branch to master SWITCH TO MASTER Push Master to git, SWITCH TO ME, pull from master) I think that's what I do now but it's up in the air.
+
+**We love a good jumpscare warning How Dead Space's Scariest Scene Almost Killed the Game **
+**How did you feel about the way Glen Schoenfeld handled the various development challenges / opportunities of Dead Space? Especially that scene?
+Do you see yourself wanting to take on these sorts of development challenges at some point in your professional future? Or would you prefer to operate at a different speed? If you don't know, that's fine - just riff on the question however you want.**
+
+"Don't worry we had a version like him That covered up the dead bodies"
+This guy is nuts. Of course the dude lives in Northern California. Shout out to the BART. The sound being important is a mood. 
