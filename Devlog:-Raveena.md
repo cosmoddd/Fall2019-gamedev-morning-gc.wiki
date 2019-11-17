@@ -2,15 +2,27 @@ soggy bread x10.
 
 **Did you learn / realize anything about any part of your project, or workflow this week?**
 
+I need to model items faster and make sure the way I model them fits what my teammates want.
+
 **Talk about one thing you are doing well**
+
+I think I am modeling well - I mean it is all I am doing currently, but there is a lot of modeling that needs to be done, and we need to start making the map of the game soon. I think if I just spend an hour or two I can quickly push out uncolored models. 
 
 **Talk about one thing you need to improve; how are you going to improve at it?**
 
+Time management is something I need to work on and also figuring out what I will be coding. I think it will be something music related, but I'm unsure until we get to that part. I think just setting aside more time for this project will help me manage my time better.
+
 **How did you feel about the way Glen Schoenfeld handled the various development challenges / opportunities of Dead Space? Especially that scene?**
+
+I think Glen Schoenfeld handled the various development challenges for dead space quite efficiently. Whenever there seemed to be an issue, he would address his concerns in a simple manner so that his team can execute what was wanted. I think the arm scene is a good example of this. They created this system of layering to help them deconstruct a very difficult scene without having to fall to crunch to weld it out. By providing a clear system in which is team could work Glen was able to almost always fix the problems he had been given for this game (in my opinion).
 
 **Do you see yourself wanting to take on these sorts of development challenges at some point in your professional future?**
 
+I think if I ever work on a big game or even a small one where I'm the head director - I can see myself approaching these challenges. I don't know if I want to throw myself into something I am unsure about, but I think putting myself in a situation with challenges allows for really interesting and creative ideas/ physical products to be born from those difficulties. 
+
 **Or would you prefer to operate at a different speed? If you don't know, that's fine - just riff on the question however you want.**
+
+I think the speed depends on the team you are with. Some companies/ teams support crunch and basically weeding out the weak ones in the dev. team, but some companies don't do that and have the time to spare for their team. 
 
 --------------------------------------------------------------------------------------------------------------------------
 
