@@ -100,4 +100,12 @@ I am currently working on the model stuff, and I hope it fits the mood of other 
 * **Where did Darklands fall apart at the development level?**<br>
 It is extremely buggy when it is released, and the arts don't fit each other well. Also, there are so called "FedEx quests" that do not related to the world or the plot.<br>
 * **If you were in charge of Darklands' development team, what would you cut from its design? What would you keep? And why?**<br>
-The first thing is definitely the "FedEx quests", which make the game horrible. I would like to keep the cool thoughts and the background of the world, which is really impressive to me.
+The first thing is definitely the "FedEx quests", which make the game horrible. I would like to keep the cool thoughts and the background of the world, which is really impressive to me.<br>
+
+11.17 Week 10<br>
+* **Did you learn / realize anything about any part of your project, or workflow this week?**<br>
+I realized that it may be too much for us to aim for a new style of the game. My teammates are deciding the style of the models so that before I see their models, I can’t really start my models.
+* **talk about one thing you are doing well**<br>
+I feel like I am working well with Michael to share our. Well basically it was me asking him how to write gravity.<br>
+* **talk about one thing you need to improve; how are you going to improve at it?**<br>
+My model skills are too bad that I don’t really want to use the things I modeled. I should try to practice more and check more videos to improve my knowledge.
