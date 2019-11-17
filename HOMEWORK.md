@@ -18,7 +18,7 @@ Watch Video:
 **How Dead Space's Scariest Scene Almost Killed the Game:**  https://www.youtube.com/watch?v=BQ3iqq49Ew8  (warning, some jump scares in this vid)
 
 4. How did you feel about the way Glen Schoenfeld handled the various development challenges / opportunities of Dead Space?  Especially _that_ scene?
-5. Do you see yourself wanting to take on these sorts of development challenges at some point in your professional future?  Or would you prefer to operate at a different speed?  If you don't know, that's fine - just riff on the question however you want.
+5. Do you see yourself wanting to take on these sorts of development challenges at some point in your professional future? If not, what sort of dev challenges would be most interesting to you? If you don't know, that's fine - just riff on the topic however you want.
 
 ## HOMEWORK, due SUNDAY, NOVEMBER 10th, 7pm
 ### PRELIMINARY PLAYTEST
