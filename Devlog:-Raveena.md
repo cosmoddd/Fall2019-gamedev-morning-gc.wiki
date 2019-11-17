@@ -1,6 +1,22 @@
+soggy bread x10.
+
+**Did you learn / realize anything about any part of your project, or workflow this week?**
+
+**Talk about one thing you are doing well**
+
+**Talk about one thing you need to improve; how are you going to improve at it?**
+
+**How did you feel about the way Glen Schoenfeld handled the various development challenges / opportunities of Dead Space? Especially that scene?**
+
+**Do you see yourself wanting to take on these sorts of development challenges at some point in your professional future?**
+
+**Or would you prefer to operate at a different speed? If you don't know, that's fine - just riff on the question however you want.**
+
+--------------------------------------------------------------------------------------------------------------------------
+
 soggy bread x9.
 
-**Devlog 9**
+**Devlog #9**
 
 **Reflect on Final Project Progress**
 
@@ -9,9 +25,13 @@ This week I am working on refining the human model as well as modeling the items
 **Where did Darklands fall apart at the development level?**
 
 **If you were in charge of Darklands' development team, what would you cut from its design? What would you keep? And why?**
-
 --------------------------------------------------------------------------------------------------------------------------
 
+soggy bread x8.
+
+**Devlog #8**
+
+--------------------------------------------------------------------------------------------------------------------------
 
 soggy bread x7.
 
