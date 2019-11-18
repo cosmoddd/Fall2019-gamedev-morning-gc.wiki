@@ -70,3 +70,15 @@ _It's fascinating how a single idea can actually shape the entire game experienc
 3. From what I read, it would seem that Darklands suffered from a lack from player oriented design-thinking. There was lots of complexity, but no thought put into how to make the experience fluid for the player to immerse themselves in.
 
 4. I would’ve stripped down the character creator and the combat system down to more simple systems. It seems that the combat system had a lot of content to develop simply because of the realism that they wanted to implement. Having to make sure every weapon had unique interaction with different materials definitely would’ve hindered development of all the other content.
+
+### Devlog 10
+
+1. I feel like for the most part, I can do my work independent of the art team. I don’t really rely on the assets to make the mechanics. However, I do keep in mind that I have to include the framework for the art assets to be added in once they’re done. 
+
+2. One thing that’s going well is my time management. I think I’m staying pretty on top of what needs to get done when.
+
+3. One thing I feel I need to improve on is communicating more with the others. Even though, I don’t rely on them for my work to be done, I feel I should at least be up to date on what they are doing or done with. This just needs more effort from me.
+
+4. I especially like the part where he talks about layering. I think it's a good way to handle complex visual effects. Cause instinctively, I would want to just make a thing, just straight up make it. However, breaking it down to individual layers seems that it really helps the process.
+
+5. I think I do want to be involved in this type of development. Everything they do is in a way pushing the envelope in games. I want to be presented with design challenges to solve, I want to be making things that push the medium forward. I feel like if you aren’t faced with challenges, then you’re not learning things. There’s nothing to push against. What is created might be good, but it won’t be anything ground-breaking or innovative.
