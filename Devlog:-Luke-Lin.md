@@ -82,3 +82,5 @@ _It's fascinating how a single idea can actually shape the entire game experienc
 4. I especially like the part where he talks about layering. I think it's a good way to handle complex visual effects. Cause instinctively, I would want to just make a thing, just straight up make it. However, breaking it down to individual layers seems that it really helps the process.
 
 5. I think I do want to be involved in this type of development. Everything they do is in a way pushing the envelope in games. I want to be presented with design challenges to solve, I want to be making things that push the medium forward. I feel like if you aren’t faced with challenges, then you’re not learning things. There’s nothing to push against. What is created might be good, but it won’t be anything ground-breaking or innovative.
+
+_You're hired!_
