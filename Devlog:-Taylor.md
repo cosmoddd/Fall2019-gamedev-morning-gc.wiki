@@ -185,3 +185,7 @@ Dismemberment changed design of everything. Okay so death scenes got longer caus
 Basically this could of been a cut scene but wasn't cause that breaks the no cutscene rule.Apparently leg than throw than animate the organization was off. Layered problem and very large tentacle then effects
 
 Some of the dev challenges seemed interesting, I just don't like first person mode (100% of the time) and horror, that I don't think a close enough challenge would come up in any game I make. That said the scuba diver suit type of hud seemed interesting.I think that would be fun to explore. 
+
+
+## HOW TO MERGE BRANCHES ON SOURCE TREE (not a hw, but notes on how because I forget every time. you dumbass):
+**(Pull each member to my branch, push my branch to master SWITCH TO MASTER - pull Taylor branch into master - Push Master to git, SWITCH TO ME, pull from master / Be ready to do It again)**
