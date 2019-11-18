@@ -104,8 +104,16 @@ The first thing is definitely the "FedEx quests", which make the game horrible. 
 
 11.17 Week 10<br>
 * **Did you learn / realize anything about any part of your project, or workflow this week?**<br>
-I realized that it may be too much for us to aim for a new style of the game. My teammates are deciding the style of the models so that before I see their models, I can’t really start my models.
+I realized that it may be too much for us to aim for a new style of the game. My teammates are deciding the style of the models so that before I see their models, I can’t really start my models.<br>
+
 * **talk about one thing you are doing well**<br>
 I feel like I am working well with Michael to share our. Well basically it was me asking him how to write gravity.<br>
+
 * **talk about one thing you need to improve; how are you going to improve at it?**<br>
-My model skills are too bad that I don’t really want to use the things I modeled. I should try to practice more and check more videos to improve my knowledge.
+My model skills are too bad that I don’t really want to use the things I modeled. I should try to practice more and check more videos to improve my knowledge.<br>
+
+* **How did you feel about the way Glen Schoenfeld handled the various development challenges / opportunities of Dead Space? Especially that scene?**<br>
+I feel extremely encouraged after I saw Glen Schoenfeld being so insist to make something cool. In the drag tentacle scene, he tried to use the "layer" method to solve the problem and spent a lot of time and labor on it. I learnt that it was right to "layer" things and do them one by one. I felt that it was worth spending time on something I would like to add into the game.<br>
+
+* **Do you see yourself wanting to take on these sorts of development challenges at some point in your professional future? If not, what sort of dev challenges would be most interesting to you? If you don't know, that's fine - just riff on the topic however you want.**<br>
+I would like to take these challenges in my professional future. These challenges are exactly the things that interets me and I actually am dealing with some in my college life, though most of them are deleted sadly at last.
