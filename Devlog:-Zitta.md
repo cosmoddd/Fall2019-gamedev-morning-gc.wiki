@@ -1,3 +1,16 @@
+# Devlog 11
+About Goose Game:
+I try to make my script accessible to others, so when I wrote them I had left dedicated places/functions for everything that I think others might want to change. I think that works, except for variable that I don't know why I forgot.
+
+At first I did not understand rigging very well; so the animation is terrible, and Raveena had to redo the enemy model. I think that's entirely my fault, and I hope now I that I know more, this kind of thing will not happen again...
+
+About Dead Space:
+I like how he first made some rules to keep the project in one direction. I feel like that's something Dead Space 2 and 3 failed to do, which lead to them being...less focused? Maybe I will try to also make some rules for my project, so I will not make something entirely different (and probably much worse) than the original concept.
+
+I like any kind of development challenge. Probably the satisfaction of solving these challenges is the only reason I did not give up making bad games in high school. I think the most exciting part in game dev is when I have a challenge. I remember when I'm making a pathfinding system for my other project, I sometimes forgot to eat or sleep, just because it's so fun to make something I have no idea how to make. Maybe that's another reason I want to be a solo developer; that way I will have more dev challenges, which means more fun.
+
+
+
 # Devlog 10
 About goose game:
 I'm feeling pretty well about this project. This week I figured out the overall structure of the AI behavior system. What I don't know about is 3D humanoid animation. I had only done 2D animation before and I guess 3D animation is on a whole new level...
@@ -9,7 +22,7 @@ About things I will change
 I think that depends on how much the game cares about making money. If making money is its only goal, than I will probably change it to a flight simulator in middle age, so that the game will still have the same audience and market.
 But if the game doesn't care about money that much, I will keep everything as it is. There are still people writing about Darklands 27 years after its release; I would say that's a successful game even though the it did not sell much.
 
-# Devlop7
+# Devlog7
 About Midterm:
 
 - I'm glad that it's finished, but ultimately I'm not very satisfied. I should have spend a decent amount of time on puzzle design, but instead I focused too much on polish and the ending.
