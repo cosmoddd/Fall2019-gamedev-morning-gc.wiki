@@ -7,8 +7,6 @@ Devlog 12: project check-in
 
 1) emotionally, how do you feel about the project right now? are you depressed? worried? optimistic? excited?... and why do you feel that way?
 2) talk about one specific problem that happened with the project, and how the group fixed it
-
----
 3) **Reflection**:  It's been almost a month since you chose your game as an assignment.  How has your relationship to the game changed since you've started 'cloning' it?  Has it changed?  For better / worse / whatever?
 
 
