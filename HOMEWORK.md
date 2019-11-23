@@ -1,3 +1,15 @@
+## HOMEWORK, due SUNDAY, NOVEMBER 24th, 7pm
+### KEEP GOING!
+
+Homework is to keep on keeping on.  Do the devlog below and any make-up readings you haven't already done.  
+
+Devlog 12: project check-in
+
+1) emotionally, how do you feel about the project right now? are you depressed? worried? optimistic? excited?... and why do you feel that way?
+2) talk about one specific problem that happened with the project, and how the group fixed it
+
+
+
 ## HOMEWORK, due SUNDAY, NOVEMBER 17th, 7pm
 ### PREP FOR A PLAYTEST
 
