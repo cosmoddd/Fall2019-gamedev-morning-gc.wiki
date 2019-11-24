@@ -80,3 +80,9 @@ The Hotline project is moving along at a steady enough pace that I’m not too w
 The Glen Schoenfeld video is easily one of my favourite ‘readings’ I’ve done for this class. The role of a Creative Director is personally what I’d love to ultimately work as in the games industry. His approach to solving the problem of the tentacle was something that I’ll definitely remember for a long time “When you do everything at once you’re not sure why it’s not working. When you layer it, you break it down, you peel the onion peel and you add one,and add one and then you hit a spot where it’s not working. Focus everybody on that spot and you get through it a lot quicker.”. He also seems very hands on as a creative director which i’m sure everyone on his team really appreciates. Being a Creative Director on a AAA game would be amazing. I love leadership roles and a creative leadership role is even better. 
 
 
+Devlog #12 
+
+The Hotline project is coming along pretty well. Emotionally, I’m excited for it. We’re making a Mean Streets inspired game what’s not be excited about. I’m kinda concerned about this project coming together but that isn’t really a problem with the project but more of just me being paranoid. A problem I feel that like needs to be addressed is bringing everyone up to the same page. I feel like everyone is working independently of each other and a group meeting would help clear up some of the uncertainty. I’m still feeling pretty good about this project. I loved Hotline Miami and I’m super excited to be able to put my own twist on it in terms of theming.
+
+
+
