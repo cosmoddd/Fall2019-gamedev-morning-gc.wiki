@@ -1,3 +1,22 @@
+soggy bread x11.
+
+**Devlog #11**
+
+**Emotionally, how do you feel about the project right now? are you depressed? worried? optimistic? excited?... and why do you feel that way?**
+
+I suppose I feel a bit worried and optimistic at the same time? I'm worried about the assets as the models are actually quite hard to pinpoint, but I think once the main ones are done everything else will go very smoothly. I am worried about the part I need to code because it hasn't popped up yet - we haven't started music stuff yet so I haven't done much coding wise. I am optimistic about the overall result though. I think once we actually layout all the objects, everything will start to come together. 
+
+**Talk about one specific problem that happened with the project, and how the group fixed it**
+
+I can't really pinpoint one huge problem we all encounter - maybe its because I haven't really pulled from our master as often because I'm worried it will break - so I always only pull if Zitta and Justin say I can. I think the biggest problem I personally encountered was the arms of the human model. I managed to split the model into two parts for Zitta to animate and wasn't sure it was going to work, but Zitta was able to animate it. He does want to make custom animation, so I think I need to add bones to the model, but I forget if Zitta said it was okay or not. I'll need to ask him tomorrow. 
+
+
+**Reflection: It's been almost a month since you chose your game as an assignment. How has your relationship to the game changed since you've started 'cloning' it? Has it changed? For better / worse / whatever?**
+
+I think when I first started I didn't know what to do and where to start. I think I've spent too much time on the human to look perfect and now I need to rapid model everything else. I think the game it coming along and I think my relationship with it right now is pretty neutral. I think once we need to start doing interaction code, my relationship with the project will change. 
+
+--------------------------------------------------------------------------------------------------------------------------
+
 soggy bread x10.
 
 **Devlog #10**
