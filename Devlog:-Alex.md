@@ -116,4 +116,13 @@ My model skills are too bad that I don’t really want to use the things I model
 I feel extremely encouraged after I saw Glen Schoenfeld being so insist to make something cool. In the drag tentacle scene, he tried to use the "layer" method to solve the problem and spent a lot of time and labor on it. I learnt that it was right to "layer" things and do them one by one. I felt that it was worth spending time on something I would like to add into the game.<br>
 
 * **Do you see yourself wanting to take on these sorts of development challenges at some point in your professional future? If not, what sort of dev challenges would be most interesting to you? If you don't know, that's fine - just riff on the topic however you want.**<br>
-I would like to take these challenges in my professional future. These challenges are exactly the things that interets me and I actually am dealing with some in my college life, though most of them are deleted sadly at last.
+I would like to take these challenges in my professional future. These challenges are exactly the things that interets me and I actually am dealing with some in my college life, though most of them are deleted sadly at last.<br>
+
+* **emotionally, how do you feel about the project right now? are you depressed? worried? optimistic? excited?... and why do you feel that way?**<br>
+Well, still I feel worried about the group project because of the models. I feel overscoped to do our own models and styles in this project. If we have ability to do that, I am totally fine with it, but it's out of my ability.<br>
+
+* **talk about one specific problem that happened with the project, and how the group fixed it**<br>
+When we are talking about how to kill the enemy and how to make it work, we came up with several ideas and asked Mr. Greg. Finally we decided to wait till Monday and Mr. Greg will teach us more about it.<br>
+
+* **Reflection: It's been almost a month since you chose your game as an assignment. How has your relationship to the game changed since you've started 'cloning' it? Has it changed? For better / worse / whatever?**<br>
+If it's about the original game, nothing changes. I still love it and consider it as my favorite game in my childhood. I would really want to play it again if I have a chance.
