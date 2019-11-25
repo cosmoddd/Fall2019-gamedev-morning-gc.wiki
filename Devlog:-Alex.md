@@ -85,14 +85,23 @@ I would like to clone games like _Noel the Mortal Life_ or _Touhou Luna Night_. 
 * **Do any public gaming opportunities / conventions exist in the community where you're from? If so, what are they? If not, how have you managed to find your own gaming communities, either within our outside of school?**<br>
 In China, back to my childhood, the culture of the communities disliked, even hate, games and thought that games had no merit. People considered games as bad stuff and call them "spiritual opium". A lot of Chinese parents, including mine, didn't allow their children to play games, especially digital games. And everytime we had a bad grade, it was the games fault. I had to fought against my parents, I mean mentally, to play digital games and tried to change their mind and stereotype to games. However, most of the parents in China didn't want to admit that they are wrong. Therefore, a lot of people had a bad destiny and was usually sent to "conversion therapy school", which was actually a jail. Luckily, my parents understood that they had to change something to fit present time so that they understood my digital game hobby after I had argument for years. Since there was a lack of ways to find our game community, we usually formed community inside shools. For me, I made a lot of friends who played the same or similar games. And we are still contacting and playing games together. Our lives in school were like guerrilla forces that we had to play games without being noticed by our parents. Though it was tough and intense, we had a great and happy time.<br>
 
+_That's pretty astonishing, but also unbelievable tough, to grow up in a society where games feel like they're practically outlawed.  It's also interesting, knowing what I know about the business of games in China, how popular they are there to a certain generation.  It's very brave of you to weather the storm of games not being taken seriously by your parents, but at the same time foster a community of people who all are excited about the same games, so you still had a positive association with it growing up._
+ 
 * **If you were in charge of running a gaming 'club' or community gamedev scene, what would that look like? Would game jams be involved, like with Marvila's Library program? Lay out a dream scenario.**
 First of all, I would make courses for the members to learn the basic stuff in order to develop a game since there was a lack of education about games and coding in China. After the basic education was done, I would hold a game jam for the members to make their own games. However, I would try not to ranking the games. Then, I would open more advanced courses for the members, but they were free to try their own stuff. I would hold game jams frequently for members to participate in and start to rank the games and give prizes.<br>
+
+_I think not ranking games for newcomers is a smart way to make people feel welcome and want to try their hand at the experience.  People can learn the tools, discover what they feel comfortable working in and generally have a positive association with the challenges of making a game.  Then having a jam that's more serious and ranked can raise the stakes, which will inspire folks to hone in their chops - that sounds like a good way forward to me._
 
 11.10 Week 9
 * **other than the giant Git mess this week, how else are you feeling?**<br>
 I don't want to lie anything about this, but I don't mean anything bad about my teammates.I feel super, super overwhelmed these days since I hate making projects with unknown strangers as a group. Even one friend in the group can help me a lot, but things turn out that there's no friends, only claamates. I am super anxious about these. I really would like to make enemy codes and enemy models, but I cannot really make them. Everytime I try to work on my project, I just feel extremely anxious. Also, something else is the main origin of my anxiety, but it's in another class so I'm not going to talk about it. Anyway, I am trying not to be the jerk teammate.<br>
+
+_In our professional journeys, we usually can't pick our teammates.  But establishing a professional respect is a skill in and of itself and I think you're capable of gaining that in absence of a teammate you may already have a rapport with.  Fortunately, in this environment, your teammates will support you to contribute your work regardless of whatever else is going right now.  You can trust me to make sure of this._
+
 Another reason I'm anxious is because I am afaid of doing my job too awfully that my teammates will feel that I am not doing my work. I know how everyone's going to say and comfort me about this. It's unchangable anyway.<br>
 All I want to say is, I like my teammates; I like my work; I like my professor, which is you, my reader. I am anxious and overwhelmed, but I am trying my best to get back to the right track.<br>
+
+_I support you in however you choose to take on the challenges of the assignment, and I will assist in challenges as they arise._
 
 * **what are you working on this week? is there anything you are working on that you don't know how to do yet?**<br>
 I am currently working on the model stuff, and I hope it fits the mood of other models. I basically know how to do these stuff. At least for now. If I have any question, I'll ask.<br>
@@ -102,9 +111,13 @@ It is extremely buggy when it is released, and the arts don't fit each other wel
 * **If you were in charge of Darklands' development team, what would you cut from its design? What would you keep? And why?**<br>
 The first thing is definitely the "FedEx quests", which make the game horrible. I would like to keep the cool thoughts and the background of the world, which is really impressive to me.<br>
 
+_The background and flavor of the world is quite singular.  It is a shame that the content itself was somewhat mundane in comparison and was presented dryly._
+
 11.17 Week 10<br>
 * **Did you learn / realize anything about any part of your project, or workflow this week?**<br>
 I realized that it may be too much for us to aim for a new style of the game. My teammates are deciding the style of the models so that before I see their models, I can’t really start my models.<br>
+
+_You should just go for it anyway.  For the sake of time, don't hold back._
 
 * **talk about one thing you are doing well**<br>
 I feel like I am working well with Michael to share our. Well basically it was me asking him how to write gravity.<br>
@@ -112,17 +125,26 @@ I feel like I am working well with Michael to share our. Well basically it was m
 * **talk about one thing you need to improve; how are you going to improve at it?**<br>
 My model skills are too bad that I don’t really want to use the things I modeled. I should try to practice more and check more videos to improve my knowledge.<br>
 
+_They're good for now!_
+
 * **How did you feel about the way Glen Schoenfeld handled the various development challenges / opportunities of Dead Space? Especially that scene?**<br>
 I feel extremely encouraged after I saw Glen Schoenfeld being so insist to make something cool. In the drag tentacle scene, he tried to use the "layer" method to solve the problem and spent a lot of time and labor on it. I learnt that it was right to "layer" things and do them one by one. I felt that it was worth spending time on something I would like to add into the game.<br>
+
+_Even AAA studios get confronted with tough technical challenges.  This is as good a way to break it down as any._
 
 * **Do you see yourself wanting to take on these sorts of development challenges at some point in your professional future? If not, what sort of dev challenges would be most interesting to you? If you don't know, that's fine - just riff on the topic however you want.**<br>
 I would like to take these challenges in my professional future. These challenges are exactly the things that interets me and I actually am dealing with some in my college life, though most of them are deleted sadly at last.<br>
 
+_Don't forget to save / backup your work. For posterity._
+
 * **emotionally, how do you feel about the project right now? are you depressed? worried? optimistic? excited?... and why do you feel that way?**<br>
 Well, still I feel worried about the group project because of the models. I feel overscoped to do our own models and styles in this project. If we have ability to do that, I am totally fine with it, but it's out of my ability.<br>
 
+_At a certain point, you'll need to commit to **__something__**.  It's ok if the style isn't 100% consistent._
+
 * **talk about one specific problem that happened with the project, and how the group fixed it**<br>
 When we are talking about how to kill the enemy and how to make it work, we came up with several ideas and asked Mr. Greg. Finally we decided to wait till Monday and Mr. Greg will teach us more about it.<br>
-
+_OK!_
 * **Reflection: It's been almost a month since you chose your game as an assignment. How has your relationship to the game changed since you've started 'cloning' it? Has it changed? For better / worse / whatever?**<br>
 If it's about the original game, nothing changes. I still love it and consider it as my favorite game in my childhood. I would really want to play it again if I have a chance.
+_The process of making the game hasn't changed your relationship to it.  Great!_
