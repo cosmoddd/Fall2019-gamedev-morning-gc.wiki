@@ -6,7 +6,11 @@ _Bringing everything together is deceptively difficult and you should focus on d
 
 My next goal for the project is to finish up the actions which Mario can take in Super Mario Galaxy. In particular, I'll have to implement the spinning action you can do by swinging the Wii remote. After that, I'll probably be working with Alex to produce the enemy AI; I believe that he has a handle on the actual sort of AI parts but I'm the one who has figured out gravity in the game so there's no reason to do it twice.
 
+_Collaborating with him on this is a good idea, if you haven't done it already.  I can help you on this score as well._
+
 In terms of Darklands, it seems to me that no one ever really stopped to consider what is fun about games if that makes any sense? As a developer of mostly flight simulators, MicroProse seemed to think that it was important to put incredible detail into certain things like the combat system and character creation, but it doesn't really sound like that kind of stuff would be fun. If I were to be working on that project I think I would scrap a lot of the intense simulation aspects. The idea of a medieval RPG that focuses more on "what if the beliefs of the middle ages were real?" seems like a cool idea that hasn't necessarily been explored, even today, but that should be the focus. This game should revolve around those things and not around the realism or precision in how deep a weapon is able to pierce an enemy.
+
+_I agree with you here, and it seems like what has made the game endure isn't necessarily its over-crunchy systems, the likes of which have fared better in modern games, but it's commitment to a unique theme and world unlike any other._
 
 ***
 
