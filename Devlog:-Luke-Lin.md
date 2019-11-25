@@ -84,3 +84,10 @@ _It's fascinating how a single idea can actually shape the entire game experienc
 5. I think I do want to be involved in this type of development. Everything they do is in a way pushing the envelope in games. I want to be presented with design challenges to solve, I want to be making things that push the medium forward. I feel like if you aren’t faced with challenges, then you’re not learning things. There’s nothing to push against. What is created might be good, but it won’t be anything ground-breaking or innovative.
 
 _You're hired!_
+
+### Devlog 11
+1. To be honest, I don't feel any particular way about the project right now. I'm just cruising with it right now.
+
+2. I don't think we've had a major problem yet. I say yet because there is still time for things to go wrong, and they will go wrong. If I had to say one though, it would just be about the colliders,  that just needed adjustment of the physics rate/tick.
+
+3. I think it's cool to clone Hotline Miami, but I'm definitely not as excited about it as the others might be. I hadn't played it until this project, and it's a fun game and I like it. However, I would've liked doing a game with maybe a more interesting/complex mechanic. Literally right after we started working I remembered Superhot existed, but at that point it was too late.
