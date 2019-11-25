@@ -67,11 +67,15 @@ Devlog #9
 
 Public gaming opportunities don’t really exist in India. The community that I would play games with back in the day was my friends that lived in my neighborhood and that’s about it. With the current Indian government and the general public opinion about video games a public community gaming event wouldn’t really be feasible in the long term. In terms of being part of a community now, I got into KQ last semester during Charles’ Mastery and Ethics Class, and now I run NYU KQ every Tuesday along with the MFA Siddarth and Charles, trying to get more people from NYU playing KQ.
 
+_I see a running theme here -- public opinion on games is not great in places where there isn't a public gaming community that's inclusive.  Yes, we can play games in the comfort / privacy of each others homes, but here in NYC, a lot of gaming culture is literally out in the open.  From the chess people in Washington Square, to the gamer hangs int he Uncommons, to the KQ tournaments and hangs at places like Barcade, Babycastles and Wonderville -- gaming in NYC is out front and I think it's created a healthy tolerance / understanding / curiosity for the medium - a good thing!_
+
 Devlog #10 
 
 The hotline project seems to be going well so far. I’m happy with the direction in which we’re headed and the rest of the group seems to be on the same page. Personally, I'm concerned about how the 2D assets will work with the 3D project and how the animations would tie in since I really don’t have a lot of experience with art and animation, let alone this 2D to 3D wizardry , but Siena seems confident in the process and I trust her. 
 
 The Darklands project was an interesting read. In my personal opinion I don’t think the idea was inherently one that wouldn’t succeed. I feel like it suffered from a lack of clear direction, in terms of what the game was, inter department communication and in the minute details of the design of the game. A large open world systems based fantasy rpg could and has worked even in that era of games, The Elder Scrolls 2: Daggerfall is a game with what I would say has a similar scope. Daggerfall worked while Darklands didn’t due to the clear direction that Bethesda had while making Daggerfall which Darklands didn’t. I don’t believe that a game like Darklands wouldn’t work, it’s just that the team didn’t have a clear idea of what they were making and any ship without a captain is bound to sink.
+
+_Daggerfall is an interesting point of reference here and a big early influence on me.  Part of the reason I think daggerfall worked was because it focused on one character - YOU.  Its set of skills were straightforward and its items / magic and crafting all clicked together.  That Bethesda focus was really spent on making your unique, interestingly developed character and the rest of the focus was on an elaborate, loosely random-quest-dungeon-generator system which your character could throw him/herself into.  The maps and plot were really just providing scaffolding which to hang the generator system on.  The combat was serviceable and inspired by Ultima Underworld, still slow and somewhat forgiving for realtime combat.  Daggerfall's dungeons, however, could become nightmarishly labyrinthine, but they still made for some memorable experiences.  Bottom-line - Daggerfall, despite its seemingly big map, actually went deep instead of wide, IMHO.  Darklands, on the other hand, went both deep and wide, but the width made the design depth confusing and ultimately uneven._
 
 Devlog #11
 
@@ -79,10 +83,11 @@ The Hotline project is moving along at a steady enough pace that I’m not too w
 
 The Glen Schoenfeld video is easily one of my favourite ‘readings’ I’ve done for this class. The role of a Creative Director is personally what I’d love to ultimately work as in the games industry. His approach to solving the problem of the tentacle was something that I’ll definitely remember for a long time “When you do everything at once you’re not sure why it’s not working. When you layer it, you break it down, you peel the onion peel and you add one,and add one and then you hit a spot where it’s not working. Focus everybody on that spot and you get through it a lot quicker.”. He also seems very hands on as a creative director which i’m sure everyone on his team really appreciates. Being a Creative Director on a AAA game would be amazing. I love leadership roles and a creative leadership role is even better. 
 
+_I think it would be interesting to see how Glen landed in that position.  he had to have started somewhere!  He probably trained under some good people.  Check him out on [Moby Games](https://www.mobygames.com/developer/sheet/view/developerId,43172/) to see where he got his start and how he worked his way up.  Might be a useful model for you!_
 
 Devlog #12 
 
 The Hotline project is coming along pretty well. Emotionally, I’m excited for it. We’re making a Mean Streets inspired game what’s not be excited about. I’m kinda concerned about this project coming together but that isn’t really a problem with the project but more of just me being paranoid. A problem I feel that like needs to be addressed is bringing everyone up to the same page. I feel like everyone is working independently of each other and a group meeting would help clear up some of the uncertainty. I’m still feeling pretty good about this project. I loved Hotline Miami and I’m super excited to be able to put my own twist on it in terms of theming.
 
-
+_Do it.  Have the group meeting.  Avoid the solo / independent parallel work process now while you still have time._
 
