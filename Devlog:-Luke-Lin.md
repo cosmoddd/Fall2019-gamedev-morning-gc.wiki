@@ -67,9 +67,14 @@ _It's fascinating how a single idea can actually shape the entire game experienc
 
 2. This week I’m working on the weapon system. For now, things are going smoothly, but that doesn’t mean my code won’t crap out somewhere.
 
+_Your code was like the equivalent of a well-stocked, impeccably organized refrigerator.  It's good and reads well._
+
 3. From what I read, it would seem that Darklands suffered from a lack from player oriented design-thinking. There was lots of complexity, but no thought put into how to make the experience fluid for the player to immerse themselves in.
 
+_I don't even think developers were considering fluidity of experience at all.  Just look at that barely legible font!_
+
 4. I would’ve stripped down the character creator and the combat system down to more simple systems. It seems that the combat system had a lot of content to develop simply because of the realism that they wanted to implement. Having to make sure every weapon had unique interaction with different materials definitely would’ve hindered development of all the other content.
+_It seems like you're saying the team went wide and not deep.  You'd prefer deep, or at the very least, deep enough, but not so simuluation-y.  THis reads to me like you would have preferred to keep the content of the world building.__
 
 ### Devlog 10
 
@@ -79,7 +84,11 @@ _It's fascinating how a single idea can actually shape the entire game experienc
 
 3. One thing I feel I need to improve on is communicating more with the others. Even though, I don’t rely on them for my work to be done, I feel I should at least be up to date on what they are doing or done with. This just needs more effort from me.
 
+_This is precisely what group meetings are for._
+
 4. I especially like the part where he talks about layering. I think it's a good way to handle complex visual effects. Cause instinctively, I would want to just make a thing, just straight up make it. However, breaking it down to individual layers seems that it really helps the process.
+
+_Your team is doing this in their own way - each member taking on a 'layer' of what the game needs.  This is just a high-level approach in a situational moment of the dev process.  Also, they had the luxury of time and money to really figure out their methodology._
 
 5. I think I do want to be involved in this type of development. Everything they do is in a way pushing the envelope in games. I want to be presented with design challenges to solve, I want to be making things that push the medium forward. I feel like if you aren’t faced with challenges, then you’re not learning things. There’s nothing to push against. What is created might be good, but it won’t be anything ground-breaking or innovative.
 
@@ -88,6 +97,10 @@ _You're hired!_
 ### Devlog 11
 1. To be honest, I don't feel any particular way about the project right now. I'm just cruising with it right now.
 
+_Healthy detachment is good.  Eyes on the finish line._
+
 2. I don't think we've had a major problem yet. I say yet because there is still time for things to go wrong, and they will go wrong. If I had to say one though, it would just be about the colliders,  that just needed adjustment of the physics rate/tick.
 
 3. I think it's cool to clone Hotline Miami, but I'm definitely not as excited about it as the others might be. I hadn't played it until this project, and it's a fun game and I like it. However, I would've liked doing a game with maybe a more interesting/complex mechanic. Literally right after we started working I remembered Superhot existed, but at that point it was too late.
+
+_Building systems is half the process - now it's about putting them all together, polishing them and adding other aspects that are required in the assignment.  There's always something to do, and if you're unsure and you feel your team leader isn't giving you direction you're after, see me._
