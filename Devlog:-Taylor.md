@@ -189,3 +189,14 @@ Some of the dev challenges seemed interesting, I just don't like first person mo
 
 ## HOW TO MERGE BRANCHES ON SOURCE TREE (not a hw, but notes on how because I forget every time. you dumbass):
 **(Pull each member to my branch, push my branch to master SWITCH TO MASTER - pull Taylor branch into master - Push Master to git, SWITCH TO ME, pull from master / Be ready to do It again)**
+
+## Due 11/24/19 Singular dev Log:
+**emotionally, how do you feel about the project right now? are you depressed? worried? optimistic? excited?... and why do you feel that way?
+talk about one specific problem that happened with the project, and how the group fixed it
+Reflection: It's been almost a month since you chose your game as an assignment. How has your relationship to the game changed since you've started 'cloning' it? Has it changed? For better / worse / whatever?**
+
+"are you depressed?" LMFAO 😂 that's not a question related to this project.....life is concert wait a month concert and I'm in game design....I'm..... But I'm "on" break so like it should be better right??? I'm proud of my crappy animation workaround for the image.FillAmount command not working.I don't know. I'm kind of excited, but I just realized I don't know what's actually done with our level. Like I think we have one planet modeled, and none of us have talked about the transitions between the planets or collecting the models.
+
+What's a problem we have. Me merging the Sourcetree files to my branch than the master branch. I fully have it written down where I can find it. Hopefully that's not a problem anymore. Also there's been an issue of models being done in a timely enough manner for people to code with them. We also haven't talked about animating. Also our group is kind of weird because no one person knows what each individual is responsible for on a specific day. 
+
+I now know that what I'm calling gems are Starbits. I guess I'm becoming more familiar with Mario universe. Which is probably something I should know before saying "game design is the thing I'm doing to make a living." or even before applying to a school for game design. (I had this typed and didn't submit it. Whoops)
