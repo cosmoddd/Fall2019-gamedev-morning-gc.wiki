@@ -16,7 +16,7 @@ _I acknowledge that the assignment is definitely pushing you out of your comfort
 **MAKE UP DEVLOG 2**
 Darklands fell apart at the development level mainly because of lack of communication, poor leadership, and over-scoping. The developers of Darklands kept adding in detail, after detail. Before they knew it the game became a mess. Pirates! was focused on simplicity for functionality, whereas Darklands focused on constantly adding garish details on top of each other to create an over-complicated game that was hard to understand. I personally would have focused on the visual design of the game more, as it is described as "a conflicting mishmash of styles that sometimes manage to look okay in isolation". Visual design is what I like to focus in, and I would have helped the team come up with a more cohesive visual identity for the game. Also the text is barely readable, who thought of that?!
 
-_The font was the deal-breaker for me.  Even the most well-planned games can be done-in by a bad font.  Who knew?_
+_The font was the deal-breaker for me.  Even the most ambitous games can be done-in by something so trivial as a bad font.  Who knew?_
 ***
 
 **MAKE UP DEVLOG 1**
