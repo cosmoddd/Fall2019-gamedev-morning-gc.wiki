@@ -1,7 +1,7 @@
 **11/24/2019**
 I am optimistic for the future of our project, though I am a little worried that I am not doing enough yet. I want to be helpful for my team and am trying my best with keeping up every week. I genuinely am not in the loop with what the main problems are with our game, as it feels like the other teammates are keeping that to themselves. 
 
-_I actually don't think there are any pressing issues with your game ATM, just a matter of putting everything together.  And if there are issues, Ron should let it be known.  If he's not, you can tell me!_
+_I actually don't think there are any pressing issues with your game ATM, just a matter of putting everything together.  And if there are issues, Ron should let it be known.  If he's not, we can hash it out together!_
 
 I could help if they actually communicated with me! Or maybe I am not being communicative enough. Either way, I need to fix this problem by inserting myself into situations more than I have been. 
 
