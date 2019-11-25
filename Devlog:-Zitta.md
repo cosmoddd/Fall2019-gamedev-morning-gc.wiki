@@ -4,8 +4,12 @@ I try to make my script accessible to others, so when I wrote them I had left de
 
 At first I did not understand rigging very well; so the animation is terrible, and Raveena had to redo the enemy model. I think that's entirely my fault, and I hope now I that I know more, this kind of thing will not happen again...
 
+_Sounds like you learned something new from the process.  Good!_
+
 About Dead Space:
 I like how he first made some rules to keep the project in one direction. I feel like that's something Dead Space 2 and 3 failed to do, which lead to them being...less focused? Maybe I will try to also make some rules for my project, so I will not make something entirely different (and probably much worse) than the original concept.
+
+_I personally loved DS1, and found DS2 a bit too easy and compromised by upper-management to be more linear and fan-service-y._
 
 I like any kind of development challenge. Probably the satisfaction of solving these challenges is the only reason I did not give up making bad games in high school. I think the most exciting part in game dev is when I have a challenge. I remember when I'm making a pathfinding system for my other project, I sometimes forgot to eat or sleep, just because it's so fun to make something I have no idea how to make. Maybe that's another reason I want to be a solo developer; that way I will have more dev challenges, which means more fun.
 
@@ -21,6 +25,8 @@ According to the article, Darklands failed because it was too ambitious. Or, may
 About things I will change
 I think that depends on how much the game cares about making money. If making money is its only goal, than I will probably change it to a flight simulator in middle age, so that the game will still have the same audience and market.
 But if the game doesn't care about money that much, I will keep everything as it is. There are still people writing about Darklands 27 years after its release; I would say that's a successful game even though the it did not sell much.
+
+_I think this is an interesting attitude, and it's shared by others who consider Darklands to be worthy of legacy status 27 years after release.  It all comes down to influence.  Some games are not great, by certain obvious metrics, but they're influential, and often in ways that their creators could never have predicted.  Hindsight is always 20/20._
 
 # Devlog7
 About Midterm:
