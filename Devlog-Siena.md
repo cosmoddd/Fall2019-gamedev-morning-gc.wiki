@@ -15,7 +15,7 @@ talk about one specific problem that happened with the project, and how the grou
 We have actually not run into many problems so far, or at least none that have stumped us for too long. Most of the issues I have run into are just aesthetic ones with the vision of our game, or strange mechanics that the original Hotline Miami used. I simply ask how my other teammates want to deal with them, and offer my own suggestions, and we come to a 
 compromise very quickly. 
 
-_I think the game you chose fit the scope of the assignment quite well.  You could effectively nail down the mechanics and key art inside the month-long window without feeling overwhelmed.  Also, so far, you've all kept pace and no one's gone rogue.  When a team gels like this, problems aren't show-stoppers.  You just face them and work through them collectively._
+_I think the game you chose fit the scope of the assignment quite well.  You could effectively nail down the mechanics and key art inside the month-long window without feeling overwhelmed.  Also, so far, everyone on your team have kept pace and no one's gone rogue.  When a team gels like this, problems aren't show-stoppers.  You just face them and work through them collectively._
 
 Reflection: It's been almost a month since you chose your game as an assignment. How has your relationship to the game changed since you've started 'cloning' it? Has it changed? For better / worse / whatever?
 
