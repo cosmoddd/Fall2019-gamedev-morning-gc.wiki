@@ -8,7 +8,7 @@ emotionally, how do you feel about the project right now? are you depressed? wor
 
 I am excited and feel secure in the progress we are making. Because I feel proud of the amount of work I have accomplished so far, I am confident I can fulfill my teammates' expectations as well as my own.
 
-_I think this is the optimal headspace to be in to be doing great work.  Glad to hear that you're in it._
+_I think this is the optimal headspace to be for doing great work.  Glad to hear that you're in it._
 
 talk about one specific problem that happened with the project, and how the group fixed it
 
