@@ -2,6 +2,18 @@ Lynntrassh at ur service
 
  _I mentioned this in my feedback, but your Mid-term was powerful and cathartic.  It's amazing what you achieved, given what you had set out for yourself - it was ambitious and you pulled it off.  And don't sell short your abilities in the 'Walking Simulator' genre - a LOT of people resonate with those sorts of games when they deal with **real** stories and emotions, as yours did.  Also, it's a very accessible genre.  Because you don't need to 'win', it can be played by a very broad and varied audience - a good thing!_
 
+## DEVLOG 12:
+project check-in
+
+emotionally, how do you feel about the project right now? are you depressed? worried? optimistic? excited?... and why do you feel that way?
+I am a lill worried. I need to do the whole UI system, and half of the 3d assets. Coding is hard, I shift my work from coding to 3d assets constantly, because the first one is hard, and the second one seems endless.
+
+talk about one specific problem that happened with the project, and how the group fixed it
+I dont think theres a specific problem that we have so far. Probably because we didnt really put of stuff together yet. I am sure we will have a whole bunch of stuff need fixin and probalbly wont work, so i am really hurring doing my part of the job.
+
+Reflection: It's been almost a month since you chose your game as an assignment. How has your relationship to the game changed since you've started 'cloning' it? Has it changed? For better / worse / whatever?
+We are still in the phase, trying to exactly cloning the game. Maybe its because the style of the game is eaiser for us to exactly copy it. However, in my part, I found the animation hard to tune -  its hard to have the exact same character and personalities, so instead of making a bad copy, i tried to do some changes and make the goose happy and appealing in its own way.
+
 
 ## Dec 1st before 7pm Intermediate Dev - Make-Up Readings
 https://docs.google.com/document/d/14vOpkLC8sQkRQ1ZzPFTcpG0n3c9am2yPkw_M82fe0_8/edit?usp=sharing
