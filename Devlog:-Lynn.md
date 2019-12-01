@@ -4,6 +4,7 @@ Lynntrassh at ur service
 
 
 ## Dec 1st before 7pm Intermediate Dev - Make-Up Readings
+Intermediate Dev - Make-Up Readings
 
 Assignment 1
 Go to http://polycount.com/categories/3d-art-showcase-critiques and read a thread
