@@ -1,6 +1,6 @@
 hello.
 
-![](https://proxy.duckduckgo.com/iu/?u=http%3A%2F%2Fpngimg.com%2Fuploads%2Fdot%2Fdot_PNG4.png&f=1)
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/1/11/BlackDot.svg/2000px-BlackDot.svg.png)
 
 ## Entry: 01 <p>
 The Door Problem. <p>
