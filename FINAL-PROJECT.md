@@ -1,4 +1,4 @@
-## DUE DATE: Tuesday December 12th @ 7pm
+## DUE DATE: Tuesday December 10th @ 7pm
 ## FINAL PROJECT: clone part of a famous 3D game
 - Copy *everything* as best as you can. The ideal project will be easy to spot as a replica of the original game, with personal touches to make it yours.
 - Everyone is going to have to make at least 1 3d model and code at least 1 system.
@@ -9,7 +9,7 @@
 	- art education involves copying / studying masterpieces
 	- reverse-engineering is very common in the game industry
 
-### FINAL DUE DATE: TBD
+### FINAL DUE DATE: Tuesday December 10th @ 7pm
 
 ### PART A: setup group collaboration systems (in-class)
 1. make a group channel in Slack, invite everyone + me and Chang
@@ -24,7 +24,7 @@
 3. discuss: the scope of your project (which levels to clone? which mechanics to clone? what systems? what is doable in the next 5 weeks?)
 
 
-## PART C FINAL PROJECT DELIVERABLES, due TBD
+## PART C FINAL PROJECT DELIVERABLES, DUE DATE: Tuesday December 10th @ 7pm
 
 ### 1. itch.io page (1 per group)
 - webgl build or standalone download
