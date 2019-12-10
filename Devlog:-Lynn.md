@@ -2,6 +2,13 @@ Lynntrassh at ur service
 
  _I mentioned this in my feedback, but your Mid-term was powerful and cathartic.  It's amazing what you achieved, given what you had set out for yourself - it was ambitious and you pulled it off.  And don't sell short your abilities in the 'Walking Simulator' genre - a LOT of people resonate with those sorts of games when they deal with **real** stories and emotions, as yours did.  Also, it's a very accessible genre.  Because you don't need to 'win', it can be played by a very broad and varied audience - a good thing!_
 
+## FINAL:
+150+ words about how 1 "system" or feature of your game works
+I made the start scene of the game. There were buttons that's gonna scroll up to the scene. And, in the script, when I wrote a function that when players hit the buttons, they can go to the GameScene, or they can quit the game.
+Therefore, if anyone wants to link it to another scene they just replace the name.
+
+The honking system is made by Justin and Zitta. When the goose honks, its gonna catch the human's attention, and the human would react for that. There is a script in Justin's code that makes the honk, and the honk would spread for a range of area. Also, Zitta wrote a code for the human for him to receive message in a range of area. If the goose is in the human hearing area when he honks, then the human will receive the message and react to it.
+
 ## DEVLOG 12:
 project check-in
 
