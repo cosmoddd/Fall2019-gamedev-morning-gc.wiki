@@ -57,9 +57,11 @@ This week I am working on refining the human model as well as modeling the items
 
 **Where did Darklands fall apart at the development level?**
 
-
+In development, it is key, for any kind of situation, that communication, clear goals, and a reasonable scope is set. Darklands definitely failed to do all of these, and more. The very first programmer didn't even know what he was doing!! He thought he was making a real-time fighting game, and once, literally towards the end of the development of this game, someone told him that is indeed NOT really want they were going for, he hacked something together and of course it didn't turn out okay! You can't expect, even an amazing coder, to put out their best work with so little time and basically zero direction. In the beginning of development, it may be okay to work off of someone's ideas, but that only gets you so far if it isn't actually visually translated for people to work off of. When designing a poster, you have an idea, and if you are pitching it, you HAVE to show a moodboard or something to convey to the person you are pitching to that this is what we are going towards, that this is something you can visualize. The Darklands team did not have a design document to even work from, how unorganized is that?! Also that spider font is awful... who decided that was a legible font?
 
 **If you were in charge of Darklands' development team, what would you cut from its design? What would you keep? And why?**
+
+If I was in charge of the development team, I think I would make it very clear what my goals were from the start. They over-scoped the project, I'd probably cut all the extra visual clutter they put into the game. Sometimes, even in a medieval themed game, its ok to give the player a minimal screen. With clean fonts that fit and less visual clutter but more visuals that make sense, look good, and are actually functional, I think Darklands would've turned out better. I'd keep the theming and some of the gameplay layout because there is a lot to work with there. 
 
 --------------------------------------------------------------------------------------------------------------------------
 
