@@ -57,6 +57,8 @@ This week I am working on refining the human model as well as modeling the items
 
 **Where did Darklands fall apart at the development level?**
 
+
+
 **If you were in charge of Darklands' development team, what would you cut from its design? What would you keep? And why?**
 
 --------------------------------------------------------------------------------------------------------------------------
@@ -67,8 +69,11 @@ soggy bread x8.
 
 **Do any public gaming opportunities / conventions exist in the community where you're from? If so, what are they? If not, how have you managed to find your own gaming communities, either within our outside of school?**
 
+I'm from San Jose, California and while I believe there are plenty of gaming communities/ conventions, I did not grow up around them. There are game based competitions all around San Jose, from Pokemon tourneys to COD competitions, communities are formed around these competitions. But, I've never been part of them myself. There are multiple anime based conventions and of course, Comic-Con, but I didn't really go to these conventions, maybe once when I was 6 with my dad. At school, it was still really difficult to be a girl who played games, often time guys would give me a hard time, saying I was only playing games for attention, so I didn't really find a gaming community at school. Playing League of Legends from 6th grade to 10th grade is where I found my "gaming community". I found a really good set of people, online, to play the game with. We weren't, per say, a community, but more of a small group that would play different games together. I was the youngest, but we never shared any personal information about ourselves. But, it was nice to have a group who only cared about playing together and having fun. We all became very close and that's the closet I had to a gaming community. Eventually, my online friends went off to college when I was still in 10th grade and we grew apart - I don't talk to them anymore, but it was a lot of fun. I think if I looked for gaming communities in San Jose, I'd find them, but for now, I'm fine with playing games with just my friends here or alone :D 
 
 **If you were in charge of running a gaming 'club' or community gamedev scene, what would that look like? Would game jams be involved, like with Marvila's Library program? Lay out a dream scenario.**
+
+I think if I were in charge of building a gaming "club" or community gamedev scene I'd want it to be a public space where anyone could come play any games they'd like. I'd organize different genres of games and set them up by section so people can come learn more about games and experience new ones. I'd want it to be LGBTQ+ friendly and especially girl friendly. I think the gaming community has made strides towards anti-hate towards women in games, however large improvements can be made. I just want this club space to promote creativity and openness - a place where people can be a nerd or be competitive about games without being judged! I think, ideally, if I was running a gaming club with the intent on it being medium-large scale, I'd want a section of the club dedicated to teaching kids about developing games, and advocate for people to join game jam, by either hosting my own or registering in other ones together. 
 
 --------------------------------------------------------------------------------------------------------------------------
 
