@@ -1,4 +1,15 @@
-Devlog: 09 - Reflection
+Devlog 12: - Project Check-In
+
+While I can't speak too much on how I was feeling last Sunday with my progress on the project, I can say that now that it is all done and out of the way I'm feeling a lot more relieved. I think that having this huge load off my back makes it a lot easier now to put my energy elsewhere and relax a little more. One problem we had over the weekend was that Lynn's branch for the github just like broke, so we had to put our brains together a little bit and figure out how to get her stuff back. It was a long problem that took a lot of time out of us working together as we tried fixes such as her cloning the entire repository all over again or deleting her branch or ect, but we made it work in the end by figuring out we could just make a new branch for her.
+
+As for a reflection on my relationship with Goose Game since this whole project has started, I definitely still don't like the game, but I have grown some respect for it. I think there's a lot more to this game than the designers brand it to be with it's own interpretation on other genres such as stealth that I couldn't quite see at first glance. Overall I feel that I definitely learned a lot from working so hard on this game for the past month and I've grown to appreciate the game more for what it is.
+
+Devlog: 11 - Dead Space
+
+Looking back on the project, one thing I did really well was in the role of leadership for the team. Ever week I would be able to keep everyone on track by setting small goals for each individual on the team and making sure each task got finished my the team each week. I was able to set a good pacing for each person that wasn't too overbearing, but still allowed us to progress in a timely fashion. One thing I could have improved on was maybe writing better code. I think that all my code was working and functional, but it didn't necessarily shine in the way Zitta's code was able to. Most of the apparent glitches in the game came from my code.
+
+On Dead Space I think that Glen and the team did really cool work in handling the development challenges they faced making the game. I think that they were very creative in the way they went about doing things, like the use of sound as a source of fear or the use of HUDs by putting it on the players backs, I think that it was really interesting in the way that they made things work. I think that the fix they ultimately ended up for the scene seemed the the reasonable approach to a solution for the "cutscene" I think that managing the layers to the problem individually makes it easier to solve any problem. I can't necessarily say that I look forward to seeing these challenges come my way if I ever make it into the professional scene some day, but I will be excited to face them and see how I can tackle them if they do arise from a situation.
+Devlog: 10 - Reflection
 
 So far, I think that the project has been strung along quite well. Aside from the initial hesitancy to committing to Goose Game, I think that we have been able to make good progress for the first few weeks of this project. I think there is already a lot we have done with the game within the confine of time we have had to work on the game, and it has me questioning what the rest of this next month has me needing to do. _I will have answers for you there._ I've been working a lot on the goose's movement and camera controls so far, and it seems that the next step is for me to start working goose interactions and then onto object interaction. I think this everything we're making so far is within scope of reason and the coding hasn't been terribly difficult or anything so I think we'll end up doing alright. Being the team leader has also been an interesting development, especially since its for the game I didn't even want to do, but it has been an interesting learning moment as of now. 
 
@@ -10,7 +21,7 @@ _In the time when Darklands came out, it came with a massive manual, and part of
 
 _In a different time in my life, I would have considered this virtuously hardcore --  to truly get the most out of a digital experience, one needs to commit to some sort of analog supplement and 'prepare' for thay experience.  nowadays I'm just like 'I don't have the time for that malarkey.  Get me to the good stuff.'  A shame Darklands' 'good stuff' was buried amidst all these old-school sensibilities, but it's interesting that there are enough folks out there who still consider it an important game, so many years later.  They were on to **something**..._
 
-Devlog: 08 - Gaming Communities
+Devlog: 09 - Gaming Communities
 
 Here in New York, there are a TON of opportunities to engage in with the gaming community here. From small indie events, to their own annual video game awards, there it is definitely the land of opportunity when it comes to finding something gaming related to do here in New York City. Personally I don't engage with the community too much aside from big conventions, but I do think it is nice to have all of this access right next door. 
 
