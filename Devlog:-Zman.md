@@ -83,3 +83,7 @@ Has my relationship with Mario Galaxy changed after working on this game for a m
 ## Entry: 10 <p>
 Final Feature Explantion <p>
 One feature of our Mario Galaxy clone is the pipe teleportation system. It uses a teleport script and triggers on each pipe. The triggers are child objects of each pipe. They are cubes with their mesh renders turned off. One set of triggers are tagged TriggerTeleport which the script is placed on and one set of teleport destinations are tagged TeleportDestination. The premise is simple. When the player enters the first trigger the teleport script tells the player to update its position to the teleport destination which is a public game object variable attached to the script. The players rotation is also updated to that of the destination. Because the movement code uses real time positioning based on the relative position of the ground the players update and fixed update functions must be temporarily turned off while teleporting. The players movement is then re-enabled in the exit function. Because in our game you are teleported to the 'inner world' the culling mask of the camera must also be updated so that the box world because visible once you teleport. It is then turned off when you go back to the main world.
+
+## Entry: 11 <p>
+_Final Thoughts_ <p>
+What seemed to start off slow quickly ramped up into a choatic semmester full of exciting newly learned techniques and deadlines. 
