@@ -20,7 +20,7 @@ DOWNLOAD THIS .GITIGNORE FILE AND PUT IT IN THE ROOT OF YOUR PROJECT DIRECTORY.*
 ***
 ![](https://i.imgur.com/Oz36Kpx.png)
 ***
-## double-check: if you see over 1000 untracked files then you did not do step 2 correctly
+## double-check: if you see over 1000 untracked files then you did not do step 3 correctly
 	 
 # 4. save a backup / snapshot (a "commit") in Git
 Git is only useful if you make **commits** -- a commit is a snapshot / backup of all the files in your folder
