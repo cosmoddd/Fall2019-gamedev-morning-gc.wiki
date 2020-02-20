@@ -1,27 +1,28 @@
 ### THIS CAN SEEM TRICKY AND STRANGE AT FIRST, BUT WITH PRACTICE, YOU WILL BE SET FOR THE REST OF YOUR DEV DAYS<BR>
 
-## 0. have a Unity project
+# 0. have a Unity project
 - it's OK if it's a brand new Unity project
 - make sure you know the folder's location on your hard drive
 
-## 1. download and install SourceTree
+# 1. download and install SourceTree
 - go to https://www.sourcetreeapp.com/ and download and install it for free
 
-## 2. create a Git folder ("repository") for your Unity project folder
+# 2. create a Git folder ("repository") for your Unity project folder
 
 ![](https://i.imgur.com/GeZlsNd.png)
 ***
 ![](https://cosmodmusic.com/pub/test%20project%20for%20git.gif)
 ***
-- (VERY IMPORTANT) DOWNLOAD THIS .GITIGNORE FILE AND PUT IT IN THE ROOT OF YOUR PROJECT DIRECTORY.  
-- https://cosmodmusic.com/pub/.gitignore
-- IT WILL TELL SOURCETREE TO IGNORE UNDER-THE-HOOD PARTS OF YOUR UNITY PROJECT THAT DON'T REQUIRE VERSION CONTROL
+# 3 ADD .GITIGNORE FILE (VERY IMPORTANT)
+DOWNLOAD THIS .GITIGNORE FILE AND PUT IT IN THE ROOT OF YOUR PROJECT DIRECTORY.**
+**https://cosmodmusic.com/pub/.gitignore**
+**- IT WILL TELL SOURCETREE TO IGNORE UNDER-THE-HOOD PARTS OF YOUR UNITY PROJECT THAT DON'T REQUIRE VERSION CONTROL**
 ***
 ![](https://i.imgur.com/Oz36Kpx.png)
 ***
 ## double-check: if you see over 1000 untracked files then you did not do step 2 correctly
 	 
-## 3. save a backup / snapshot (a "commit") in Git
+# 4. save a backup / snapshot (a "commit") in Git
 Git is only useful if you make **commits** -- a commit is a snapshot / backup of all the files in your folder
 - in the 'Message' area of your Commit panel, type a good message to describe your changes
      - good example: "initial commit" or "added new script for level 3, changed rock model to look more orange"
@@ -33,7 +34,7 @@ Git is only useful if you make **commits** -- a commit is a snapshot / backup of
 ***
 ## double-check: you should now see your new commit in the 'Master' timeline... if you don't, repeat step 3
 
-## 4. create a "remote" repo on GitHub
+# 5. create a "remote" repo on GitHub
 So far, we have done this only on your own "local" computer. We need to create your repo's twin on GitHub, the "remote" repo
 ![](https://i.imgur.com/kxVyuWy.png)
 - go to GitHub.com, log-in, click the ``+`` button in upper-right corner, and select ``New Repository``
@@ -50,7 +51,7 @@ So far, we have done this only on your own "local" computer. We need to create y
 	 - it should end with ".git"
 
 
-## 5. link your "remote" repo
+# 6. link your "remote" repo
 We need to tell your "local" repo about the "remote" repo on GitHub
 ***
 ![](https://i.imgur.com/G8xOTKE.png)
@@ -62,7 +63,7 @@ We need to tell your "local" repo about the "remote" repo on GitHub
 ![](https://i.imgur.com/idLQQEo.jpg)
 **and... CONNECTION!?**
 
-## 6. push your files
+# 7. push your files
 To upload your files to GitHub, you need to "push" your commits
 - click the ``Push`` button to push all commits to GitHub.  You can do this at any point in your work session.  
 - if it asks you to login with your password, then do that
@@ -80,7 +81,7 @@ To upload your files to GitHub, you need to "push" your commits
 **TYPICAL GIT WORKFLOW**
 ![](https://cosmodmusic.com/pub/test%20project%20for%20git4%20.gif)
 ***
-## 3. save a backup / snapshot (a "commit") in Git
+# 8. save a backup / snapshot (a "commit") in Git
 Git is only useful if you make **commits** -- a commit is a snapshot / backup of all the files in your folder
 - in the 'Message' area of your Commit panel, type a good message to describe your changes
      - good example: "initial commit" or "added new script for level 3, changed rock model to look more orange"
@@ -92,7 +93,7 @@ Git is only useful if you make **commits** -- a commit is a snapshot / backup of
 ***
 ## double-check: you should now see your new commit in the 'Master' timeline... if you don't, repeat step 3
 
-## 6. push your files
+# 9. push your files
 To upload your files to GitHub, you need to "push" your commits
 - click the ``Push`` button to push all commits to GitHub.  You can do this at any point in your work session.  
 - if it asks you to login with your password, then do that
